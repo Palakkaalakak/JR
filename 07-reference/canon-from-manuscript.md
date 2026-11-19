@@ -36,7 +36,7 @@ This is the single most distinctive thing about your world and you seem to have 
 | **Parvaan** | Kingdom | Seceded from Cevine ~15 years ago. Given the **Port of Ouspré** as a "gift" — actually a plague vector. Lost ~⅓ of its population. Sophie is Crown Princess |
 | **The Almani Corridor** | Region | Contains Cevine. "Corridor" implies a strait, pass, or land bridge — geography as chokepoint |
 | **The Marreni Sea of the South** | Sea | Aquamarine, deep. "Sailors would lose their way and poets would find their muses" — it has a reputation, therefore a mythology |
-| **The Elsring** | Extinct people | Native, wiped out ~800 years ago. **This is your world's original sin and it is currently unowned by any character** |
+| **The Elsring** | Extinct people | Native, wiped out ~800 years ago.|
 | Edward's homeland | Dukedom | Sovereign state. Famous for marble. His parents rose from *knights to dukes* within his lifetime — meaning your world's nobility is **permeable**, which is politically enormous |
 
 ### 1.3 Houses
