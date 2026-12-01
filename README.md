@@ -38,7 +38,3 @@ Full extraction, including the emotional colour system and all named persons and
 - **GPlates** — real plate-tectonics software, if the Cataclysm needs to be geologically defensible.
 - **QGIS** + the *Worldbuilding Pasta* climate series — for placing deserts, rain shadows and grain belts.
 - **Obsidian** or **Kanka** — for reading this as a linked wiki rather than a folder tree.
-
-## Note
-
-The application code formerly in this repository is preserved intact on the `master` branch.
