@@ -15,12 +15,16 @@ The story takes place on **Earth**, long after a geological catastrophe so large
 | `01-cataclysm/` | The disaster itself: what happened, when, what survived |
 | `02-geography/` | Continents, seas, corridors, climate, resources |
 | `03-peoples/` | Cultures, languages, naming phonology, the Elsring |
-| `04-history/` | Chronology: Dark Age → Rediscovery → colonial age → present |
+| `04-history/` | Chronology: Lonely Years → Rediscovery → colonial age → present |
 | `05-states/` | Sovereign polities: Cevine, Parvaan, and the rest |
-| `06-houses/` | Noble Houses, heraldry, vassalage, succession |
-| `07-reference/` | Canon extracted from the manuscript; style and continuity notes |
+| `06-houses/` | Noble Houses, heraldry, vassalage, succession *(planned, not yet created)* |
+| `07-reference/` | Canon extracted from the manuscript; in-world texts; the encyclopedia plan; style and continuity notes |
 | `manuscript/` | The manuscript itself (work in progress) |
-| `maps/` | Exports from Azgaar; working map files |
+| `maps/` | Map generation scripts, the approved base map, regenerated candidates, Azgaar exports |
+
+## The product
+
+The finished work is planned as an in-universe encyclopedia narrated by the historian of the Grand Duchy of Arstiren. Its structure, dating system (BR/AR/AC/BC) and contents are in `07-reference/encyclopedia-plan.md`. For picking this project up from another assistant, start with `HANDOFF.md`.
 
 ## Established canon (from the manuscript)
 

@@ -6,7 +6,7 @@
 
 Two engines, and a multiplier.
 
-**Industry.** Whoever can *make* things — aircraft, medicines, weapons, machines — dominates whoever must buy them. This is the Dark Age lesson made permanent: knowledge was never scarce, capacity was. The powers that recovered manufacture first have stayed ahead ever since, because each advance made the incumbents richer rather than displacing them.
+**Industry.** Whoever can *make* things — aircraft, medicines, weapons, machines — dominates whoever must buy them. This is the Lonely Years lesson made permanent: knowledge was never scarce, capacity was. The powers that recovered manufacture first have stayed ahead ever since, because each advance made the incumbents richer rather than displacing them.
 
 **Trade.** Goods must move, and moving them is where fortunes are made and taxed. This puts the **Almani Corridor** at the centre of the world economy: the strait separating East and West Réselia, through which the traffic between the two shores must pass. Cevine holds the northern stretch of the Corridor on both shores. Cevine taxes the world.
 

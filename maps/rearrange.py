@@ -17,7 +17,7 @@ This is the right level of resemblance for the setting. A continent studied
 closely still carries Earth's geology. The globe as a whole does not read as
 Earth at all.
 
-One continent is not replaced. It is the landmass the Doom drowned and never
+One continent is not replaced. It is the landmass the Cataclysm drowned and never
 gave back, and it is simply absent from the new world.
 """
 

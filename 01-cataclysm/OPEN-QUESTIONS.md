@@ -23,7 +23,7 @@ Three things are now fixed, and they constrain everything else:
 
 ## B. The Rediscovery
 
-5. How long between the Cataclysm and the Rediscovery? That gap is the Dark Age — the centuries when nobody knew the shape of the world any more. Its length sets how much was forgotten.
+5. How long between the Cataclysm and the Rediscovery? That gap is the Lonely Years — the centuries when nobody knew the shape of the world any more. Its length sets how much was forgotten.
 6. What started it? Ships finally good enough? A famine? One person's obsession? Ages of exploration begin for a reason, usually greed.
 7. Race or joint enterprise? Lidia and Réselia were in the same waters at the same time and committed the genocide together. Rivals who converged, or partners who later soured?
 8. Is it *over*? Anywhere still unmapped?

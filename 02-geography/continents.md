@@ -6,13 +6,13 @@ Only three of the six are named so far. The remaining three are open, and naming
 
 | # | Continent | Status |
 |---|---|---|
-| 1 | **Lidia** | Named. Retained firearms through the Doom. A Rediscovery power. The Academy stands here. |
-| 2 | **Réselia** | Named. Retained firearms through the Doom. The other Rediscovery power. |
+| 1 | **Lidia** | Named. Retained firearms through the Cataclysm. A Rediscovery power. The Academy stands here. |
+| 2 | **Réselia** | Named. Retained firearms through the Cataclysm. The other Rediscovery power. |
 | 3 | *The Elsring continent* | Two competing names, one of them a corrupted Elsring word. Reached during the Rediscovery. Today a mixture of independent states and remaining colonies. |
 | 4 | *Unnamed* | Open. |
 | 5 | *Unnamed* | Open. |
 | 6 | *Unnamed, polar* | The Antarctic equivalent. Ice-covered, effectively uninhabited, claimed by nobody in any meaningful sense. |
-| 7 | *The submerged continent* | Drowned by the Doom and never resurfaced. See `the-lost-continent.md`. |
+| 7 | *The submerged continent* | Drowned by the Cataclysm and never resurfaced. See `the-lost-continent.md`. |
 
 ## Lidia and Réselia are continents, not countries
 
@@ -30,9 +30,9 @@ The sixth continent is the polar landmass, equivalent to Antarctica. It is ice-c
 
 ## The submerged continent
 
-A seventh landmass was drowned during the Doom and never returned to the surface. It exists today as a shallow plateau on the seabed. Because the world is Earth and the Doom drowned land, this follows as a consequence rather than being an invention; the arithmetic of how much land there ought to be does not otherwise balance. Details are in `the-lost-continent.md`.
+A seventh landmass was drowned during the Cataclysm and never returned to the surface. It exists today as a shallow plateau on the seabed. Because the world is Earth and the Cataclysm drowned land, this follows as a consequence rather than being an invention; the arithmetic of how much land there ought to be does not otherwise balance. Details are in `the-lost-continent.md`.
 
-**This is Europe.** Despite being far from the Marreni impact site, it was wiped off the map entirely — sunk, not merely devastated. During the Dark Age, people descended from it only know their homeland is lost, not what actually happened to it; it's only once the Rediscovery's expeditions redraw the map that it becomes understood that Europe is literally gone, underwater. The Cevinese and the other northern peoples of the Africa-derived landmass (the "Fenes") carry migration-origin myths of a homeland across the water, warped over the generations but not false — they're descended from Europeans who fled south as Europe was sinking, which is also the source of Cevine's strong European character and influence.
+**This is Europe.** Despite being far from the Marreni impact site, it was wiped off the map entirely — sunk, not merely devastated. During the Lonely Years, people descended from it only know their homeland is lost, not what actually happened to it; it's only once the Rediscovery's expeditions redraw the map that it becomes understood that Europe is literally gone, underwater. The Cevinese and the other northern peoples of the Africa-derived landmass (the "Fenes") carry migration-origin myths of a homeland across the water, warped over the generations but not false — they're descended from Europeans who fled south as Europe was sinking, which is also the source of Cevine's strong European character and influence.
 
 ## Positions on the final map
 

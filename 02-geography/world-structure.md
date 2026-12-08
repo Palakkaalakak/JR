@@ -8,17 +8,21 @@
 
 | | |
 |---|---|
-| **Lidia** | Retained firearms through the Doom by luck. A Rediscovery power and co-perpetrator of the Elsring extermination. The **Academy** stands here — meaning the world's peace school sits on one of the two conquering continents, which is either bitter irony or hard politics. Famous marble somewhere (Edward's homeland). |
+| **Lidia** | Retained firearms through the Cataclysm by luck. A Rediscovery power and co-perpetrator of the Elsring extermination. The **Academy** stands here — meaning the world's peace school sits on one of the two conquering continents, which is either bitter irony or hard politics. Famous marble somewhere (Edward's homeland). |
 | **Réselia** | The other gun-bearing continent and the other conqueror. Opàl is Réselian — a *continental* identity, the scale of saying "European", and therefore a vague answer to give a stranger. |
 | **The third continent** *(unnamed)* | Homeland of the **Elsring**, exterminated ~800 years ago during the Rediscovery. Today: **a mix — some states independent, some still held as colonies.** The borders between free and held are the world's rawest wounds. |
 
 **Source landmasses — decided.** Lidia and Réselia are two separate, whole continents. **Réselia is the "Africa" continent** — Cevine, Parvaan, the Almani Corridor and the Fenes are all here. **Lidia is the "America" continent** — the Academy and Edward's marble homeland are here. They are not two halves of a single torn continent; that idea (formerly written below) was wrong and has been removed.
 
+## No fracture network
+
+The world has no web of drowned fractures cutting through its land; that earlier idea has been removed entirely, and the document describing it was deleted. Land is continuous within each continent, as on Earth. The Almani Corridor remains a single natural fracture and strait, and the Marreni basin remains the impact crater. Narrow channels in older map renders are artefacts, not canon.
+
 ## The Almani Corridor is internal to one continent, not between two
 
-**Correction.** An earlier version of this document claimed Lidia and Réselia were once a single landmass torn in two by the Doom, with the Corridor as the rift between them. That was wrong and has been removed along with everything that followed from it (the "same rock, same ancestral population" claim, the joint-genocide reasoning built on it, and the "Corridor is the one place they touch" framing). Do not reintroduce it.
+**Correction.** An earlier version of this document claimed Lidia and Réselia were once a single landmass torn in two by the Cataclysm, with the Corridor as the rift between them. That was wrong and has been removed along with everything that followed from it (the "same rock, same ancestral population" claim, the joint-genocide reasoning built on it, and the "Corridor is the one place they touch" framing). Do not reintroduce it.
 
-**What's actually true:** The Almani Corridor is the strait separating East and West Réselia. It is a naturally formed fracture, opened by the natural events of the Doom. Both shores belong to the *same* continent — Réselia. The Corridor is an internal strait within Réselia, not a gap between Lidia and Réselia. Cevine and Parvaan both sit on Réselia, on either shore of that internal strait — not on two different continents.
+**What's actually true:** The Almani Corridor is the strait separating East and West Réselia. It is a naturally formed fracture, opened by the natural events of the Cataclysm. Both shores belong to the *same* continent — Réselia. The Corridor is an internal strait within Réselia, not a gap between Lidia and Réselia. Cevine and Parvaan both sit on Réselia, on either shore of that internal strait — not on two different continents.
 
 **Naming note.** The strait itself doesn't have a settled name beyond "the Almani Corridor," which is specific and already fixed. Whether people also use "the Corridor" loosely for the wider stretch of water around it is still open.
 
@@ -28,7 +32,7 @@ Whoever holds the Corridor holds the choke point of that one continent's interna
 
 The single most important polity established so far.
 
-**Origin.** The first villages after the Doom sprang up here. Early trade routes formed between them. Cevine itself was only a village-town until Thalassus founded the kingdom. The surrounding polities varied: some were kingdoms, some chiefdoms, and some nothing organised at all. They united into Cevine both before and after Thalassus's reign, mostly after.
+**Origin.** The first villages after the Cataclysm sprang up here. Early trade routes formed between them. Cevine itself was only a village-town until Thalassus founded the kingdom. The surrounding polities varied: some were kingdoms, some chiefdoms, and some nothing organised at all. They united into Cevine both before and after Thalassus's reign, mostly after.
 
 **What that means:**
 
@@ -72,7 +76,7 @@ The wider population was not consulted; the great houses effectively fixed the c
 
 He extended the river network out to the (by then stabilized) surrounding rivers, letting Cevine apply its existing cave-trade experience to trade with the wider world. The Throne itself was carved into the Heartstone; the palace was built up around it and has since grown to the size of the original cavern, encompassing all of Old Cevine. The original cave and river network survives, physically, at the core of the present-day Royal Palace — but its exact location and extent are known to very few. The ruling House Karois-Marain formed later, when a Queen of Cevine (Thalassus Karois's line) married a King Consort of House Marain, merging the two names. Robert is the first person to bear the combined name — the son of that marriage.
 
-**Fixed geography.** Cevine's heartland is the western shore of the Corridor, and it controls the entire northern stretch of the Corridor on *both* shores — its territory does not stop at the water, it straddles it, which is the literal sense in which Cevine "is" the seam rather than a country next to one. The cavern that Cevine began in lies within a single mound on the north coast of the western shore, and the mound is the entirety of Cevine. The entrance is marked on the base map at about (1968, 528) on the 2200×1100 render of `maps/WORLD_sundered_shifted.png`. Cevine has only that one entrance, and Thalassus's ships are kept in the small bay to its west. The mound covers about 80,000 km². People do not go deep into the cavern, because it is dark and not an empty space, so the part actually used is only the area near the entry — shallow relative to the mound's full size, but still pretty deep.
+**Fixed geography.** Cevine's heartland is the western shore of the Corridor, and it controls the entire northern stretch of the Corridor on *both* shores — its territory does not stop at the water, it straddles it, which is the literal sense in which Cevine "is" the seam rather than a country next to one. The cavern that Cevine began in lies within a single mound on the north coast of the western shore, and the mound is the entirety of Cevine. The entrance is marked on the base map at about (1968, 528) on the 2200×1100 render of `maps/WORLD_sundered_shifted.png`. Cevine has only that one entrance, and Thalassus's ships are kept in the small bay to its west. The mound is about the size of Greater Tokyo's urban area as seen from satellite (roughly 8,500 km²), though only a small part of that area is actually inhabited. People do not go deep into the cavern, because it is dark and not an empty space, so the part actually used is only the area near the entry — shallow relative to the mound's full size, but still pretty deep. The bay west of the entrance keeps roughly its present size but is to be shaped naturally, not as a blob, when the map is regenerated.
 
 **Ethnic and linguistic composition.** Cevine is a blend of French, Italian and Spanish descent — the Fenes who migrated south as Europe sank (see `01-cataclysm/the-lost-continent.md`) — layered onto the Arabic-speaking Algerian population that was already on that stretch of coast before the migration. Cevine's culture, language and look should read as that specific mixture, not as generic "Europe."
 
@@ -86,7 +90,7 @@ Ouspré was the only port unfortified against sevaravirus. Roughly a third of Pa
 
 ## The Marreni Sea of the South — the impact basin
 
-**The Marreni is the crater**, and it lies in the **southern** part of the world, as its name has said all along. The strike that began the Doom landed here, and the sea fills the wound.
+**The Marreni is the crater**, and it lies in the **southern** part of the world, as its name has said all along. The strike that began the Cataclysm landed here, and the sea fills the wound.
 
 *(Generation: the impact is placed at roughly 46° S. Because the pole shift is applied before the strike, that is its final latitude on the finished map.)*
 
@@ -98,10 +102,10 @@ This retro-fits the manuscript exactly. From the text: *"the aquamarine eyes, as
 
 ### What this hands you
 
-- **The Doom is legible in the geography,** and nobody has read it. The basin is on every chart. Its ring of islands is charted. The compass failures are a known hazard sailors plan around. Not one person has connected the three.
+- **The Cataclysm is legible in the geography,** and nobody has read it. The basin is on every chart. Its ring of islands is charted. The compass failures are a known hazard sailors plan around. Not one person has connected the three.
 - **A hazard that is also a hiding place.** Anything that wants not to be found goes where instruments fail.
 - **A reader-facing seed of the best kind.** Every element is public, mundane and repeatedly mentioned; the conclusion is never drawn on the page. Readers can assemble it a full book before any character does. (See `07-reference/seeded-mysteries.md`.)
-- **A reason the "is the Doom over?" argument stays unresolved.** The one place that could answer it is the one place instruments do not work.
+- **A reason the "is the Cataclysm over?" argument stays unresolved.** The one place that could answer it is the one place instruments do not work.
 
 ### Open
 - Is the ring of islands inhabited? Whoever lives on the rim of the world's deepest water is a strange people with strange customs

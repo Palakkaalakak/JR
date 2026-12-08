@@ -45,7 +45,7 @@ The strongest seed you have, because the in-world argument gives readers a legit
 - A rival explanation that is *good*. It must not be obviously wrong
 
 ### The pole shift (Tier 1 — solvable, and quietly chilling)
-- A pre-Doom star chart matching nothing overhead. Shown once, unremarked
+- A pre-Cataclysm star chart matching nothing overhead. Shown once, unremarked
 - Two navigational instruments that disagree, treated as routine
 - An old text describing a place at a latitude nothing occupies now — cited by a character for a completely different reason
 
@@ -57,7 +57,7 @@ Her death produced the only unanimous act in the world's history. Someone benefi
 - Who proposed the school — currently unnamed, and the most consequential person of the age
 - The timing: how fast the Council convened after the murder. Too fast is a clue
 
-### The Doom's ending (Tier 2 — deliberately unanswerable in-world)
+### The Cataclysm's ending (Tier 2 — deliberately unanswerable in-world)
 Since nobody agrees whether it's over, readers get to hold a position the characters can't settle. Feed it: a port that silted within living memory, an insurer who won't write certain coasts, a charted shoal two charts disagree about.
 
 ### Red herrings (necessary)

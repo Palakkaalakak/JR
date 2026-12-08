@@ -2,16 +2,16 @@
 
 ## How the world is generated
 
-`generate_world.py` derives the world from **real Earth topography** — ETOPO1, NOAA's 1-arc-minute global elevation and bathymetry grid — and applies the Doom to it as a sequence of transformations.
+`generate_world.py` derives the world from **real Earth topography** — ETOPO1, NOAA's 1-arc-minute global elevation and bathymetry grid — and applies the Cataclysm to it as a sequence of transformations.
 
-This is not a geophysical simulation. A true finite-element model of crustal response and mantle convection is out of scope. What it *is* is Earth's actual terrain — with all the fractal character that makes real coastlines look real — deformed by processes that stand in for the Doom's mechanisms. The output is geologically plausible in its shapes because the input was geological, and unrecognisable because the deformation is severe.
+This is not a geophysical simulation. A true finite-element model of crustal response and mantle convection is out of scope. What it *is* is Earth's actual terrain — with all the fractal character that makes real coastlines look real — deformed by processes that stand in for the Cataclysm's mechanisms. The output is geologically plausible in its shapes because the input was geological, and unrecognisable because the deformation is severe.
 
 ### Pipeline
 
 | Stage | What it does | In-world meaning |
 |---|---|---|
 | **Load** | Real Earth elevation + bathymetry | The world before |
-| **Pole shift** | True rotation of the sphere about an arbitrary axis (three Euler angles), sampled through 3D unit vectors so the poles don't smear | **The Doom moved the axis.** Land changes latitude — tropics go under ice, polar waste becomes temperate. This is why the world had to be *rediscovered*: every chart, almanac and compass became wrong at once |
+| **Pole shift** | True rotation of the sphere about an arbitrary axis (three Euler angles), sampled through 3D unit vectors so the poles don't smear | **The Cataclysm moved the axis.** Land changes latitude — tropics go under ice, polar waste becomes temperate. This is why the world had to be *rediscovered*: every chart, almanac and compass became wrong at once |
 | **Impact** | Crater, ejecta ring, radial fracture spokes | The strike |
 | **Tectonic warp** | Multi-octave domain warping — every point displaced by a smooth vector field | Deep-time deformation, "baked in" for the look. *No such time passed in-story* |
 | **Platforms** | Broad regions ride high or founder, split hard by `separation` | Isostatic reorganisation. Keeps land in coherent continents divided by wide deep ocean |
@@ -26,7 +26,7 @@ This is not a geophysical simulation. A true finite-element model of crustal res
 
 The first version only *rolled* longitude and flipped the image. That disguises Earth but leaves every landmass at its original latitude, so climate and biome logic stay Earth's — which is exactly why early candidates still felt like Earth wearing a hat.
 
-A true spherical rotation moves land between the tropics and the poles. Nothing is at the latitude it was. And because it's canon — the Doom moved the axis — the map is not a trick played on the reader but a fact about the world.
+A true spherical rotation moves land between the tropics and the poles. Nothing is at the latitude it was. And because it's canon — the Cataclysm moved the axis — the map is not a trick played on the reader but a fact about the world.
 
 ### Why the parameters matter
 
@@ -82,7 +82,7 @@ Once a candidate is chosen, these are the fixed requirements the geography must 
 
 1. **Lidia and Réselia** — two large continents, set diagonal and offset, overlapping only where they meet at the Almani Corridor. Each therefore spans latitudes the other does not.
 2. **The Almani Corridor** — a narrow strait between them, the only practical passage. The world's throat.
-3. **Cevine** — territory on *both shores* of the Corridor. The cradle of the post-Doom world and its paramount power.
+3. **Cevine** — territory on *both shores* of the Corridor. The cradle of the post-Cataclysm world and its paramount power.
 4. **The third continent** — the Elsring homeland, across an ocean. Far enough that reaching it required the Rediscovery. Carries two competing names.
 5. **The Marreni Sea of the South** — deep, aquamarine, southern.
 6. **Parvaan** — formerly landlocked, adjacent to Cevine, with the Port of Ouspré now its outlet.
@@ -100,3 +100,12 @@ Once a candidate is chosen, these are the fixed requirements the geography must 
 | 3 | 32% | 157 | 5 | Rejected — one continent held 64% of all land |
 | 11 (warp 0.06) | 34% | 195 | 6 | Good balance (29/19/14/13/8/7), unrecognisable, but stringy — tendrils not continents |
 | *tuned batch* | | | | *pending* |
+
+---
+
+## Status after the repository became JR (read first)
+
+- **Drowned Fractures are removed from the world.** Any text above or any older render that mentions a fracture network, crazing, or "no continuous landmass" is obsolete. The only fracture left in canon is the Almani Corridor, a natural strait between East and West Réselia (internal to Réselia, not between Lidia and Réselia; older text above that says otherwise is wrong).
+- **`WORLD_sundered_shifted.png` / `_elevation.npy` remains the approved layout**, but it carries the fracture artefacts. Three fracture-free candidates exist: `V1_defractured.png` (the base map with channels filled; recommended), `V2_procedural.png`, `V3_earth.png`. Produced by `defracture.py`, `regen_procedural.py`, `regen_earth.py`.
+- **Cevine's mound** is about the size of Greater Tokyo's urban area (about 8,500 km²), not 80,000 km². Its single entrance is near (1968, 528) on the 2200×1100 map, with the natural-shaped bay to the west.
+- **Still to do:** refine V1, move the Cevine mound and bay to match, then generate climate layers (temperature and rainfall, biomes and farmland, rivers and lakes, ocean currents and sea ice). Azgaar's code may be used for these.

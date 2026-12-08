@@ -4,7 +4,7 @@ JR — the working world map.
 
 METHOD
 
-The world is Earth after the Doom. It is not a new planet invented from
+The world is Earth after the Cataclysm. It is not a new planet invented from
 scratch, and it is not Earth with the coastlines merely nudged. The
 continents are Earth's own, but they have been moved.
 
@@ -12,7 +12,7 @@ continents are Earth's own, but they have been moved.
      position and orientation, and set down again. Its internal terrain
      travels with it, so its mountains, valleys and shelf are still Earth's,
      but the arrangement of the world is new. ONE CONTINENT IS NOT REPLACED:
-     Europe is the landmass the Doom drowned, and it is simply absent.
+     Europe is the landmass the Cataclysm drowned, and it is simply absent.
   2. IMPACT. The Marreni basin, at 48 degrees south.
   3. DROWNING. Sea level falls, flooding lowlands and leaving highlands.
   4. CRAZING. The saltwater fracture network.

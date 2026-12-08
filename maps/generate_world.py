@@ -2,7 +2,7 @@
 """
 JR — world generation from real Earth topography.
 
-Takes ETOPO1 (real Earth elevation + bathymetry) and applies the Doom:
+Takes ETOPO1 (real Earth elevation + bathymetry) and applies the Cataclysm:
 
   1. IMPACT      an oceanic strike: crater, ejecta ring, radial fracturing
   2. WARP        large-scale tectonic deformation ("baked" for the look of deep
@@ -71,7 +71,7 @@ def sample(field, yy, xx):
     return ndimage.map_coordinates(field, [yy, xx], order=1, mode="grid-wrap")
 
 
-# ---------------------------------------------------------------- the Doom
+# ---------------------------------------------------------------- the Cataclysm
 
 def load_earth():
     f = netcdf_file(ETOPO, "r", mmap=True)
@@ -91,7 +91,7 @@ def spherical_rotate(z, alpha, beta, gamma):
     Every output pixel is converted to a unit vector, rotated, and read back
     from the source — so the poles behave correctly instead of smearing.
 
-    In-world this is the pole shift: the Doom left the axis in a new place,
+    In-world this is the pole shift: the Cataclysm left the axis in a new place,
     and north is not where it was.
     """
     h, w = z.shape
@@ -551,7 +551,7 @@ def despeckle(z, min_fraction=0.00012):
 def drown_a_continent(z, rank=1, margin=180.0):
     """The lost continent.
 
-    This world is Earth, and the Doom drowned land. It follows necessarily
+    This world is Earth, and the Cataclysm drowned land. It follows necessarily
     that some of Earth's original landmass never came back up. One continental
     platform is sunk just beneath the waves — shallow enough to be a plateau
     on any depth chart, deep enough that nobody has stood on it in 1,500 years.
@@ -707,7 +707,7 @@ def build(seed, land_fraction, warp, rift, impact_lat=-48.0, impact_lon=0.0,
     STAGE 2 - EDITS. Hand authoring: the Almani Corridor, and anything else
     the story requires that geology will not supply by chance.
 
-    STAGE 3 - FRACTURES. The crazing, applied last, to whatever land the Doom
+    STAGE 3 - FRACTURES. The crazing, applied last, to whatever land the Cataclysm
     and the editing left behind.
     """
     rng = np.random.default_rng(seed)

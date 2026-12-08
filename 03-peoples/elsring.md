@@ -30,10 +30,10 @@ The Elsring may not in fact be extinct. A population may have survived undergrou
 
 If this is used, two details make it work:
 
-**A subterranean population survives an impact winter.** Years of darkness and failed harvests kill surface populations and leave underground ones comparatively untouched. If the Elsring were already partly subterranean before the Doom, their survival is explained rather than coincidental, and so is the small size of the surface population the Rediscovery encountered.
+**A subterranean population survives an impact winter.** Years of darkness and failed harvests kill surface populations and leave underground ones comparatively untouched. If the Elsring were already partly subterranean before the Cataclysm, their survival is explained rather than coincidental, and so is the small size of the surface population the Rediscovery encountered.
 
 **The conquerors were not lying.** They killed everyone they could find and recorded the people as destroyed. They had no way of knowing what they had not found.
 
 Nobody on the surface suspects any of this. There is no rumour, no disputed account, and no order or family holding the secret. If hints are planted in the first book they must be environmental and unremarked — something noticed by a character and not thought about again.
 
-Open questions, should it ever be needed: whether they were underground before the Doom or went below during the extermination; what 800 years of isolation does to a technology; whether they observe the surface; what they call themselves, since *Elsring* is the conquerors' word; and whether they are politically unified or divided about what to do.
+Open questions, should it ever be needed: whether they were underground before the Cataclysm or went below during the extermination; what 800 years of isolation does to a technology; whether they observe the surface; what they call themselves, since *Elsring* is the conquerors' word; and whether they are politically unified or divided about what to do.
