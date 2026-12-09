@@ -2,6 +2,8 @@
 
 This is the plan for the finished product, taken from the author's Personal Project Product Research & Development Report. The report was based on case studies of three reference books (*The World of Ice and Fire*, *The Dune Encyclopedia*, *The Wheel of Time Companion*) and on how Martin, Herbert and Jordan built their worlds. Where this plan conflicts with older material in the repository, this plan wins.
 
+The full original report is saved verbatim in `product-research-report.md`.
+
 The product is an in-universe encyclopedia of the world of JR. The documents in this repository are the working canon it will be written from.
 
 ## Organisation
