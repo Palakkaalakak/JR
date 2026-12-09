@@ -1,12 +1,12 @@
 # The Lost Continent
 
-**A landmass that the Doom took and never gave back.** It lies beneath the sea today — a vast plateau shelving up to within a few hundred metres of the surface, and in places far less.
+**A landmass that the Cataclysm took and never gave back.** It lies beneath the sea today — a vast plateau shelving up to within a few hundred metres of the surface, and in places far less.
 
 ## Why it exists necessarily
 
 This is the part worth holding onto: **the lost continent is not an invented myth. It is a deduction.**
 
-The world is Earth. The Doom drowned land. It follows that some of Earth's original landmass never came back up. Anyone in this world who thinks clearly about the Doom for long enough arrives at the lost continent as a *conclusion*, not a legend — which is exactly the opposite of how Atlantis works in our world, and far more interesting.
+The world is Earth. The Cataclysm drowned land. It follows that some of Earth's original landmass never came back up. Anyone in this world who thinks clearly about the Cataclysm for long enough arrives at the lost continent as a *conclusion*, not a legend — which is exactly the opposite of how Atlantis works in our world, and far more interesting.
 
 It also means the evidence is real and available:
 
@@ -16,7 +16,7 @@ It also means the evidence is real and available:
 
 ## What that gives you
 
-**Theories, factions and cranks.** With no dominant church and no consensus on whether the Doom is even over, the lost continent is an open scholarly question that anyone may hold an opinion about. There will be:
+**Theories, factions and cranks.** With no dominant church and no consensus on whether the Cataclysm is even over, the lost continent is an open scholarly question that anyone may hold an opinion about. There will be:
 
 - scholars who have mapped the plateau's edge and argue about its extent
 - a faith or three for whom it is the drowned holy land, the punished place, or the world's true centre
@@ -38,6 +38,6 @@ That contrast is useful. The world is loudly obsessed with a puzzle it cannot so
 
 - How much of the former landmass is down there? A tenth? A third?
 - Is any of it *nearly* surfaced — reefs, shoals, an island that is the peak of a drowned range and is therefore the only piece anyone can stand on? (Strongly recommended. That island is a place.)
-- Was it inhabited before the Doom, and were there survivors from it? Refugees from a drowning continent would be a founding population somewhere.
+- Was it inhabited before the Cataclysm, and were there survivors from it? Refugees from a drowning continent would be a founding population somewhere.
 - Does anyone dive it, and how deep can this world's technology reach?
 - Which of the hundred-odd realms claims descent from it, and is the claim any good?

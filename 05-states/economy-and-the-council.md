@@ -6,9 +6,9 @@
 
 Two engines, and a multiplier.
 
-**Industry.** Whoever can *make* things — aircraft, medicines, weapons, machines — dominates whoever must buy them. This is the Dark Age lesson made permanent: knowledge was never scarce, capacity was. The powers that recovered manufacture first have stayed ahead ever since, because each advance made the incumbents richer rather than displacing them.
+**Industry.** Whoever can *make* things — aircraft, medicines, weapons, machines — dominates whoever must buy them. This is the Lonely Years lesson made permanent: knowledge was never scarce, capacity was. The powers that recovered manufacture first have stayed ahead ever since, because each advance made the incumbents richer rather than displacing them.
 
-**Trade.** Goods must move, and moving them is where fortunes are made and taxed. This puts the **Almani Corridor** at the centre of the world economy: the single strait where Lidia and Réselia touch, through which the traffic between them must pass. Cevine holds both shores. Cevine taxes the world.
+**Trade.** Goods must move, and moving them is where fortunes are made and taxed. This puts the **Almani Corridor** at the centre of the world economy: the strait separating East and West Réselia, through which the traffic between the two shores must pass. Cevine holds the northern stretch of the Corridor on both shores. Cevine taxes the world.
 
 **The multiplier: colonies and vassals.** Neither engine scales without them. Colonies on the third continent supply raw materials below market cost and consume finished goods above it — the classic closed circuit. Vassals do domestically what colonies do abroad: supply men, grain, ore and revenue upward while buying manufactures downward.
 
@@ -20,10 +20,11 @@ Two engines, and a multiplier.
 - **A state can be rich without being sovereign, and sovereign without being rich.** Edward's parents built a sovereign duchy famous for marble — a commodity state. Small, independent, and utterly dependent on someone else's industry and someone else's shipping.
 - **Ramwin teaches this.** Mathematics as the ratios of coercion and loyalty, economics as the thing that keeps a realm afloat. The curriculum is downstream of the economy.
 
+**Currency.** Each state has its own currency, as in the real world. Cevine's Bank (see `02-geography/world-structure.md`) is Cevine's own and issues Cevine's coin.
+
 ### Open
 - Where is heavy industry concentrated? Whoever holds it holds the world
 - Who controls shipping and insurance? In a trade economy that is quieter power than a fleet
-- Is there a currency, or many? A hundred-odd realms suggests many, and therefore banking
 - Does salvage from the drowned world still yield anything of value?
 
 ---
@@ -33,6 +34,8 @@ Two engines, and a multiplier.
 **It convened once. It has never met again.**
 
 All the rulers of the world, of every rank, gathered after the murder of Queen Renilda and voted — almost unanimously, for the first time in history — to found the Academy. Then it dissolved.
+
+*Not to be confused with Cevine's own Great Council* — a domestic body of Cevine's great houses, founded at Thalassus's enthronement specifically to constrain the Crown; today it is largely ceremonial. Same name, different scale: see `02-geography/world-structure.md`, "Origin of the Throne of Thalassus."
 
 ## Why this is the strongest choice
 

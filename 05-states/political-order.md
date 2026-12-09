@@ -24,9 +24,9 @@ The line between "small sovereign state" and "large vassal" is thin, contested, 
 
 ## Why the world is fragmented
 
-Because of how it was rebuilt. The Dark Age produced power at the scale of the valley and the harbour — whatever a strong family could hold and feed. When industry and communication recovered, those thousands of petty holdings consolidated only *partly*, into hundreds rather than dozens, because there was never a force capable of finishing the job.
+Because of how it was rebuilt. The Lonely Years produced power at the scale of the valley and the harbour — whatever a strong family could hold and feed. When industry and communication recovered, those thousands of petty holdings consolidated only *partly*, into hundreds rather than dozens, because there was never a force capable of finishing the job.
 
-There was no bourgeois revolution and no nationalism to sweep the map clean. Each technological leap made the incumbents richer instead of displacing them. **The map is a fossil of the Dark Age, running modern technology.**
+There was no bourgeois revolution and no nationalism to sweep the map clean. Each technological leap made the incumbents richer instead of displacing them. **The map is a fossil of the Lonely Years, running modern technology.**
 
 ## Consequences
 

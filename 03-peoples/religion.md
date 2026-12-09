@@ -1,10 +1,10 @@
 # Religion
 
-**Established: many faiths, no consensus.** No single church explains the Doom. Different continents, peoples and regions account for it differently, and none dominates.
+**Established: many faiths, no consensus.** No single church explains the Cataclysm. Different continents, peoples and regions account for it differently, and none dominates.
 
 ## Why this is the right answer
 
-The Doom scattered humanity into isolated pockets for centuries. Isolated pockets generate *their own* explanations — that is what people do in the dark. By the time the Rediscovery reconnected the world, every region had had three hundred years to become certain about something different. Religious plurality here is not a design choice; it is a **direct consequence of the Dark Age**, which is the mark of worldbuilding that holds.
+The Cataclysm scattered humanity into isolated pockets for centuries. Isolated pockets generate *their own* explanations — that is what people do in the dark. By the time the Rediscovery reconnected the world, every region had had three hundred years to become certain about something different. Religious plurality here is not a design choice; it is a **direct consequence of the Lonely Years**, which is the mark of worldbuilding that holds.
 
 ## What it means in practice
 
@@ -12,20 +12,20 @@ The Doom scattered humanity into isolated pockets for centuries. Isolated pocket
 
 **No church can suppress a heresy.** With no dominant faith there is no inquisition, so unorthodox thought can exist openly. It also means such thought can simply be ignored, which is in practice a more effective form of suppression than persecution: an unpopular idea becomes one school among hundreds rather than a target.
 
-**Cevine's advantage compounds.** As the cradle of the post-Doom world, Cevine's own tradition carries a prestige the others cannot claim — its faith, whatever it is, is the one that was there first. That is soft power on a scale nobody can replicate.
+**Cevine's advantage compounds.** As the cradle of the post-Cataclysm world, Cevine's own tradition carries a prestige the others cannot claim — its faith, whatever it is, is the one that was there first. That is soft power on a scale nobody can replicate.
 
 ## The families of belief to develop
 
 Rough taxonomy; most regions will hold a blend.
 
-| Strand | Holds that the Doom was | Consequence |
+| Strand | Holds that the Cataclysm was | Consequence |
 |---|---|---|
 | **Punitive** | Judgement on the old world's pride | Recovered technology is morally suspect; a brake on progress |
 | **Probative** | A test, a proving-ground | Justifies hierarchy — those who rose were meant to. The aristocracy's favourite theology |
-| **Venerative** | The end of a holy age | The old Earth itself is sacred; ruins are relics, surviving books scripture, Latin and Greek sacred languages |
+| **Venerative** | The end of a holy age | The old Earth itself is sacred; ruins are relics, surviving books scripture; Latin and Greek as sacred languages is possible here but not necessarily common |
 | **Indifferentist** | Nothing. An accident | Rare and unpopular |
 
-The fourth position is worth noting because it is the historically accurate one and also the least popular. A doctrine which holds that the Doom meant nothing is a difficult thing to preach in a world that was built out of the wreckage, and its adherents are correspondingly few.
+The fourth position is worth noting because it is the historically accurate one and also the least popular. A doctrine which holds that the Cataclysm meant nothing is a difficult thing to preach in a world that was built out of the wreckage, and its adherents are correspondingly few.
 
 ## Open
 
@@ -33,4 +33,4 @@ The fourth position is worth noting because it is the historically accurate one 
 - Does anyone worship the impact site itself? Is the crater known? Visited? Forbidden?
 - What did the **Elsring** believe? (Historical question only; see `03-peoples/elsring.md`.)
 - Where does Queen Renilda's murder sit? A death that produced a unanimous act of the world's rulers has the shape of a martyrdom, and someone will already be making her one.
-- Is there a faith that says the sea is still moving — that the Doom is not over?
+- Is there a faith that says the sea is still moving — that the Cataclysm is not over?

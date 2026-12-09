@@ -1,12 +1,12 @@
-# The Doom
+# The Cataclysm
 
-**Working name.** *The Doom* is the common word for the event. Scholars and the various faiths use longer names, and these differ by region, which is itself a useful piece of worldbuilding.
+**Name.** *The Cataclysm* is the official name of the event, in the documents and in the world. Scholars and the various faiths may use longer names, and these differ by region.
 
-The Doom is dated to year 0. All dates in these documents are given in years After the Cataclysm (AC). The present day of the first book is approximately 1500 AC.
+The Cataclysm is dated to year 0 AC, which is also 400 BR (see `04-history/chronology.md` for the dating systems). Dates in these working documents are given in years After the Cataclysm (AC) unless stated otherwise. The present day of the first book is approximately 1500 AC.
 
 ---
 
-## 1. What the Doom had to accomplish
+## 1. What the Cataclysm had to accomplish
 
 The event was designed backwards from five requirements:
 
@@ -18,7 +18,7 @@ The event was designed backwards from five requirements:
 
 ## 2. The structure of the event
 
-The Doom was not a single catastrophe. It was a coincidence of several separate processes, each of which was ordinary in itself, which happened to occur within the same few decades.
+The Cataclysm was not a single catastrophe. It was a coincidence of several separate processes, each of which was ordinary in itself, which happened to occur within the same few decades.
 
 The first of these was a geomagnetic reversal, which was already overdue and had already begun. The others were an oceanic impact, the tsunami that followed it, the years of darkened sky and failed harvests that followed that, and the failure of crust that was already under strain. Any one of these would have been survivable. Their combination was not, because each of the redundancies a civilisation relies upon assumed that the others were still functioning.
 
@@ -28,11 +28,11 @@ It makes the end of the old world a matter of chance rather than of design or ju
 
 It explains why so little could be saved. A society can absorb the loss of its ports, or a decade of poor harvests, or the loss of reliable navigation. It cannot absorb all of them at once.
 
-It also guarantees that the faiths of the present day will never agree about what happened, because each of them can point to a different component of the Doom and be partly correct. No single account can be refuted, since every account describes something real.
+It also guarantees that the faiths of the present day will never agree about what happened, because each of them can point to a different component of the Cataclysm and be partly correct. No single account can be refuted, since every account describes something real.
 
 ## 3. The geomagnetic reversal
 
-The Doom's first element was a geomagnetic reversal of the ordinary, periodic kind. Earth's magnetic poles exchange places on a timescale of hundreds of thousands of years, and such a reversal was long overdue. It would have happened regardless of anything else, and it had already begun before the impact.
+The Cataclysm's first element was a geomagnetic reversal of the ordinary, periodic kind. Earth's magnetic poles exchange places on a timescale of hundreds of thousands of years, and such a reversal was long overdue. It would have happened regardless of anything else, and it had already begun before the impact.
 
 It is important to be precise about what this does and does not involve. A magnetic reversal is not a physical movement of the planet. The rotational axis does not shift, no continent changes latitude, and no climate zone moves. The reversal's effects are navigational and biological rather than geological or meteorological.
 
@@ -54,7 +54,7 @@ An asteroid struck deep ocean. Its consequences unfolded on three timescales.
 
 **Over decades and centuries,** the crust — already strained — gave way. Continental shelves subsided, sections of ocean floor rose, and displaced water redistributed itself. The coastline of the world was not merely altered but made unrecognisable, and it continued to move for several generations afterwards.
 
-The crater left by the impact is the basin now occupied by the **Marreni Sea**, in the southern part of the world. See `02-geography/world-structure.md`.
+The crater left by the impact is the basin now occupied by the **Marreni Sea**, in the southern part of the world. In-world, this is not established knowledge: there are theories of an asteroid impact, but nobody has conclusively proved that it happened or where. See `02-geography/world-structure.md`.
 
 ## 5. Why the world had to be rediscovered
 
@@ -72,11 +72,11 @@ What survives of that older knowledge exists in manuscripts, and those manuscrip
 
 **The map is rearranged.** Landmasses sank, rose, warped and shifted, so the finished world keeps each continent's underlying geology while placing it somewhere unrecognizable relative to the others — close enough to Earth that a continent studied on its own still reads as Earth's, far enough that the globe as a whole does not.
 
-**Knowledge was preserved but rendered unusable.** A book requires only a shelf. A factory requires ore, fuel, power, transport and a large trained workforce. The Doom destroyed the second while leaving the first largely intact. The bottleneck in the centuries that followed was never a lack of understanding; it was a lack of means.
+**Knowledge was preserved but rendered unusable.** A book requires only a shelf. A factory requires ore, fuel, power, transport and a large trained workforce. The Cataclysm destroyed the second while leaving the first largely intact. The bottleneck in the centuries that followed was never a lack of understanding; it was a lack of means.
 
-**Knowledge preservation was not total, though.** In the years before the Doom, AI data centres had been digitising books at mass scale — destroying the spine, scanning each page, then pulping what remained — as part of feeding training data to their models. Some of what those centres processed no longer existed as physical books by the time of the Doom, only as data on servers that lost power in the collapse and were never recovered. This is the excuse for some knowledge simply not surviving in any form.
+**Knowledge preservation was not total, though.** In the years before the Cataclysm, AI data centres had been digitising books at mass scale — destroying the spine, scanning each page, then pulping what remained — as part of feeding training data to their models. Some of what those centres processed no longer existed as physical books by the time of the Cataclysm, only as data on servers that lost power in the collapse and were never recovered. This is the excuse for some knowledge simply not surviving in any form.
 
-What did survive, survived unevenly. Surviving books gave the post-Doom world general knowledge rather than exhaustive detail — people knew a combustion engine existed and roughly how it worked, without every book on the specific engineering inside a given car having survived. It took centuries longer, as recovery progressed, for people to work out how to pull data off dead old-world servers — and only once that became possible did the more detailed, digitally-stored knowledge become available again, on top of what the books had already given back. This is why the modern world's technology is uneven rather than uniform: horses and supercars on the same road, windmills next to an airport. Different pieces of the old world's knowledge came back on different timelines, and industry and population never grew back to a scale that could apply all of it evenly.
+What did survive, survived unevenly. Surviving books gave the post-Cataclysm world general knowledge rather than exhaustive detail — people knew a combustion engine existed and roughly how it worked, without every book on the specific engineering inside a given car having survived. It took centuries longer, as recovery progressed, for people to work out how to pull data off dead old-world servers — and only once that became possible did the more detailed, digitally-stored knowledge become available again, on top of what the books had already given back. This is why the modern world's technology is uneven rather than uniform: horses and supercars on the same road, windmills next to an airport. Different pieces of the old world's knowledge came back on different timelines, and industry and population never grew back to a scale that could apply all of it evenly.
 
 **Very few ruins remain,** for three reasons. Most of the old world's major cities were coastal and are now underwater at depths from which nothing is recovered. What survived on land was systematically stripped for materials over the following centuries, so ruins were not preserved but consumed. Fifteen centuries of weather accounts for the remainder, since neither concrete nor steel endures that long without maintenance.
 
@@ -86,8 +86,7 @@ A farmer ploughing a field today therefore turns up almost nothing. The occasion
 
 ## 7. Open questions
 
-- Is the impact site known and identified as such in the present day, or merely charted as a deep sea?
-- Which of the faiths attribute the Doom to punishment, and which to accident?
+- Which of the faiths attribute the Cataclysm to punishment, and which to accident?
 - How long did the magnetic transition last, and had it finished before the Rediscovery began?
 - Did anyone record the field's behaviour during the reversal? Such a record would be extremely valuable.
 - Is the sea finished moving, or is it still settling? There is no consensus on this in the present day.

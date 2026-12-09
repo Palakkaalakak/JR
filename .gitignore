@@ -1,3 +1,5 @@
 *.tmp
 .DS_Store
 maps/__pycache__/
+maps/V2_procedural_elevation.npy
+maps/V3_earth_elevation.npy

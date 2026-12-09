@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-Physically-motivated models for the Doom.
+Physically-motivated models for the Cataclysm.
 
 None of this is a true geophysical simulation — no finite elements, no mantle
-rheology, no shock hydrocode. But several of the Doom's consequences follow
+rheology, no shock hydrocode. But several of the Cataclysm's consequences follow
 from closed-form physics that CAN be computed honestly, and doing so produces
 patterns that are correlated in the way real ones would be, rather than
 independently invented.
