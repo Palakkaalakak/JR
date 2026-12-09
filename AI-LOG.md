@@ -30,23 +30,20 @@ Shared change log for every AI that works in this repository: Claude sessions, s
 
 ## Log
 
-### 2026-12-09 — Claude (Sonnet 5.5, Claude Code) — Canon read-through and stale-fact sweep
+### 2026-12-09 — Claude (Sonnet 5.5, Claude Code) — Canon read-through, branch consolidation, AI log
 
 - **Requested by:** author
 - **Files changed:**
-  - `05-states/economy-and-the-council.md` — the Almani Corridor is no longer described as the strait where Lidia and Réselia touch; it is now the strait internal to Réselia, matching `02-geography/world-structure.md`
-  - `02-geography/world-structure.md` — removed the dangling "(per the table above)" after the Faring/Faringale line; no such table exists in the file
-  - `03-peoples/religion.md` — "Latin and Greek sacred languages" changed to English as a sacred language, matching the English-as-scholarly-language canon
-  - `03-peoples/elsring.md` — "a thousand years" figures aligned to the 800-year anchor: first encounter ~900 years ago, survival/isolation periods 800 years
-  - `03-peoples/names-and-languages.md` — "a thousand years" changed to roughly nine hundred (since first contact); removed the claim that Romance was the language of the preserved books and that Latin and Greek remain available to scholars; the books are in English
   - `AI-LOG.md` — created
-- **Decisions logged (author's):** none new. The 800-year anchor and English as scholarly language were already canon.
+  - `HANDOFF.md` — added instructions to keep this log, to write the docs in plain objective encyclopaedic prose, and to keep all work on one branch
+  - `.claude/settings.local.json` — merge conflict resolved by keeping the permission entries from both sides
+- **Branches:** merged `origin/claude/handoff-manuscript-setup-vyrjho` (the most current canon: JR and Cataclysm renames, encyclopedia plan, currency and Bank material, Almani Corridor as a fracture between East and West Réselia) into this branch. `master` and `origin/claude/jr-worldbuilding-planning-p4utty` were already ancestors. `master` was then fast-forwarded to this branch.
+- **Decisions logged (author's):** all work is kept on one branch, merged into the most up-to-date version; the docs are written in plain objective prose because they are source material for the in-universe encyclopedia.
+- **Discarded work:** small edits made earlier in the session to `05-states/economy-and-the-council.md`, `02-geography/world-structure.md`, `03-peoples/religion.md`, `03-peoples/elsring.md` and `03-peoples/names-and-languages.md` were thrown away, because the handoff branch already contained its own fixes for the same stale items.
 - **Subagents used:** none
-- **Checks run:** repo-wide grep for "thousand years", "Latin", "Greek", "touch", "table above" in the doc directories before and after the edits.
+- **Checks run:** `git merge-base --is-ancestor` for each remote branch and `master`; conflict markers searched for after the merge; the settings JSON parsed.
 - **Open / unverified:**
-  - `02-geography/continents.md` size/centroid table is flagged stale in the file and not recomputed; the "move the Elsring continent north" map edit is still listed as pending
-  - `02-geography/the-lost-continent.md` does not state that the lost continent is Europe (the `01-cataclysm` version does) and some of its open questions are answered there
-  - `02-geography/the-drowned-fractures.md` ("no continuous landmass anywhere") was only skimmed, not checked against the other geography files
-  - `01-cataclysm/OPEN-QUESTIONS.md` is mostly answered; `HANDOFF.md` also points to a `07-reference/OPEN-QUESTIONS.md` that does not exist
-  - `names-and-languages.md` coinage rule 5 of the coinage rules still says "Latin or Greek" for institutional and classical names (Thalassus); left as a naming convention, not a spoken-language claim
+  - The canon files were read before the merge, on the stale base. They have not been re-read since the merge, so any summary of canon given earlier in the session may be out of date.
+  - Stale items listed in `HANDOFF.md` notes: `05-states/economy-and-the-council.md` ("Cevine taxes the world"), the size/centroid table in `02-geography/continents.md`, upper sections of `maps/README.md`.
+  - Nothing has been pushed to `origin`.
 - **Commit:** see git log
