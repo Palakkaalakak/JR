@@ -38,6 +38,8 @@ Every one of these files is kept current — when a fact changes, the file is ed
 - **I make final calls on ambiguous or ret-conned things fast and expect them acted on immediately** — e.g. changing the manuscript's own stated figures ("it's my manuscript, I'll change it to 800"), fixing wrong geography I never actually said, renaming or reassigning things. Don't push back on this kind of authorial decision; just execute it and propagate the change everywhere it appears.
 - **I like maximal token efficiency and minimal ceremony** in ongoing work: small targeted edits over full-file rewrites, commit+push without asking permission each time (I've never objected to this), short replies over long ones once we're in a working rhythm — save the longer, more considered replies for genuinely new topics or when I explicitly ask for discussion/opinion.
 
+**Keep the AI log.** After any batch of changes, append an entry to `AI-LOG.md` following its template: files changed, author decisions logged, subagents used (type, model, task, result), checks run, open items. Read its rules before the first entry.
+
 Please continue helping me build this world from here, following everything above.
 
 ## Paste to here
