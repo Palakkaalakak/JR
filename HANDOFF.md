@@ -57,7 +57,7 @@ I am writing **JR** (working title), the first book of a series, set on Earth ab
 
 ### Other work products
 
-- A 31-slide summary deck (`JR_World_Summary.pptx`) was built earlier outside the repository. It still says "Doom" and "Dark Age", shows fractures and the 80,000 km² mound; it needs updating if reused.
+- A 31-slide summary deck (`JR_World_Summary.pptx`) was built earlier outside the repository. It still uses the old names "Doom" and "Dark Age", shows fractures and the 80,000 km² mound; it needs updating if reused.
 - The encyclopedia table of contents is drafted only through "The Lonely Years" header; later chapters, the Preface text and the Arstian historian's identity ("His Grace [name] of House Arstian") are not yet written.
 
 Please continue from here, following all of the above.

@@ -17,7 +17,7 @@ This was **coincidence, not design** — but it is worth keeping, because it is 
 It also quietly reinforces something already true: the Academy sits on a conquering continent, in a particular country, among a particular people, staffed by locals who are nobody's vassals. "Neutral ground" was never neutral.
 
 **Further options for what the wider pattern means:**
-- A conquering elite spread over a Germanic-speaking substrate during or after the Dark Age
+- A conquering elite spread over a Germanic-speaking substrate during or after the Lonely Years
 - Romance survived as the language of the *preserved books* — so the families who could read them became the aristocracy, and their prestige dialect became noble naming
 - Simple prestige imitation: the aristocracy names itself in the old classical manner because that is what nobility does
 
