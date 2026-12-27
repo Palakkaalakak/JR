@@ -37,14 +37,22 @@ Explicit references ("See page 43, 'On x, y and z'") where useful, and implicit 
 
 Maps, poems, images of artefacts, portraits, genealogies, diagrams, historical documents, illustrations, heraldry and more, integrated with the relevant entries and captioned with significance, origin or context in the fictional world. The author expects visual material (maps especially) to be made with AI; poems and similar texts may be written by hand.
 
-## Table of contents draft (placeholders in [])
+## Table of contents draft (the author's current version; placeholders in [])
 
-1. **Preface.** Introduces the text as a recounting from the Grand Duchy of Arstiren, written under "His Grace [name] of House Arstian…" with titles. Establishes the author's biases, opinions on historical controversies, dating conventions, place of writing, sources and circumstances of composition. May admit errors or uncertainty, and introduces information needed to read the book, including its conventions.
-2. **Introduction.** A broad historical overview: major civilisations, peoples, states, eras and defining developments, without deep detail.
-3. **The World Before the Cataclysm (BC).** Sections: Geography; Civilisation & Politics; Society; Religion & Beliefs; Culture & Knowledge. Describes the old-world map (possibly with an image), the state of civilisation (peoples, settlements, government), social customs and everyday life, major religions and superstitions and how they shaped later civilisations, and the arts, achievements and technology of the pre-Cataclysm peoples.
-4. **The Cataclysm, 0 AC / 400 BR.** Sections: The Meteor; The Poles; The Crust; The Immediate Consequences. Explains the impact, the geomagnetic reversal and the crust failure, which happened together, and how they changed the map and later societies. Also covers immediate consequences: the migration of the Fenes, the Years of Long Winter, the isolated villages, and Cevine (foreshadowed).
-5. **The Lonely Years, 0 – 400 AC / 400 BR – 0 AR.** Category header; contents not yet drafted. Later chapters are not yet drafted either.
-6. **Bibliography.**
+Each entry gives the element, its sub-headings where it has any, and its purpose.
+
+1. **Preface.** Introduces the text as an in-universe historical recounting from the Grand Duchy of Arstiren, written under "His Grace XY of House Arstian…" with appropriate titles. Establishes the author's biases, opinions on historical controversies, dating conventions, writing location, sources, and circumstances of composition. May acknowledge errors or uncertainties to enhance authenticity, establish immersion, and subtly introduce information necessary for understanding the text, including fourth-wall information regarding the book's conventions.
+2. **Introduction.** Provides a broad historical overview of the world, introducing its major civilisations, peoples, states, historical eras, and defining developments. Establishes the general historical landscape and gives the reader sufficient background to understand the individual entries, without delving deeply into any particular subject.
+3. **The World Before the Cataclysm, BC** (category header). Sub-headings: Geography; Civilisation & Politics; Society; Religion & Beliefs; Culture & Knowledge.
+   - Geography describes the map and may include images of the old-world map. Civilisation & Politics describes the state of civilisation: peoples, settlements, government. Society covers social customs, organisation and everyday life.
+   - Religion & Beliefs recounts major religions and superstitions and explains how they influenced future civilisations.
+   - Culture & Knowledge recounts the arts and achievements of the pre-Cataclysm peoples alongside their technological levels.
+4. **The Cataclysm, 0 AC or 400 BR** (category header). Sub-headings: The Meteor; The Poles; The Crust; The Immediate Consequences.
+   - Describes, analyses and explains the events that made up the Cataclysm, and how each combined to end the old world and lead to the current world map. This includes the meteor impact, the geomagnetic reversal and the crust failure, which happened simultaneously, and how they changed the map and influenced future societies.
+   - The Immediate Consequences briefly describes, analyses and explains the migration of the Fenes, the Years of Long Winter, the isolated village situation, Cevine (foreshadowing) and similar developments, and how these influenced the future.
+5. **The Lonely Years, 0 to 400 AC or 400 BR to 0 AR** (category header). No sub-headings drafted yet.
+6. Later chapters: not yet drafted.
+7. **Bibliography.**
 
 ## Method the report took from the case studies
 
