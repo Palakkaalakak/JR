@@ -43,6 +43,10 @@ I am writing **JR** (working title), the first book of a series, set on Earth ab
 - The Karois were only among the strongest houses, never de facto rulers. The treasure Thalassus brought back was openly known, and a reason for the voyage. Cevine before Thalassus was a village-town (not a kingdom); the surrounding polities were some kingdoms, some chiefdoms, some nothing organised, and most united into Cevine after his reign began. Cevine is a cavern with exactly one entrance, not a walled harbour. Each state has its own currency. Cevine's Great Council is largely ceremonial today, and is not the same body as the one-time world Great Council. Lidia and Réselia were never one torn landmass.
 - "Thousand years" in the myth is a round-up of about 800 years. Latin and Greek as sacred languages are possible, not necessarily common.
 
+- **Keep the AI log.** After any batch of changes, append an entry to `AI-LOG.md` following its template: files changed, author decisions logged, subagents used (type, model, task, result), checks run, open items. Read its rules before the first entry.
+- **Writing style for the docs:** plain, objective, encyclopaedic prose, no dramatic or rhetorical language. The docs are source material for the in-universe encyclopedia (`07-reference/encyclopedia-plan.md`).
+- **One branch only:** merge all work into a single branch; do not leave work on separate branches.
+
 ### Map work (in progress)
 
 - Approved layout: `maps/WORLD_sundered_shifted.png` and `_elevation.npy`. It was made by many manual translations; the pipeline cannot reproduce it, so do not regenerate it from scratch. Edit arrays directly with before/after checks.

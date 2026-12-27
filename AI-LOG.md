@@ -1,0 +1,49 @@
+# AI log
+
+Shared change log for every AI that works in this repository: Claude sessions, subagents, other assistants. Add an entry for every session that changes, creates, deletes or investigates anything here. The log exists so the next AI (or the author) can see what was done and why without re-reading the whole repo.
+
+## Rules
+
+1. **Append a new entry at the bottom** of the log when you finish a batch of work. Do not edit or delete earlier entries; if one was wrong, add a correction entry that refers to it.
+2. **Log what changed, not how it felt.** Plain, factual wording, same style as the docs.
+3. **Name every file touched** and say what changed in it, in one line each.
+4. **Record author decisions.** If the author stated a new fact or ruling, note it and where it was written into the docs. Do not log guesses as decisions.
+5. **Record subagents.** If you launched any subagent, list: the agent type, the model, the task in one line, and what it returned or changed. Anything a subagent changed counts as your change; verify it before logging it as done.
+6. **Record open items and anything unverified.** Say what you did not check or did not finish.
+7. **Never log secrets or personal data.**
+8. **Do not use this file as canon.** Facts live in the numbered doc directories. This file only records activity.
+
+## Entry template
+
+```
+### YYYY-MM-DD — <AI name and model> — <short title>
+
+- **Requested by:** author / another AI / own initiative
+- **Files changed:**
+  - `path` — what changed
+- **Decisions logged (author's):** none / list
+- **Subagents used:** none / `<agent type>` (<model>) — <task> — <result>
+- **Checks run:** what was verified, e.g. grep for old phrasing, counts
+- **Open / unverified:** none / list
+- **Commit:** short hash or "not committed"
+```
+
+## Log
+
+### 2026-12-09 — Claude (Sonnet 5.5, Claude Code) — Canon read-through, branch consolidation, AI log
+
+- **Requested by:** author
+- **Files changed:**
+  - `AI-LOG.md` — created
+  - `HANDOFF.md` — added instructions to keep this log, to write the docs in plain objective encyclopaedic prose, and to keep all work on one branch
+  - `.claude/settings.local.json` — merge conflict resolved by keeping the permission entries from both sides
+- **Branches:** merged `origin/claude/handoff-manuscript-setup-vyrjho` (the most current canon: JR and Cataclysm renames, encyclopedia plan, currency and Bank material, Almani Corridor as a fracture between East and West Réselia) into this branch. `master` and `origin/claude/jr-worldbuilding-planning-p4utty` were already ancestors. `master` was then fast-forwarded to this branch.
+- **Decisions logged (author's):** all work is kept on one branch, merged into the most up-to-date version; the docs are written in plain objective prose because they are source material for the in-universe encyclopedia.
+- **Discarded work:** small edits made earlier in the session to `05-states/economy-and-the-council.md`, `02-geography/world-structure.md`, `03-peoples/religion.md`, `03-peoples/elsring.md` and `03-peoples/names-and-languages.md` were thrown away, because the handoff branch already contained its own fixes for the same stale items.
+- **Subagents used:** none
+- **Checks run:** `git merge-base --is-ancestor` for each remote branch and `master`; conflict markers searched for after the merge; the settings JSON parsed.
+- **Open / unverified:**
+  - The canon files were read before the merge, on the stale base. They have not been re-read since the merge, so any summary of canon given earlier in the session may be out of date.
+  - Stale items listed in `HANDOFF.md` notes: `05-states/economy-and-the-council.md` ("Cevine taxes the world"), the size/centroid table in `02-geography/continents.md`, upper sections of `maps/README.md`.
+  - Nothing has been pushed to `origin`.
+- **Commit:** see git log
