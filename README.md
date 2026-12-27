@@ -22,6 +22,10 @@ The story takes place on **Earth**, long after a geological catastrophe so large
 | `manuscript/` | The manuscript itself (work in progress) |
 | `maps/` | Map generation scripts, the approved base map, regenerated candidates, Azgaar exports |
 
+## Where to start
+
+`SUMMARY.md` summarises everything established so far. `HANDOFF.md` is for picking the project up with another assistant, and `AI-LOG.md` records what each assistant has changed.
+
 ## The product
 
 The finished work is planned as an in-universe encyclopedia narrated by the historian of the Grand Duchy of Arstiren. Its structure, dating system (BR/AR/AC/BC) and contents are in `07-reference/encyclopedia-plan.md`. For picking this project up from another assistant, start with `HANDOFF.md`.

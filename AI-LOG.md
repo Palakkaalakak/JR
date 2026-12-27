@@ -47,3 +47,19 @@ Shared change log for every AI that works in this repository: Claude sessions, s
   - Stale items listed in `HANDOFF.md` notes: `05-states/economy-and-the-council.md` ("Cevine taxes the world"), the size/centroid table in `02-geography/continents.md`, upper sections of `maps/README.md`.
   - Nothing has been pushed to `origin`.
 - **Commit:** see git log
+
+### 2026-12-27 — Claude (Sonnet 5.5, Claude Code) — Rename to JR and Cataclysm, dating, no fractures, summary
+
+- **Requested by:** author
+- **Files changed:**
+  - All docs and map scripts — "Doom" renamed to "Cataclysm"; `01-cataclysm/the-doom.md` renamed to `the-cataclysm.md`; "Dark Age" renamed "The Lonely Years" (one possibly real-history use left in `03-peoples/names-and-languages.md`)
+  - `04-history/chronology.md` — added the dating systems section (BR/AR/AC/BC, Arstian interpretation)
+  - `02-geography/the-drowned-fractures.md` — deleted; `02-geography/world-structure.md` — added "No fracture network", mound size set to about Greater Tokyo's urban area (about 8,500 km²), bay note
+  - `maps/README.md` — status section appended
+  - `07-reference/encyclopedia-plan.md`, `07-reference/product-research-report.md` — created from the author's report (report saved verbatim)
+  - `HANDOFF.md` — rewritten; `README.md` — product and start-here sections; `SUMMARY.md` — created
+- **Decisions logged (author's):** Cataclysm is the official name; repository is JR; fractures removed from the world; mound size; dating system and Lonely Years from the report.
+- **Subagents used:** none
+- **Checks run:** grep for "Doom", "Dark Age", fracture and 80,000 references; merged `origin/master` (author's edits to `canon-from-manuscript.md`, `README.md`, `AI-LOG.md`) with no conflicts.
+- **Open / unverified:** push goes to branch `claude/handoff-manuscript-setup-vyrjho` only, because this session cannot push to `master` or to the renamed JR repository. The map regeneration and climate layers, the deck update, and the stale items in `HANDOFF.md` are not done.
+- **Commit:** see git log

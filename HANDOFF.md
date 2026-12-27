@@ -10,6 +10,7 @@ I am writing **JR** (working title), the first book of a series, set on Earth ab
 
 ### Read first, in this order
 
+0. `SUMMARY.md` — a plain-prose summary of everything established so far; read it for orientation, then the detailed docs.
 1. `07-reference/encyclopedia-plan.md` — the product plan from my research report. It overrides older repository text where they conflict.
 2. `04-history/chronology.md` — the era table, the four dating systems and the long timeline.
 3. `01-cataclysm/the-cataclysm.md` — the five-process mechanism. In-world the asteroid impact is only a theory.
