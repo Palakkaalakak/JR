@@ -102,3 +102,22 @@ Shared change log for every AI that works in this repository: Claude sessions, s
 - **Checks run:** verified the relevant passages in the preface and existing political-history records before editing; checked the updated files after committing.
 - **Open / unverified:** the preface itself does not state the Great Council's vote tally; the political-history record retains "almost unanimously". Arstiren's continent remains unspecified.
 - **Commit:** see git log
+
+
+### 2026-12-29 — ChatGPT (GPT-6) — Clarify the Academy's ceremonial patronage and shared funding
+
+- **Requested by:** author
+- **Files changed:**
+  - `05-states/arstiren.md` — clarified that Adran's title as Patron and Protector is mostly ceremonial and that all participating nations fund the Academy equally.
+  - `05-states/economy-and-the-council.md` — recorded equal national contributions and clarified that Arstiren is not the Academy's sole source of funding.
+  - `05-states/political-order.md` — added the shared funding arrangement and ceremonial nature of Adran's title to the Academy's present-day status.
+  - `07-reference/encyclopedia-plan.md` — updated the interpretation of the Preface's Patron and Protector wording.
+  - `README.md` — updated the Academy summary.
+  - `SUMMARY.md` — updated the Academy and Arstiren summaries.
+  - `HANDOFF.md` — updated the continuing-canon note.
+  - `AI-LOG.md` — appended this clarification.
+- **Decisions logged (author's):** Adran's title as Patron and Protector is mostly ceremonial; the Academy is financed equally by all participating nations.
+- **Subagents used:** none
+- **Checks run:** updated all current summary and world-bible references to the Academy's patronage, protection and funding.
+- **Open / unverified:** the detailed form of the Academy's budget, collection mechanism and operational security arrangements were not specified.
+- **Commit:** see git log
