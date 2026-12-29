@@ -29,6 +29,10 @@ Two engines, and a multiplier.
 
 ---
 
+## The Academy's funding
+
+The Academy is financed collectively by all participating nations, each contributing an equal share. Its location in the neutral Fenlands of Arstiren provides a host independent of the participating nations' competing interests. Grand Duke Adran's designation as Patron and Protector is mostly ceremonial and should not be read as making Arstiren the Academy's sole patron or source of funding.
+
 ## The Great Council
 
 **It convened once. It has never met again.**
@@ -45,7 +49,7 @@ That gives you:
 
 - **The children are the entire inheritance.** Sixty heirs in a glass building are not one initiative among several. They are the whole of what the world managed. If they fail, nothing else was built.
 - **The adults have already given up.** They did the impossible thing once and went home. Everything they said in that room about peace and unity was true when they said it and has not been acted on since. Mrs Herseworth's "your parents could not create a world of harmony, but they hope that you will" is the confession of a generation that tried exactly once.
-- **The Academy is protected by Arstiren.** It is located in the Fenlands, within the neutral Grand Duchy of Arstiren. Grand Duke Adran is its Patron and Protector. The Great Council was a one-time body and provides no continuing oversight; the Academy's protection rests with Arstiren.
+- **The Academy is hosted by neutral Arstiren and funded collectively.** It is located in the Fenlands of the Grand Duchy. Grand Duke Adran bears the title of Patron and Protector, but this role is mostly ceremonial. The Academy is paid for by all participating nations in equal shares, rather than being financed by Arstiren alone. The Great Council was a one-time body and provides no continuing oversight.
 - **Near-unanimity among a hundred-odd realms was seismic.** Getting fifteen rulers to agree is a good afternoon; getting a hundred and fifty is a miracle. Which measures precisely how enormous Renilda's murder was — and raises the question of who benefited from a world that shocked.
 
 > Structurally: the founding is the world's *reditus magni*. A Great died, and instead of furor the world chose, once, to build something. Then it went back to being itself. Whether that single act was enough is the question the series exists to answer.
