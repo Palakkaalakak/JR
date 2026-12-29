@@ -1,6 +1,6 @@
 # Handoff — continuing JR with another assistant
 
-Paste the section between the markers into a new session that has this repository (`github.com/Palakkaalakak/JR`, develop on branch `claude/handoff-manuscript-setup-vyrjho`). It describes the project, the decisions that override older text, how the author works, and what is unfinished. The facts themselves live in the repository docs and are not repeated here, so they cannot go stale in two places.
+Paste the section between the markers into a new session that has this repository (`github.com/Palakkaalakak/JR`, develop on branch `master`). It describes the project, the decisions that override older text, how the author works, and what is unfinished. The facts themselves live in the repository docs and are not repeated here, so they cannot go stale in two places.
 
 ---
 
@@ -15,7 +15,7 @@ I am writing **JR** (working title), the first book of a series, set on Earth ab
 2. `04-history/chronology.md` — the era table, the four dating systems and the long timeline.
 3. `01-cataclysm/the-cataclysm.md` — the five-process mechanism. In-world the asteroid impact is only a theory.
 4. `02-geography/world-structure.md` — the main canon: Réselia, the Almani Corridor, Cevine, Thalassus and the Throne, the Karois and the Central Bank, the Marreni crater, Parvaan. Also `02-geography/continents.md` and the two `the-lost-continent.md` files (Europe, drowned).
-5. `05-states/`, `03-peoples/`, `07-reference/in-world-texts.md` (the myth of the Throne of Thalassus, its distortions, the poem), `07-reference/canon-from-manuscript.md`, `07-reference/seeded-mysteries.md`.
+5. `05-states/` (including `05-states/arstiren.md`), `03-peoples/`, `07-reference/in-world-texts.md` (the myth of the Throne of Thalassus, its distortions, the poem), `07-reference/canon-from-manuscript.md`, `07-reference/seeded-mysteries.md`.
 
 ### Decisions that override anything older
 
@@ -58,7 +58,7 @@ I am writing **JR** (working title), the first book of a series, set on Earth ab
 ### Other work products
 
 - A 31-slide summary deck (`JR_World_Summary.pptx`) was built earlier outside the repository. It still uses the old names "Doom" and "Dark Age", shows fractures and the 80,000 km² mound; it needs updating if reused.
-- The encyclopedia table of contents is drafted only through "The Lonely Years" header; later chapters, the Preface text and the Arstian historian's identity ("His Grace [name] of House Arstian") are not yet written.
+- The encyclopedia table of contents is drafted only through "The Lonely Years" header; later chapters remain to be drafted. The Preface is now drafted: the book is titled *An Encyclopaedia of Men*, written by Sir Henry Layworth, Chief Historian of the Most High Archives, for Grand Duke Adran of House Arstian, and dated 7 Aust 1104 AR / 1504 AC. See `07-reference/encyclopedia-plan.md`, `05-states/arstiren.md` and `04-history/chronology.md` for the extracted facts and unresolved discrepancies.
 
 Please continue from here, following all of the above.
 
