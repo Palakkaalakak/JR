@@ -23,6 +23,7 @@ I am writing **JR** (working title), the first book of a series, set on Earth ab
 - **Cataclysm, not Doom.** Everywhere.
 - **Dating:** BR/AR are the common notation, AC/BC the older and more disputed one. The Arstian interpretation is used: 0 AC = 400 BR, and the Rediscovery begins at 0 AR = 400 AC. The present, about 1500 AC, is about 1100 AR. The first era is **The Lonely Years** (0–400 AC), no longer "the Dark Age".
 - **Narrator of the encyclopedia:** the historian of the Grand Duchy of Arstiren, headed by House Arstian. In-universe, flawed, with blind spots. Language (grammar, phonetics) is excluded from the encyclopedia.
+- **Academy location and protection:** the Academy is located in the Fenlands of Arstiren. Arstiren is a neutral state, and Grand Duke Adran is its Patron and Protector.
 - **No fractures.** The "Drowned Fractures" web of channels is gone from canon and its document was deleted. Land is continuous within continents. The Almani Corridor stays: a natural strait separating East and West Réselia, internal to Réselia.
 - **Cevine's mound** is about Greater Tokyo's urban area (about 8,500 km²), not 80,000 km². Only a small part is inhabited. One entrance, near (1968, 528) on the 2200×1100 map; Thalassus's ships are in the bay to the west, which should keep about its present size but be naturally shaped.
 - **Deferred, do not raise unless I do:** who murdered Queen Renilda; who proposed the Academy; "Laurevinism" (do not mention).
