@@ -28,7 +28,7 @@ The story takes place on **Earth**, long after a geological catastrophe so large
 
 ## The product
 
-The finished work is planned as an in-universe encyclopedia narrated by the historian of the Grand Duchy of Arstiren. Its structure, dating system (BR/AR/AC/BC) and contents are in `07-reference/encyclopedia-plan.md`. For picking this project up from another assistant, start with `HANDOFF.md`.
+The in-world work is titled *An Encyclopaedia of Men*. It is written by Sir Henry Layworth, Chief Historian of the Most High Archives, under the commission of Grand Duke Adran of House Arstian. The preface dates it to 7 Aust 1104 AR / 1504 AC, at Arten. Its structure, sources, narrator and conventions are in `07-reference/encyclopedia-plan.md`; Arstiren is documented in `05-states/arstiren.md`. For picking this project up from another assistant, start with `HANDOFF.md`.
 
 ## Established canon (from the manuscript)
 
@@ -36,7 +36,8 @@ The finished work is planned as an in-universe encyclopedia narrated by the hist
 - **Cevine** is a naval power in the mould of Venice, with the mass and strength of France. Its monarchs sit the **Throne of Thalassus**. It dominates the **Almani Corridor**.
 - **Parvaan** seceded from Cevine ~15 years ago and was given the **Port of Ouspré** as a gift of goodwill — in fact a deliberate vector for *sevaravirus*, which killed roughly a third of its people.
 - Technology is modern (aircraft, vaccines, cyber-attacks, wristwatches) but political order is feudal (kings, dukes, household guards, direct vassals). The uneven technological collapse after the Cataclysm is the single cause behind this.
-- The **Academy** was founded by unanimous Great Council after the murder of **Queen Renilda**, to raise the world's heirs together rather than as strangers.
+- The **Academy** was founded by the Great Council after the murder of **Queen Renilda**, to raise the world's heirs together rather than as strangers. The preface calls the vote unanimous; the detailed political record says almost unanimous.
+- **Arstiren** is a Grand Duchy headed by House Arstian, with Arten as its capital. At the date of the preface, Grand Duke Adran is the Twentieth Grand Duke and Fourth of His Name; Mary Arstian is identified as the future Duchess.
 
 Full extraction, including the emotional colour system and all named persons and places, is in `07-reference/canon-from-manuscript.md`.
 
