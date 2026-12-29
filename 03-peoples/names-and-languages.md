@@ -57,3 +57,8 @@ Pick one from each column, or use them as a feel and coin your own. The only rul
 3. Places in the old settled world: Romance (Ouspré, Cevine, Marreni)
 4. Anything Elsring: consonant clusters, no soft endings, must feel foreign to both registers
 5. Institutions and classical concepts: Latin or Greek (Thalassus)
+
+
+## Arstian editorial naming conventions
+
+The preface to *An Encyclopaedia of Men* states that the work follows Arstian terminology by default but honours a nation's requested naming preference where one has been made. Its example is the Kingdom of Cevine: the encyclopaedia uses "Cevine" and "Cevinese" for the kingdom, its adjective and its citizens, rather than the Arstian forms "Thalassian" and "Thalassi". This is an editorial convention of the encyclopaedia; it does not establish that the alternative forms are unused elsewhere.
