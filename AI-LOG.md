@@ -63,3 +63,23 @@ Shared change log for every AI that works in this repository: Claude sessions, s
 - **Checks run:** grep for "Doom", "Dark Age", fracture and 80,000 references; merged `origin/master` (author's edits to `canon-from-manuscript.md`, `README.md`, `AI-LOG.md`) with no conflicts.
 - **Open / unverified:** push goes to branch `claude/handoff-manuscript-setup-vyrjho` only, because this session cannot push to `master` or to the renamed JR repository. The map regeneration and climate layers, the deck update, and the stale items in `HANDOFF.md` are not done.
 - **Commit:** see git log
+
+
+### 2026-12-29 — ChatGPT (GPT-6) — Extract preface facts into world bible
+
+- **Requested by:** author
+- **Files changed:**
+  - `05-states/arstiren.md` — created a state entry for the Grand Duchy of Arstiren, House Arstian, Adran, Mary Arstian and the limits of what the preface establishes geographically.
+  - `07-reference/encyclopedia-plan.md` — recorded the title, author, patron, date, contributors, sources, editorial methods, scope, biases, uncertainties and preface discrepancies.
+  - `04-history/chronology.md` — added the exact publication date, 7 Aust 1104 AR / 1504 AC, while retaining the rounded era table and flagging the four-year difference.
+  - `05-states/political-order.md` — added the Academy's present scholarly status and the named contributors.
+  - `03-peoples/names-and-languages.md` — recorded the encyclopedia's Arstian naming policy and the Cevinese/Thalassian distinction.
+  - `README.md` — added Arstiren and the named in-world encyclopedia.
+  - `SUMMARY.md` — added the new Arstiren and preface facts, including unresolved discrepancies.
+  - `HANDOFF.md` — updated the reading path, active branch and preface status.
+  - `AI-LOG.md` — recorded this change.
+- **Decisions logged (author's):** the preface identifies *An Encyclopaedia of Men*, Sir Henry Layworth, Grand Duke Adran of House Arstian, Arstiren and its capital Arten, the named Academy contributors, and the publication date and editorial approach.
+- **Subagents used:** none
+- **Checks run:** verified the repository's existing state, chronology, Academy, encyclopedia-plan and summary documents before editing; checked for existing references to the new names; confirmed that the repository's only listed branch is `master`.
+- **Open / unverified:** the four-year difference between the exact 1504 AC publication date and the rounded 1500 AC chronology remains; the Preface's "unanimous" Academy vote differs from the existing "almost unanimous" record; Adran's "Patron and Protector" style differs from the existing statement that the Academy has no protector; Arstiren's continent, the Fenlands' location, Mary Arstian's relationship to Adran, and the meaning/location of an Academy Alumnate are unspecified. These have not been inferred.
+- **Commit:** see git log
