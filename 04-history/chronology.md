@@ -8,9 +8,11 @@
 
 Four notations are in use, in two pairs. **BR** and **AR** (Before / After the Rediscovery) are the common notation. **BC** and **AC** (Before / After the Cataclysm) are the older notation, used by older scholars, often for events long before the Rediscovery, and the one whose year 0 is most disputed. Different countries disagree on the correct year 0 for each system; the encyclopedia (see `07-reference/encyclopedia-plan.md`) uses the **Arstian** interpretation.
 
-In the Arstian reckoning the Cataclysm is **0 AC = 400 BR**, and the Rediscovery begins at **0 AR = 400 AC**. The present day of about 1500 AC is therefore about **1100 AR**. The Elsring extermination, about 800 years before the present, falls at about 300 AR. These working documents keep giving dates in AC unless they say otherwise.
+In the Arstian reckoning the Cataclysm is **0 AC = 400 BR**, and the Rediscovery begins at **0 AR = 400 AC**. The present is usually rounded to about 1500 AC / 1100 AR in this working chronology. The in-world encyclopaedia is dated more exactly to the **Seventh of Aust, 1104 AR / 1504 AC**, in Arten. The Elsring extermination, about 800 years before the present, falls at about 300 AR. These working documents keep giving dates in AC unless they say otherwise.
 
-**Total span, fixed: 1,500 years from the Cataclysm to the present.** Each era below is defined by its *length*, and starts the moment the previous one ends — change one era's length and everything after it shifts automatically; nothing downstream is a separately-fixed date.
+**Precision note:** the 1500 AC / 1100 AR present anchor and era boundaries below are rounded working dates. The preface supplies an exact publication date four years later; the chronology has not yet been recalculated around that four-year difference.
+
+**Rounded total span: approximately 1,500 years from the Cataclysm to the present.** Each era below is defined by its *approximate length*, and starts when the previous one ends. The exact publication date in the preface is 1504 AC; the working era table has not been recalculated to that year.
 
 | Era | Length | Runs |
 |---|---|---|
