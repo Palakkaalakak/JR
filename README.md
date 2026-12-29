@@ -36,7 +36,7 @@ The in-world work is titled *An Encyclopaedia of Men*. It is written by Sir Henr
 - **Cevine** is a naval power in the mould of Venice, with the mass and strength of France. Its monarchs sit the **Throne of Thalassus**. It dominates the **Almani Corridor**.
 - **Parvaan** seceded from Cevine ~15 years ago and was given the **Port of Ouspré** as a gift of goodwill — in fact a deliberate vector for *sevaravirus*, which killed roughly a third of its people.
 - Technology is modern (aircraft, vaccines, cyber-attacks, wristwatches) but political order is feudal (kings, dukes, household guards, direct vassals). The uneven technological collapse after the Cataclysm is the single cause behind this.
-- The **Academy** was founded by the Great Council after the murder of **Queen Renilda**, to raise the world's heirs together rather than as strangers. The preface calls the vote unanimous; the detailed political record says almost unanimous.
+- The **Academy** was founded by the Great Council after the murder of **Queen Renilda**, to raise the world's heirs together rather than as strangers. The political record says the vote was almost unanimous; the preface does not give a tally. The Academy is located in the Fenlands of neutral Arstiren and is protected by Grand Duke Adran.
 - **Arstiren** is a Grand Duchy headed by House Arstian, with Arten as its capital. At the date of the preface, Grand Duke Adran is the Twentieth Grand Duke and Fourth of His Name; Mary Arstian is identified as the future Duchess.
 
 Full extraction, including the emotional colour system and all named persons and places, is in `07-reference/canon-from-manuscript.md`.
