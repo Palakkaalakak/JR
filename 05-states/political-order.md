@@ -34,6 +34,14 @@ There was no bourgeois revolution and no nationalism to sweep the map clean. Eac
 - **Cevine's paramountcy is fragile.** Dominating a hundred-odd realms requires that none of them combine. Parvaan's secession threatened the precedent far more than the territory — which is motive enough for Ouspré.
 - **Alliance and marriage matter enormously**, which is why sixty heirs in one building is either the wisest thing the world has ever done or the most dangerous.
 
+## The Academy at the date of the preface
+
+The preface, dated 1104 AR / 1504 AC, describes the Academy as the world's foremost scholarly institution as well as a training ground for future world leaders. It names the heir to the Thalassian throne and Mary Arstian, described as the future Duchess of Arstiren, among its students.
+
+The preface names Reneré Tolmoy as Dean of the Academy and Felicia Santduval as head of its History department. Both contributed to the encyclopaedia, alongside scholars in geology, archaeology, history and other fields.
+
+The preface describes the Great Council's decision to found the Academy as unanimous. The existing political record describes the vote as almost unanimous. This difference is recorded as an in-world source discrepancy in `07-reference/encyclopedia-plan.md`.
+
 ## Open
 
 - How many realms were *not* invited to the Academy, and how do they feel about it?
