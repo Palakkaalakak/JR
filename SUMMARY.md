@@ -78,6 +78,14 @@ The Elsring were the native people of the third continent. They were destroyed o
 
 There are many faiths and no consensus about the Cataclysm. This is a direct consequence of the isolation of the Lonely Years. Religion is a diplomatic problem rather than an institution, and no church can suppress a heresy. Four rough strands exist: punitive, probative, venerative and indifferentist. Latin and Greek as sacred languages are possible but not necessarily common. Languages and naming rules are in `03-peoples/names-and-languages.md`.
 
+## Arstiren and the encyclopedia
+
+Arstiren is a Grand Duchy headed by House Arstian, and its capital is Arten. At the date of the encyclopaedia's preface, its ruler is Grand Duke Adran, the Twentieth Grand Duke and Fourth of His Name. His titles include Lord of Arten and Master of the Fenlands beyond the Sea. Mary Arstian is identified as the future Duchess; her relationship to Adran is not stated. The preface does not locate Arstiren on a continent or locate the Fenlands.
+
+The in-world book is titled *An Encyclopaedia of Men*. Its chief writer is Sir Henry Layworth, Chief Historian of the Most High Archives. Adran commissioned it. It is dated 7 Aust 1104 AR / 1504 AC and was written in Arten; work began in 1100 AR / 1500 AC and took four years. Contributors include Reneré Tolmoy, Dean of the Academy, and Felicia Santduval, head of its History department.
+
+The preface presents the Academy as the world's foremost scholarly institution and a training ground for future leaders. It also describes its founding vote as unanimous and styles Adran as Patron and Protector of the Academy. Both claims differ from existing political records, which describe the vote as almost unanimous and say that the Academy has no protector. These discrepancies remain unresolved rather than being silently reconciled. The preface also establishes Layworth's Arstian perspective, his stated intention to provide a balanced account, the use of international scholarly contributions, the existence of external censorship, the use of in-text citations and a bibliography, and a policy of respecting national naming preferences such as "Cevinese" in place of the Arstian forms "Thalassian" or "Thalassi".
+
 ## In-world texts
 
 *Detail: `07-reference/in-world-texts.md`.*
@@ -94,7 +102,7 @@ The approved layout is `maps/WORLD_sundered_shifted.png` and its elevation array
 
 *Detail: `07-reference/encyclopedia-plan.md` and `07-reference/product-research-report.md`.*
 
-The finished work is planned as an in-universe encyclopedia narrated by the historian of the Grand Duchy of Arstiren, headed by House Arstian, who is flawed and works from several sources plus speculation. It moves chronologically, examining each region at each stage, with thematic divisions inside regions and alphabetical entries where needed. It covers history, politics, warfare, government, geography, cultures, religion, resources and the science behind the Cataclysm, but not language. It uses cross-references and supplementary material such as maps, genealogies and heraldry.
+The finished work is *An Encyclopaedia of Men*, an in-universe historical encyclopaedia written by Sir Henry Layworth, Chief Historian of the Most High Archives, under the commission of Grand Duke Adran of Arstiren. Its detailed authorship, source limitations, editorial conventions and unresolved discrepancies are recorded in `07-reference/encyclopedia-plan.md` and `05-states/arstiren.md`. It moves chronologically, examining each region at each stage, with thematic divisions inside regions and alphabetical entries where needed. It covers history, politics, warfare, government, geography, cultures, religion, resources and the science behind the Cataclysm, but not language. It uses cross-references and supplementary material such as maps, genealogies and heraldry.
 
 ## Open and deferred
 
