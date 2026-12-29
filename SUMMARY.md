@@ -68,7 +68,7 @@ There are roughly 100 to 200 sovereign states, in layers: a handful of great pow
 
 A state is rich through industry and trade, multiplied by colonies and vassals. Colonies on the third continent supply raw materials cheaply and buy finished goods dearly, and the Rediscovery's extraction is current income, which is why nobody stops it. Each state has its own currency. The Almani Corridor is at the centre of the world economy.
 
-The Great Council convened once. All the world's rulers met after the murder of Queen Renilda and voted almost unanimously to found the Academy, then dissolved. The Academy stands on Lidia and raises the world's heirs together, and it has no protector.
+The Great Council convened once. All the world's rulers met after the murder of Queen Renilda and voted almost unanimously to found the Academy, then dissolved. The Academy is located in the Fenlands of neutral Arstiren, which serves as its host and protector through Grand Duke Adran.
 
 ## Peoples, faith and the Elsring
 
@@ -80,11 +80,11 @@ There are many faiths and no consensus about the Cataclysm. This is a direct con
 
 ## Arstiren and the encyclopedia
 
-Arstiren is a Grand Duchy headed by House Arstian, and its capital is Arten. At the date of the encyclopaedia's preface, its ruler is Grand Duke Adran, the Twentieth Grand Duke and Fourth of His Name. His titles include Lord of Arten and Master of the Fenlands beyond the Sea. Mary Arstian is identified as the future Duchess; her relationship to Adran is not stated. The preface does not locate Arstiren on a continent or locate the Fenlands.
+Arstiren is a neutral Grand Duchy headed by House Arstian, and its capital is Arten. At the date of the encyclopaedia's preface, its ruler is Grand Duke Adran, the Twentieth Grand Duke and Fourth of His Name. His titles include Lord of Arten and Master of the Fenlands beyond the Sea. The Fenlands are part of Arstiren and contain the Academy; Arstiren's neutrality is the reason it serves as the Academy's host. Mary Arstian is identified as the future Duchess; her relationship to Adran is not stated. The preface does not locate Arstiren on a continent.
 
 The in-world book is titled *An Encyclopaedia of Men*. Its chief writer is Sir Henry Layworth, Chief Historian of the Most High Archives. Adran commissioned it. It is dated 7 Aust 1104 AR / 1504 AC and was written in Arten; work began in 1100 AR / 1500 AC and took four years. Contributors include Reneré Tolmoy, Dean of the Academy, and Felicia Santduval, head of its History department.
 
-The preface presents the Academy as the world's foremost scholarly institution and a training ground for future leaders. It also describes its founding vote as unanimous and styles Adran as Patron and Protector of the Academy. Both claims differ from existing political records, which describe the vote as almost unanimous and say that the Academy has no protector. These discrepancies remain unresolved rather than being silently reconciled. The preface also establishes Layworth's Arstian perspective, his stated intention to provide a balanced account, the use of international scholarly contributions, the existence of external censorship, the use of in-text citations and a bibliography, and a policy of respecting national naming preferences such as "Cevinese" in place of the Arstian forms "Thalassian" or "Thalassi".
+The preface presents the Academy as the world's foremost scholarly institution and a training ground for future leaders. It mentions the Academy's founding in the context of Queen Renilda's death but does not state the Great Council's vote tally; the political record says the vote was almost unanimous. The preface styles Adran as Patron and Protector of the Academy, consistent with the Academy's location in the Fenlands of neutral Arstiren. The preface also establishes Layworth's Arstian perspective, his stated intention to provide a balanced account, the use of international scholarly contributions, the existence of external censorship, the use of in-text citations and a bibliography, and a policy of respecting national naming preferences such as "Cevinese" in place of the Arstian forms "Thalassian" or "Thalassi".
 
 ## In-world texts
 
