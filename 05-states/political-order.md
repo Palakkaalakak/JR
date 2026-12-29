@@ -5,7 +5,7 @@
 ## Why this fits everything already written
 
 - **House Deroi.** Sophie says "never heard of it" about a fellow student's House — and she is a crown princess. In a world of fifteen powers that is an insult; in a world of two hundred realms it is simply true, and her contempt is the more revealing for being accurate.
-- **The Great Council's unanimity.** The manuscript calls the vote to found the Academy the first agreement in history. Getting *fifteen* rulers to agree is a good afternoon. Getting a hundred and fifty is a miracle — which is what the text says it was. The murder of Queen Renilda must have been seismic.
+- **The Great Council's near-unanimity.** The political record describes the vote to found the Academy as almost unanimous and as the first agreement of its kind in history. In a world of a hundred and fifty realms, agreement at that scale was exceptional. The Preface does not state the vote tally.
 - **Edward's parents.** Knights to dukes of a sovereign state in twenty years. Only possible where sovereignty is granular enough that a small realm can be built, bought or inherited within a career.
 - **"Sixty children of the world's rulers."** Not one per realm — so the Academy is *selective*. Someone decided which hundred-odd realms did not merit a seat, and those exclusions are grievances. Worth knowing who was left out.
 
@@ -40,7 +40,7 @@ The preface, dated 1104 AR / 1504 AC, describes the Academy as the world's forem
 
 The preface names Reneré Tolmoy as Dean of the Academy and Felicia Santduval as head of its History department. Both contributed to the encyclopaedia, alongside scholars in geology, archaeology, history and other fields.
 
-The preface describes the Great Council's decision to found the Academy as unanimous. The existing political record describes the vote as almost unanimous. This difference is recorded as an in-world source discrepancy in `07-reference/encyclopedia-plan.md`.
+The preface mentions the Academy's founding in the context of Queen Renilda's death but does not state the Great Council's vote tally. The political record describes the vote as almost unanimous. The Academy is located in the Fenlands of neutral Arstiren, and Grand Duke Adran is its Patron and Protector.
 
 ## Open
 
