@@ -25,7 +25,7 @@ The product is an in-universe encyclopedia of the world of JR. The documents in 
 
 The work is titled *An Encyclopaedia of Men*. Its chief writer is Sir Henry Layworth, Chief Historian of the Most High Archives. He writes as an Arstian citizen from Arten, capital of the Grand Duchy of Arstiren, while residing at the court of Grand Duke Adran of House Arstian.
 
-Adran is styled the Fourth of His Name and the Twentieth Grand Duke of Arstiren, Lord of Arten and Master of the Fenlands beyond the Sea. He commissioned the encyclopaedia. The dedication also calls him Patron and Protector of the Academy. The Academy is located in the Fenlands, within neutral Arstiren; Adran is its protector.
+Adran is styled the Fourth of His Name and the Twentieth Grand Duke of Arstiren, Lord of Arten and Master of the Fenlands beyond the Sea. He commissioned the encyclopaedia. The dedication also calls him Patron and Protector of the Academy. The Academy is located in the Fenlands, within neutral Arstiren. Adran's role as Patron and Protector is mostly ceremonial; the Academy is funded equally by all participating nations.
 
 The preface is dated the Seventh of Aust, 1104 AR / 1504 AC, in Arten. Work began in 1100 AR / 1500 AC and took four years. The preface identifies Mary Arstian as the future Duchess of Arstiren, without specifying her relationship to Adran.
 
@@ -49,7 +49,7 @@ The encyclopaedia uses the Arstian interpretation of the dating systems. BR and 
 
 The preface invites readers to report possible errors, other than controversies, to the nearest Academy Alumnate or the place where they purchased the book. "Academy Alumnate" is used without a definition in the preface.
 
-The preface mentions the Academy's founding in the context of Queen Renilda's death but does not state the Great Council's vote tally. The separate political-history record describes the vote as almost unanimous. The preface's description of Adran as Patron and Protector is consistent with the Academy's location in the Fenlands of neutral Arstiren.
+The preface mentions the Academy's founding in the context of Queen Renilda's death but does not state the Great Council's vote tally. The separate political-history record describes the vote as almost unanimous. The preface's description of Adran as Patron and Protector is consistent with the Academy's location in the Fenlands of neutral Arstiren; the title is mostly ceremonial, and all participating nations contribute equally to its funding.
 
 ## Dating
 
