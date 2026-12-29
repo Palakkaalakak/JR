@@ -40,7 +40,7 @@ The preface, dated 1104 AR / 1504 AC, describes the Academy as the world's forem
 
 The preface names Reneré Tolmoy as Dean of the Academy and Felicia Santduval as head of its History department. Both contributed to the encyclopaedia, alongside scholars in geology, archaeology, history and other fields.
 
-The preface mentions the Academy's founding in the context of Queen Renilda's death but does not state the Great Council's vote tally. The political record describes the vote as almost unanimous. The Academy is located in the Fenlands of neutral Arstiren, and Grand Duke Adran is its Patron and Protector.
+The preface mentions the Academy's founding in the context of Queen Renilda's death but does not state the Great Council's vote tally. The political record describes the vote as almost unanimous. The Academy is located in the Fenlands of neutral Arstiren. Grand Duke Adran holds the title of Patron and Protector, but the role is mostly ceremonial; all participating nations fund the Academy in equal shares.
 
 ## Open
 
