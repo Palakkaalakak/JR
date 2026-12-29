@@ -45,8 +45,8 @@ That gives you:
 
 - **The children are the entire inheritance.** Sixty heirs in a glass building are not one initiative among several. They are the whole of what the world managed. If they fail, nothing else was built.
 - **The adults have already given up.** They did the impossible thing once and went home. Everything they said in that room about peace and unity was true when they said it and has not been acted on since. Mrs Herseworth's "your parents could not create a world of harmony, but they hope that you will" is the confession of a generation that tried exactly once.
-- **The Academy has no protector.** With no standing council, there is no body to defend the school when a realm decides it dislikes what its heir is learning, or when the peace it represents becomes inconvenient. It exists on inertia and goodwill. Both are finite.
-- **Unanimity among a hundred-odd realms was seismic.** Getting fifteen rulers to agree is a good afternoon; getting a hundred and fifty is a miracle. Which measures precisely how enormous Renilda's murder was — and raises the question of who benefited from a world that shocked.
+- **The Academy is protected by Arstiren.** It is located in the Fenlands, within the neutral Grand Duchy of Arstiren. Grand Duke Adran is its Patron and Protector. The Great Council was a one-time body and provides no continuing oversight; the Academy's protection rests with Arstiren.
+- **Near-unanimity among a hundred-odd realms was seismic.** Getting fifteen rulers to agree is a good afternoon; getting a hundred and fifty is a miracle. Which measures precisely how enormous Renilda's murder was — and raises the question of who benefited from a world that shocked.
 
 > Structurally: the founding is the world's *reditus magni*. A Great died, and instead of furor the world chose, once, to build something. Then it went back to being itself. Whether that single act was enough is the question the series exists to answer.
 
