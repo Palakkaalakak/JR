@@ -1,4 +1,4 @@
-# The encyclopedia — product plan
+# An Encyclopaedia of Men — product plan
 
 This is the plan for the finished product, taken from the author's Personal Project Product Research & Development Report. The report was based on case studies of three reference books (*The World of Ice and Fire*, *The Dune Encyclopedia*, *The Wheel of Time Companion*) and on how Martin, Herbert and Jordan built their worlds. Where this plan conflicts with older material in the repository, this plan wins.
 
@@ -21,9 +21,35 @@ The product is an in-universe encyclopedia of the world of JR. The documents in 
 - Each area gets a brief description plus a scholarly analysis of how it influenced its own time and the present.
 - Language is excluded, apart from brief notes needed to explain other sections.
 
-## Narrator
+## Author, patron and narrator
 
-The text is in-universe: a historical recounting by the historian of the Grand Duchy of Arstiren, headed by the House of Arstian. It is flawed, with blind spots and unknown areas. It is assembled from several sources plus the historian's own speculation.
+The work is titled *An Encyclopaedia of Men*. Its chief writer is Sir Henry Layworth, Chief Historian of the Most High Archives. He writes as an Arstian citizen from Arten, capital of the Grand Duchy of Arstiren, while residing at the court of Grand Duke Adran of House Arstian.
+
+Adran is styled the Fourth of His Name and the Twentieth Grand Duke of Arstiren, Lord of Arten and Master of the Fenlands beyond the Sea. He commissioned the encyclopaedia. The dedication also calls him Patron and Protector of the Academy; this wording conflicts with the current world-bible statement that the Academy has no protector. The preface does not explain the difference, so it remains unresolved.
+
+The preface is dated the Seventh of Aust, 1104 AR / 1504 AC, in Arten. Work began in 1100 AR / 1500 AC and took four years. The preface identifies Mary Arstian as the future Duchess of Arstiren, without specifying her relationship to Adran.
+
+## Contributors
+
+The work was produced with contributions from scholars at the Academy. Named contributors are Reneré Tolmoy, Dean of the Academy, and Felicia Santduval, head of History at the Academy. The author also acknowledges geologists, archaeologists, historians and other scholars, whose full names are to appear at the end of the encyclopaedia. Adran contributed financially and supplied his account of the Arstian line and history.
+
+## Sources, methods and limitations
+
+The author presents the work as a comprehensive account of history from pre-Cataclysm society to the present, complete only insofar as the Academy and modern historians know. Its organisation is chronological and geographical, with successive examination of regions and their histories. Events too small in scale for a world-history encyclopaedia have been omitted.
+
+The preface names Enre et al.'s *Cevine's Foundation* (1007 AR) as an earlier source and says that almost all prior works used have been independently verified by international scholars. Works that have not been approved are said to be used only in support of approved information. The encyclopaedia uses in-text citations and a full bibliography at the end.
+
+The author acknowledges that the work is primarily written through an Arstian perspective, while claiming to seek an objective, non-regional account through correspondence with international Academy scholars. He says that Adran attempted to avoid exerting political pressure, but that unnamed nations forcibly influenced their own entries. As a result, some passages contain external censorship, and some events may be understated or overstated.
+
+The preface identifies uncertainty in accounts of pre-Cataclysm society, the causes of the Elsring societal collapse, the formation of states during the Lonely Years, the Marreni Sea, the full details of the Lonely Years and the cause of the Cataclysm. The author says that contested accounts should not be treated as final or authoritative, or as the official position of the Academy or Arstiren. He intends to present major theories and their objections, while generally deferring to the most widely agreed theories.
+
+## Editorial conventions
+
+The encyclopaedia uses the Arstian interpretation of the dating systems. BR and AR are the more common forms; BC and AC are used for older events, especially those before the Lonely Years. The preface states that other nations' requested naming preferences will be respected. Its example is the Kingdom of Cevine and the demonym/adjective "Cevinese", used instead of the usual Arstian forms "Thalassian" and "Thalassi".
+
+The preface invites readers to report possible errors, other than controversies, to the nearest Academy Alumnate or the place where they purchased the book. "Academy Alumnate" is used without a definition in the preface.
+
+Two statements in the preface differ from current world-bible records: it describes the Academy's founding vote as unanimous, whereas the political-history documents describe it as almost unanimous; and it styles Adran as Patron and Protector of the Academy, whereas the existing political record says the Academy has no protector. These may reflect the in-world author's perspective or imprecision, but no explanation has been established.
 
 ## Dating
 
@@ -41,7 +67,7 @@ Maps, poems, images of artefacts, portraits, genealogies, diagrams, historical d
 
 Each entry gives the element, its sub-headings where it has any, and its purpose.
 
-1. **Preface.** Introduces the text as an in-universe historical recounting from the Grand Duchy of Arstiren, written under "His Grace XY of House Arstian…" with appropriate titles. Establishes the author's biases, opinions on historical controversies, dating conventions, writing location, sources, and circumstances of composition. May acknowledge errors or uncertainties to enhance authenticity, establish immersion, and subtly introduce information necessary for understanding the text, including fourth-wall information regarding the book's conventions.
+1. **Preface.** Introduces *An Encyclopaedia of Men* as an in-universe historical work written by Sir Henry Layworth, Chief Historian of the Most High Archives, under the patronage of Grand Duke Adran of House Arstian. It establishes the author's Arstian vantage point, the circumstances and sources of composition, political censorship, the treatment of controversy, the dating and naming conventions, and acknowledged gaps in historical knowledge.
 2. **Introduction.** Provides a broad historical overview of the world, introducing its major civilisations, peoples, states, historical eras, and defining developments. Establishes the general historical landscape and gives the reader sufficient background to understand the individual entries, without delving deeply into any particular subject.
 3. **The World Before the Cataclysm, BC** (category header). Sub-headings: Geography; Civilisation & Politics; Society; Religion & Beliefs; Culture & Knowledge.
    - Geography describes the map and may include images of the old-world map. Civilisation & Politics describes the state of civilisation: peoples, settlements, government. Society covers social customs, organisation and everyday life.
