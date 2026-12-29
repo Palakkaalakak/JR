@@ -83,3 +83,22 @@ Shared change log for every AI that works in this repository: Claude sessions, s
 - **Checks run:** verified the repository's existing state, chronology, Academy, encyclopedia-plan and summary documents before editing; checked for existing references to the new names; confirmed that the repository's only listed branch is `master`.
 - **Open / unverified:** the four-year difference between the exact 1504 AC publication date and the rounded 1500 AC chronology remains; the Preface's "unanimous" Academy vote differs from the existing "almost unanimous" record; Adran's "Patron and Protector" style differs from the existing statement that the Academy has no protector; Arstiren's continent, the Fenlands' location, Mary Arstian's relationship to Adran, and the meaning/location of an Academy Alumnate are unspecified. These have not been inferred.
 - **Commit:** see git log
+
+
+### 2026-12-29 — ChatGPT (GPT-6) — Correct Academy location and protection record
+
+- **Requested by:** author
+- **Files changed:**
+  - `05-states/arstiren.md` — located the Fenlands within Arstiren, placed the Academy there, and recorded Arstiren's neutrality and Adran's protective role.
+  - `05-states/economy-and-the-council.md` — replaced the obsolete claim that the Academy has no protector; clarified that the Great Council was a one-time body and that protection rests with Arstiren; corrected "unanimity" to "near-unanimity".
+  - `05-states/political-order.md` — clarified that the Preface gives no vote tally and recorded the Academy's location and protector.
+  - `07-reference/encyclopedia-plan.md` — removed the false preface/political-record discrepancies and recorded the neutral Fenlands location.
+  - `README.md` — corrected the vote-tally description and Academy location/protection.
+  - `SUMMARY.md` — corrected the Academy's location and protection and removed the false discrepancies.
+  - `HANDOFF.md` — added the Academy location and Arstiren neutrality to the operating canon.
+  - `AI-LOG.md` — appended this correction entry; the earlier entry is preserved.
+- **Decisions logged (author's):** the Academy is located in the Fenlands of Arstiren; Arstiren is a neutral state, comparable in role to Switzerland; Grand Duke Adran is the Academy's Patron and Protector.
+- **Subagents used:** none
+- **Checks run:** verified the relevant passages in the preface and existing political-history records before editing; checked the updated files after committing.
+- **Open / unverified:** the preface itself does not state the Great Council's vote tally; the political-history record retains "almost unanimously". Arstiren's continent remains unspecified.
+- **Commit:** see git log
