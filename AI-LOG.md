@@ -183,4 +183,4 @@ Shared change log for every AI that works in this repository: Claude sessions, s
 - **Subagents used:** none.
 - **Checks run:** verified all target passages before replacement; removed the standalone AI-generated defensibility paragraph; checked that the revised chronology uses the Arstian date conversion (150 AC = 250 BR); retained the earlier AI log entries unchanged.
 - **Open / unverified:** original name of the Morna–Cielfiore currency; precise dates and regional variation in the stages of local political development; exact reconciliation of the Arstian five-continent convention with every element of the working physical inventory.
-- **Commit:** pending.
+- **Commit:** all file updates in this batch were committed individually to `master`.
