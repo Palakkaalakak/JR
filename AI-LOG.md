@@ -121,3 +121,24 @@ Shared change log for every AI that works in this repository: Claude sessions, s
 - **Checks run:** updated all current summary and world-bible references to the Academy's patronage, protection and funding.
 - **Open / unverified:** the detailed form of the Academy's budget, collection mechanism and operational security arrangements were not specified.
 - **Commit:** see git log
+
+
+### 2026-12-30 — ChatGPT (GPT-6) — Integrate Introduction research and update historical canon
+
+- **Requested by:** author
+- **Files changed:**
+  - `04-history/chronology.md` — corrected the Cataclysm's old-calendar date to 2042; added the pre-Cataclysm population, political, industrial and AI overview; added the Introduction's account of small survivor communities; recorded the approximate 50–150 AR recovery of digital knowledge; updated references to the old calendar.
+  - `01-cataclysm/the-cataclysm.md` — corrected the date to 2042; documented pre-Cataclysm AI adoption and labour disruption; clarified the destruction and later recovery of digitised knowledge; distinguished the setting's underlying asteroid impact from the uncertain scholarly explanations in the in-world Introduction.
+  - `02-geography/continents.md` — recorded Avaresse and Aitra as names used in the Introduction draft; distinguished the Arstian five-continent convention from the physical inventory of six surface continents and one submerged landmass; recorded unresolved geography and size-ranking questions.
+  - `02-geography/world-structure.md` — updated the principal-continent overview to include Avaresse and Aitra.
+  - `01-cataclysm/the-lost-continent.md` — recorded that pre-Cataclysm Europe was connected to the western coast of Avaresse, according to the Introduction.
+  - `03-peoples/names-and-languages.md` — recorded Avaresse as the Introduction's working external name and preserved the unresolved native Elsring name and competing-name premise.
+  - `07-reference/encyclopedia-plan.md` — added the Introduction's new cited works and described its current scope.
+  - `SUMMARY.md` — added the pre-Cataclysm overview, corrected the 2042 date and updated the continent summary.
+  - `HANDOFF.md` — updated the unresolved geography questions.
+  - `AI-LOG.md` — recorded this batch.
+- **Decisions logged (author's):** the Cataclysm occurred in 2042 in the old Lidian calendar; the Introduction uses Avaresse for the Elsring continent and Aitra for the "secret" continent; the old world had an estimated 7–11 billion people and about 200 nations; population was concentrated in south-eastern Avaresse and Aitra while industry and economic power were concentrated farther west and in eastern Lidia; AI caused substantial early labour displacement, followed by productivity gains; the Introduction dates the recovery of much digital knowledge to approximately 50–150 AR; the earliest stable survivor communities were likely small groups with pre-existing social ties.
+- **Subagents used:** none.
+- **Checks run:** read the current chronology, Cataclysm account, continent and world-structure files, naming notes, encyclopedia plan, summary and handoff before editing; verified that the four main updates were committed to `master`.
+- **Open / unverified:** the basis of the Arstian five-continent count; Aitra's location and status; whether Avaresse is a final external name or a placeholder; the native Elsring name; the old world's exact date range; the proposed 7–11 billion population estimate and approximately 200 nations; the precise AI labour-displacement and recession chronology; the 50–150 AR digital-recovery estimate; the ranking of Avaresse by area against the map-derived continent measurements; the exact relationship between the in-world scholarly theory and the underlying event remains to be reconciled with the author's intended presentation.
+- **Commit:** recorded by the individual file updates in this batch.
