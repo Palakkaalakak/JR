@@ -74,10 +74,10 @@ I am writing **JR** (working title), the first book of a series, set on Earth ab
 - India test (undo the real collision, replay it, compare with the real Tibet) passes: 2.53 million km2 above 3000 m, real 2.88; without India 0.039. But only at 7 cm/yr, chosen after seeing results; 5 fails.
 - Known faults: ragged coasts and holes in India; today's high ground shrinks to 62% in 50 million simulated years; many parameters are from memory or invented (listed in the log).
 
-**Running:** an independent review by a subagent. REVIEW RESULT: not in yet. If this line is unchanged, repeat the review (is the physics right, any hidden steering, does a continent survive a 10,000 km journey, what causes the ragged coasts).
+**Running:** nothing. **Review done, read `maps/sim/out/review.md`:** India reproduces, no hidden steering, long drift is good, but a continent only partly inside a current smears and drowns where it should tear. The model is NOT ready for the global run until fixes A, B and C there are made. `check_journey_rigid.py` and `check_journey_part.py` are the reviewer's test scripts.
 
 **Next, without waiting for me; show me pictures at each stage**
-1. Fix the review's most important points, rerun the three checks, look at the pictures.
+1. Make fixes A, B, C of `maps/sim/out/review.md`; test with `python check_journey_part.py part`; rerun the three checks; look at the pictures.
 2. Step 3 of the design: today's Earth (`earth_markers(mesh, strength="strength_start.npy")`), impact, crust failure, and the search for the currents. Approximate journeys: Americas 2,600 km, Asia 3,900, Africa 12,500, Australia 14,500; Africa ends near today's Australia, so Australia must leave first.
 3. Then full resolution, settling, sea level, erosion, final detail (terrain is read once from the real elevation, through each marker's source position). Climate comes last; World Orogen (GPL-3.0, imports a heightmap) is the candidate. Then a climate doc in `02-geography/`, and the Cevine mound and bay fitted to the new coast.
 
