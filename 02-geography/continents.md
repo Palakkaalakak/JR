@@ -1,15 +1,15 @@
 # The continents
 
-The world has **six continents**, one of which is polar and effectively uninhabited, and a **seventh which is submerged**.
+The world has **six surface continents** and a **seventh landmass which is submerged**. The Introduction to *An Encyclopaedia of Men* follows the Arstian convention of counting five continents, while acknowledging that other interpretations count as many as seven. The basis of the differing counts has not yet been specified; the physical inventory in this document distinguishes the six surface landmasses from the submerged seventh.
 
-Only three of the six are named so far. The remaining three are open, and naming them is a straightforward task whenever it becomes useful.
+Four of the six surface continents now have working names. The Introduction calls the Elsring homeland **Avaresse** and describes **Aitra** as the "secret" continent. One further non-polar continent remains unnamed, as does the polar continent.
 
 | # | Continent | Status |
 |---|---|---|
-| 1 | **Lidia** | Named. Retained firearms through the Cataclysm. A Rediscovery power. The Academy stands here. |
-| 2 | **Réselia** | Named. Retained firearms through the Cataclysm. The other Rediscovery power. |
-| 3 | *The Elsring continent* | Two competing names, one of them a corrupted Elsring word. Reached during the Rediscovery. Today a mixture of independent states and remaining colonies. |
-| 4 | *Unnamed* | Open. |
+| 1 | **Lidia** | Named. Retained firearms through the Cataclysm. A Rediscovery continent containing many independent states. The Academy stands here. |
+| 2 | **Réselia** | Named. Retained firearms through the Cataclysm. The other major Rediscovery continent, also containing many independent states. |
+| 3 | **Avaresse** *(working name)* | Homeland of the Elsring. Reached during the Rediscovery. Today a mixture of independent states and remaining colonies. The native Elsring name has not yet been supplied; see `03-peoples/names-and-languages.md`. |
+| 4 | **Aitra** | Described in the Introduction as the "secret" continent. Its present-day status, location and relationship to its lost isles remain to be detailed. |
 | 5 | *Unnamed* | Open. |
 | 6 | *Unnamed, polar* | The Antarctic equivalent. Ice-covered, effectively uninhabited, claimed by nobody in any meaningful sense. |
 | 7 | *The submerged continent* | Drowned by the Cataclysm and never resurfaced. See `the-lost-continent.md`. |
@@ -53,7 +53,11 @@ These are raw measurements from the map, not narrative decisions — the numbers
 
 ## Open
 
-- Names for continents 4 and 5
+- The Introduction calls Avaresse the largest continent, but the current map-derived size table below makes the polar continent the largest landmass and Lidia the largest non-polar continent. The map measurements are already marked as stale; confirm the intended size ranking before treating either account as final.
+- What Arstiren excludes or groups differently when it counts five continents rather than the six surface landmasses and the submerged seventh
+- Aitra's exact location, status and the meaning of its description as the "secret" continent
+- The native Elsring name corresponding to Avaresse
+- Name for continent 5
 - Which continents were reached during the Rediscovery and which were already known
 - Whether continents 4 and 5 are inhabited by peoples comparable to the Lidians and Réselians, or are less developed, or are colonial possessions
 - Where each continent sits relative to the Almani Corridor and the Marreni Sea (not yet placed on the base map)
