@@ -31,16 +31,11 @@ Note also that "Elsring" is the conquerors' word — what Lidian and Réselian e
 
 ## The third continent's name
 
-**Established: it has two competing names, and one of them is a corrupted Elsring word.**
+The Introduction to *An Encyclopaedia of Men* now uses **Avaresse** as the working name for the continent inhabited by the Elsring. The draft leaves a placeholder for the native name, which has not yet been supplied. Avaresse should therefore be treated as the current external or editorial designation, not as a confirmed Elsring autonym.
 
-So:
-- One continent's powers call it by a **conqueror's name** — after a captain, a patron, or a formal coinage from the Rediscovery
-- The other calls it by a **corruption of an Elsring word** — misheard at first contact, applied to everything, its origin long forgotten
-- **Which name you use declares your loyalty**, and every use of it is a small political act
+The established naming premise remains that the continent has two competing forms: one used by the conquerors and another derived from a corrupted Elsring word. The latter was misheard at first contact, applied to the continent, and its original meaning has since been lost. Which form a speaker uses carries a political implication.
 
-One consequence worth noting: the corrupted name is genuinely Elsring in origin, and nobody now alive knows what it originally meant. The world has been mispronouncing a word in a dead language for some 800 years without noticing.
-
-### Candidates to react to
+### Earlier candidates
 
 *Conqueror-style (Romance, formal, mythologising):*
 Avaresse · Corandia · Vestrayne · Norvane · Terrandes · Solvane
@@ -48,7 +43,7 @@ Avaresse · Corandia · Vestrayne · Norvane · Terrandes · Solvane
 *Corrupted-Elsring style (harsher, consonantal, slightly wrong in the mouth):*
 Tashkarr · Ondaruk · Selkarn · Ilmarra · Vaskeld · Orrensk
 
-Pick one from each column, or use them as a feel and coin your own. The only rule: the two names should sound like they come from different worlds, because they do.
+Avaresse is now used in the Introduction draft; the remaining question is the native Elsring form and the precise historical relationship between the two names.
 
 ## Working rules for future coinage
 
