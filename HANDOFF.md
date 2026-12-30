@@ -77,8 +77,12 @@ I am writing **JR** (working title), the first book of a series, set on Earth ab
 **IN PROGRESS, my order: "but apply an uneven force to the north part of the east africa side so it tilts to the right".** In `check_tear.py`: a second current (`HINGE`, `SWING*`) turns East Africa clockwise about its southern tip.
 - A push under the north only (centre 36E 16N) tilted it 1.6, 3.7 and 6.7 degrees at 5, 10 and 15 cm/yr, but Egypt tore off as a third block. Rejected.
 - The swing on a coarse 150 km grid, centre (45,8), reach 3000/3800 km: 10 cm/yr gives 2.3 degrees, East Africa whole, strait 200 km in the south to 1000 km in the north. 20 and 30 give 7 and 11 degrees but rip up West Africa.
-- Now running at 75 km, one at a time (three at once ran out of memory; my other programs fill the RAM): 10 as above, then 15 and 20 with the centre moved to (52,10), reach 3300/3800. Results go to the scratchpad `variants/fine10.log`, `finee15.log`, `finee20.log`.
-- Then: show me the tilts beside C in `out/tear_tilt.png`, let me choose, set `SWING*` in `check_tear.py`, refresh `check_tear.png`.
+- Done at 75 km, **waiting for my choice**; picture `maps/sim/out/tear_tilt.png`. Run one at a time (16 to 24 minutes each; three at once ran out of memory).
+  1. Gentle: swing 10, centre (45,8), 3000/3800 km. Leans 2.3 degrees; East Africa and Egypt stay joined; strait 193 km at 30S to 822 km at 30N; but long inlets open in Cameroon and Ghana.
+  2. Medium: swing 15, centre (52,10), 3300/3800. Leans 5.9 degrees; West Africa stays whole; Egypt becomes an island.
+  3. Strong: swing 20, same place. Leans 7.9 degrees; Egypt an island.
+- Untested idea: gentle strength with the current of 2, to keep both Egypt and West Africa whole.
+- After my choice: set `SWING*` in `check_tear.py` (now 20 with the centre of 1, which matches none of these), refresh `check_tear.png`, add the current to the design.
 
 **Measured so far**
 - New smooth split: west/east 62/38, all torn ground within 300 km of the chosen line, sea median 329 km (15S-35S) but 412 km over all latitudes (target about 280); a shorter pull leaves Africa joined.

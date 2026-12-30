@@ -207,3 +207,7 @@ Tilt = clockwise turn of the east piece from its best rigid fit. Pull 5 cm/yr, 4
 - Push under the north only, centre (36,16), 900/2200 km, 75 km nodes: 0 gives -1.0 degrees; 5 gives 1.6; 10 gives 3.7; 15 gives 6.7. Egypt tears off as a third block in all three. Rejected.
 - Swing about the southern tip (24,-34), current centre (45,8), 3000/3800 km, 150 km nodes: 0 leaves Africa joined at this coarse grid; 10 gives 2.3 degrees, one piece, gap 197 km at 30S to 1008 km at 30N; 20 gives 7.1 and 30 gives 11.0, but West Africa is torn up (current reaches under it).
 - 75 km nodes, three at once: out of memory, no result.
+- 75 km nodes, one at a time (picture tear_tilt.png; gaps at 30S / 30N; torn ground within 300 km of the line):
+  swing 10, centre (45,8), 3000/3800: 2.3 degrees, 193/822 km, 81%, Egypt joined, inlets in Cameroon and Ghana. 938 s.
+  swing 15, centre (52,10), 3300/3800: 5.9 degrees, 185/2173 km (measured without Egypt, which is an island), 74%. 1129 s.
+  swing 20, same centre: 7.9 degrees, 184/2344 km (without Egypt), 70%. 1416 s.

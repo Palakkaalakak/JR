@@ -184,3 +184,11 @@ Shared change log for every AI that works in this repository: Claude sessions, s
 - **Checks run:** verified all target passages before replacement; removed the standalone AI-generated defensibility paragraph; checked that the revised chronology uses the Arstian date conversion (150 AC = 250 BR); retained the earlier AI log entries unchanged.
 - **Open / unverified:** original name of the Morna–Cielfiore currency; precise dates and regional variation in the stages of local political development; exact reconciliation of the Arstian five-continent convention with every element of the working physical inventory.
 - **Commit:** all file updates in this batch were committed individually to `master`.
+
+### 2026-12-31: Africa split C and the tilt of East Africa (Claude)
+
+- **Files:** `maps/sim/hand_changes.json` (unevenness 0.8), `maps/sim/check_tear.py` (second current, tilt measurement), `maps/sim/out/tear_tilt.png` (new), `maps/sim/out/check_tear.png`, `maps/sim/out/tuning_log.md`, the map design document (section 5.2), `HANDOFF.md`.
+- **Decisions logged (author's):** split C is final, stray lakes included; East Africa should tilt to the right through an uneven force on its north.
+- **Subagents used:** none.
+- **Checks run:** three tilts at full detail; results in the tuning log.
+- **Open / unverified:** the author has not chosen a tilt; basics and India were not rerun (`crust.py` is unchanged).
