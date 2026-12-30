@@ -51,7 +51,7 @@ I am writing **JR** (working title), the first book of a series, set on Earth ab
 
 ### Map work (in progress, continue here)
 
-*Last updated 2026-12-30, about 19:45. Data (not in the repo): `C:\Users\ingap\Downloads\JR_map_data`. Python 3.15 with numpy, scipy, numba, pillow; nothing more to install. Run the scripts from `maps/sim`.*
+*Last updated 2026-12-30, about 22:20. Data (not in the repo): `C:\Users\ingap\Downloads\JR_map_data`. Python 3.15 with numpy, scipy, numba, pillow; nothing more to install. Run the scripts from `maps/sim`.*
 
 **Goal.** A realistic world map made by simulating the Cataclysm on TODAY's Earth, ending close to the layout of `maps/WORLD_sundered_shifted.png`: left = Americas fused (Lidia), top = Asia (probably Avaresse), right pair = Africa split by the Almani Corridor (Réselia), small top-left = Australia, bottom = Antarctica, Europe drowned. All older terrain (V1 to V3 too) is rejected; only positions and rough outlines count. Design: `docs/superpowers/specs/2026-12-30-cataclysm-map-sim-design.md`.
 
@@ -70,7 +70,7 @@ I am writing **JR** (working title), the first book of a series, set on Earth ab
 2. My verdict: **"the new one is too perfect compared to the older one"**. So the new one is NOT accepted. I did like the older one (`out/check_tear_before.png`, code at `e95a424`: "this i like").
 3. "fully update ahndoff for other acc" (this update).
 
-**Rougher variants: started, then stopped on my order ("stop the agrent").** Do not restart without my go-ahead. The code for seeded strength variation is written but uncommitted and untested in the worktree `.claude/worktrees/handoff-update-0b2355`: `data.py`, `weakness.py` and a `noise` block in `hand_changes.json` (amplitude 0 = off). No `tear_variants.png` and no variant results exist. To finish: try amplitudes about 0.25, 0.5 and 0.8, and show five panels (old liked, current smooth, A, B, C).
+**Rougher variants: done, waiting for my choice.** I said "Continue", so they were finished. Picture: `maps/sim/out/tear_variants.png` (older split, smooth split, A, B, C). Seeded strength variation on all continental crust, `noise` block in `hand_changes.json`; amplitude A 0.25, B 0.5, C 0.8; still set to 0 (off). All three open the whole length. Sea median over all latitudes: A 406, B 380, C 354 km. A still looks smooth; B has uneven coasts, a side branch near 15N and a small sea in Somalia; C has a long side branch, an island and stray lakes in West Africa. Claude recommends B. After my choice: set `amplitude`, run `weakness.py` (rewrites `strength_start.npy`), add the change to design 5.2, rerun `check_tear.py` (about 7 minutes when three run at once). The leftover uncommitted copy in `.claude/worktrees/handoff-update-0b2355` is no longer needed.
 
 **Measured so far**
 - New smooth split: west/east 62/38, all torn ground within 300 km of the chosen line, sea median 329 km (15S-35S) but 412 km over all latitudes (target about 280); a shorter pull leaves Africa joined.

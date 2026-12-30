@@ -194,3 +194,10 @@ Model runs this session: about 40. No processes left running.
 - check_india.py: all limits pass (push 2.75 Mkm2 / 4.10 km / 371 km / maxH 70.9, gap 38 km; control 0.0; no-India 0.71%).
 - Still wrong: sea over all latitudes is 412 km (only the southern median is near the 280 aim); separation needs about 4.5 Myr and the
   400 km weak zone floods, so a shorter pull leaves Africa joined. Width depends on node spacing (finer gives narrower).
+
+## Rougher Africa splits: seeded strength variation on all continental crust, 2026-12-30
+Same Params, zone, pull (5 cm/yr, 4.5 Myr) and 75 km nodes as the smooth split; seed 7, sizes 900/400/150 km. Picture: tear_variants.png.
+- A, amplitude 0.25: seaway; median gap 349 km (15S-35S), 406 all; 100% of torn ground within 300 km of the line. 411 s.
+- B, 0.5: seaway; 315 / 380; 99%; side branch near 15N, small sea in Somalia. 443 s.
+- C, 0.8: seaway; 288 / 354; 95%; long side branch, an island, stray lakes in West Africa. 473 s.
+Not checked: other seeds; basics and India were not rerun (India does not use the variation; crust.py is unchanged).

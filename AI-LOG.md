@@ -163,3 +163,10 @@ Shared change log for every AI that works in this repository: Claude sessions, s
 - **Checks run:** `check_tear.py` (seaway crosses, all torn ground on the chosen line, west/east 62/38); `check_india.py` passes; `check_basics.py` run, trench result worse than before.
 - **Open / unverified:** sea median 412 km over all latitudes against a target of about 280; a continent partly inside a current still drowns; `yield_cont` 3e13 untested on long pulls.
 - **Commit:** the commit that adds this entry.
+
+### 2026-12-30: Rougher variants of the Africa split (Claude)
+
+- **Files:** `maps/sim/data.py`, `maps/sim/weakness.py`, `maps/sim/hand_changes.json` (seeded strength variation, off by default); `maps/sim/out/tear_variants.png` (new); `maps/sim/out/tuning_log.md`; `HANDOFF.md`.
+- **Subagents used:** none in this batch; the variation code was started in an earlier session.
+- **Checks run:** three variants; all open a sea along the whole length of Africa.
+- **Open / unverified:** the author has not chosen a variant; other random seeds not tried.

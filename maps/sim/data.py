@@ -99,5 +99,9 @@ def traced_lines():
     return json.loads((HERE / "traced_weak_lines.json").read_text(encoding="utf-8"))["lines"]
 
 
+def hand_noise():
+    return json.loads((HERE / "hand_changes.json").read_text(encoding="utf-8"))["noise"]
+
+
 def hand_changes():
     return json.loads((HERE / "hand_changes.json").read_text(encoding="utf-8"))["changes"]

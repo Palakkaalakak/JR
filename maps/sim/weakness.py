@@ -5,6 +5,7 @@ weaker. The numbers are chosen by us in the order geology suggests; they are
 not measurements.
 """
 import numpy as np
+from scipy.ndimage import map_coordinates
 from scipy.spatial import cKDTree
 
 import data as D
@@ -89,7 +90,19 @@ def _ground(r):
     return TYPE[t]
 
 
-def apply_hand_changes(s, idx, recs):
+def _noise(cells, scales_km, weights, seed):
+    """Seeded smooth noise on the sphere with unit spread: random values on 3-D lattices, one per feature size."""
+    rng = np.random.default_rng(seed)
+    total = np.zeros(len(cells))
+    for km, weight in zip(scales_km, weights):
+        x = (cells + 1) * D.R_KM / (km / 2)      # features of this size = two lattice steps
+        lattice = rng.standard_normal((int(x.max()) + 4,) * 3)
+        n = map_coordinates(lattice, x.T + 1, order=3)
+        total += weight * (n - n.mean()) / n.std()
+    return total / total.std()
+
+
+def apply_hand_changes(s, idx, recs, amplitude=None):
     """The author's edits to the starting data: firm ground, one weak zone.
 
     Inside the zone the real strength is lowered by an offset, so its own contrasts
@@ -102,6 +115,15 @@ def apply_hand_changes(s, idx, recs):
         zone = _band(cells, segs, ch["width_km"] / 2).reshape(s.shape)
         firm = np.where(here, np.maximum(s, ch["ground"]), s)
         s = zone * (s - ch["offset"]) + (1 - zone) * firm
+
+    # Small uneven strength on all continental crust, so that coasts are not smooth copies of the zone.
+    q = D.hand_noise()
+    amplitude = q["amplitude"] if amplitude is None else amplitude
+    if amplitude:
+        cont = np.array([r["crust_type"] != "oceanic" for r in recs] + [False])[idx].ravel()
+        s = s.ravel().copy()
+        s[cont] += amplitude * _noise(cells[cont], q["scales_km"], q["weights"], q["seed"])
+        s = s.reshape(len(lat), len(lon))
     return s
 
 
