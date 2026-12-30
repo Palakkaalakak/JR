@@ -75,7 +75,9 @@ I am writing **JR** (working title), the first book of a series, set on Earth ab
 - India test (undo the real collision, replay it, compare with the real Tibet) passes: 2.53 million km2 above 3000 m, real 2.88; without India 0.039. But only at 7 cm/yr, chosen after seeing results; 5 fails.
 - Known faults: ragged coasts and holes in India; today's high ground shrinks to 62% in 50 million simulated years; many parameters are from memory or invented (listed in the log).
 
-**Running:** nothing. **Review done, read `maps/sim/out/review.md`:** India reproduces, no hidden steering, long drift is good, but a continent only partly inside a current smears and drowns where it should tear. The model is NOT ready for the global run until fixes A, B and C there are made. `check_journey_rigid.py` and `check_journey_part.py` are the reviewer's test scripts.
+**In progress (my order: "Do the first three. Natural path, clean tearing, narrower sea; then show it beside the current split"):** a Sonnet subagent is changing `crust.py`, `weakness.py`, `hand_changes.json`, `check_tear.py`. (1) A weak zone about 400 km wide on the same route instead of a thin line, so the real rock picks the path; (2) review fixes A and C; (3) the pull stops when the strait is as wide as on the rough map: measured 126 to 450 km, mostly 240 to 330 between 15S and 35S. The liked split is kept as `maps/sim/out/check_tear_before.png` (commit e95a424). If interrupted: `git status` and the end of `tuning_log.md` show how far it got.
+
+**Review done, read `maps/sim/out/review.md`:** India reproduces, no hidden steering, long drift is good, but a continent only partly inside a current smears and drowns where it should tear. The model is NOT ready for the global run until fixes A, B and C there are made. `check_journey_rigid.py` and `check_journey_part.py` are the reviewer's test scripts.
 
 **Next, without waiting for me; show me pictures at each stage**
 1. Make fixes A, B, C of `maps/sim/out/review.md`; test with `python check_journey_part.py part`; rerun the three checks; look at the pictures.
