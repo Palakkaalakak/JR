@@ -70,6 +70,7 @@ I am writing **JR** (working title), the first book of a series, set on Earth ab
 - `mesh.py`, `mantle.py`, `crust.py`: low-resolution (150 km) moving crust that drifts, tears, collides and swallows sea floor. `plot.py`; `check_basics.py`, `check_india.py`, `check_tear.py` (run from `maps/sim`, 1 to 5 minutes each). Pictures and `tuning_log.md` (every run) in `maps/sim/out/`.
 
 **Results**
+- **I like the north-south Africa split in `check_tear.png` ("this i like"): keep this line and this look.** Real parts: Sirte rift (Libya), western arm of the East African Rift (great lakes), its south-western branch to the Okavango. Invented joins: Chad to Darfur to the lakes, and Okavango to the Cape.
 - Africa: the line runs Libya, Chad, Darfur, great lakes, Okavango, Cape, pieces 61/39 west/east (rough map 57/43). With an east-west pull of 5 cm/yr a sea opens the whole length and all torn ground is on the line. The script still prints "joined by dry land", probably the way round through Turkey and Europe (not verified). At 8 cm/yr an earlier east-west test shredded Africa: keep pulls moderate.
 - India test (undo the real collision, replay it, compare with the real Tibet) passes: 2.53 million km2 above 3000 m, real 2.88; without India 0.039. But only at 7 cm/yr, chosen after seeing results; 5 fails.
 - Known faults: ragged coasts and holes in India; today's high ground shrinks to 62% in 50 million simulated years; many parameters are from memory or invented (listed in the log).
