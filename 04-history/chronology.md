@@ -2,13 +2,23 @@
 
 *Dates are in **AC** (After the Cataclysm). All figures are proposals: the shape is fixed by decisions already made, the exact numbers are yours to move. The one hard anchor from the manuscript is that the Elsring were exterminated **~800 years before the present day**.*
 
-*The Cataclysm itself is provisionally placed at **~2040 in the old, pre-Cataclysm calendar** — close enough to the present real world that AI data centres already existed and were digitising books at mass scale when it happened; see `01-cataclysm/the-cataclysm.md` §6 for what that does to knowledge preservation.*
+*The Cataclysm occurred in **2042 in the old Lidian calendar** (2042 BC), equivalent to **0 AC = 400 BR** in the Arstian reckoning. The Introduction's broader 2020–2050 range for the final pre-Cataclysm decades is attributed to Harington et al., *Who Were We, Once?* (995 AR).*
 
 ## Dating systems
 
 Four notations are in use, in two pairs. **BR** and **AR** (Before / After the Rediscovery) are the common notation. **BC** and **AC** (Before / After the Cataclysm) are the older notation, used by older scholars, often for events long before the Rediscovery, and the one whose year 0 is most disputed. Different countries disagree on the correct year 0 for each system; the encyclopedia (see `07-reference/encyclopedia-plan.md`) uses the **Arstian** interpretation.
 
 In the Arstian reckoning the Cataclysm is **0 AC = 400 BR**, and the Rediscovery begins at **0 AR = 400 AC**. The present is usually rounded to about 1500 AC / 1100 AR in this working chronology. The in-world encyclopaedia is dated more exactly to the **Seventh of Aust, 1104 AR / 1504 AC**, in Arten. The Elsring extermination, about 800 years before the present, falls at about 300 AR. These working documents keep giving dates in AC unless they say otherwise.
+
+## The world before the Cataclysm
+
+The old world had an estimated population of **7–11 billion people** and approximately **200 nations**. These are estimates rather than precise totals. The Introduction attributes its account of the period to Harington et al., *Who Were We, Once?* (995 AR).
+
+Population was concentrated in south-eastern Avaresse and Aitra, including Aitra's associated lost isles. Much of the world's industrial capacity and economic power was concentrated farther west, in the Sunken Continent, which was then connected to the western coast of Avaresse, and in territory that is now eastern Lidia. This uneven distribution contributed to considerable social dissonance and conflict. The current account records no comparably devastating or global event before the Cataclysm, insofar as the surviving historical record can establish.
+
+By the final decades before the Cataclysm, industry and technology had reached a level exceeding that of the present world in many respects. The old civilisation was approaching another major technological and social transformation; some Letan scholars argue that this transformation was already underway.
+
+Artificial intelligence became widely adopted during this period. Its early deployment caused substantial job displacement and the replacement of human labour, particularly during BC 22–12. A global recession may have followed, but the evidence is not considered conclusive. As companies and governments learned to use the technology more effectively, productivity and new opportunities increased, and most populations eventually benefited, although some groups never fully recovered from the initial disruption. The creation, adoption and economic consequences of AI are also relevant to the preservation and later recovery of pre-Cataclysm knowledge; see `01-cataclysm/the-cataclysm.md` §6.
 
 **Precision note:** the 1500 AC / 1100 AR present anchor and era boundaries below are rounded working dates. The preface supplies an exact publication date four years later; the chronology has not yet been recalculated around that four-year difference.
 
@@ -59,10 +69,10 @@ What it did:
 
 The centuries with no world map.
 
-- Survival is local. Regions cannot reach one another; nobody knows what remains of anywhere else.
+- Survival is local. Regions cannot reach one another; nobody knows what remains of anywhere else. The first stable communities were likely very small groups of survivors from the same town, neighbourhood or other familiar social unit. Kinship and pre-existing relationships helped preserve trust and cooperation under extreme stress. Larger groups without comparable ties were more likely to fracture under fear, uncertainty, aggression, stress and mistrust. This is a plausible general explanation rather than a universal rule; evidence from the period is sparse.
 - Knowledge survives but cannot be *applied* — you cannot build an engine without a foundry, ore, fuel and two hundred other people.
 - **The aristocracy is born.** Families that controlled food, defensible ground, water or a working workshop became first indispensable, then dominant, then hereditary. Within a few generations this is normal; within ten it is sacred.
-- **English** survives as the language of the preserved books — the realistic choice given the Cataclysm's ~2040 date (English being the dominant international academic/scientific language at that point), not Latin or Greek. This is why a shared scholarly vocabulary is available to educated people in the present day, even across populations whose everyday speech has otherwise diverged completely.
+- **English** survives as the language of the preserved books — the realistic choice given the Cataclysm's 2042 date (English being the dominant international academic/scientific language at that point), not Latin or Greek. This is why a shared scholarly vocabulary is available to educated people in the present day, even across populations whose everyday speech has otherwise diverged completely.
 
 **Farming knowledge survives; scale doesn't.** Nobody has to relearn agriculture from scratch — knowing how to grow food isn't exotic knowledge, and it's not lost the way industrial capacity is. The bottleneck is the same one that applies everywhere else in the Lonely Years: tools, seed stock, draft animals and labor, not know-how.
 
@@ -83,7 +93,7 @@ The centuries with no world map.
 
 Succession itself calcifies as an automatic, sacred inheritance only late in this process, once a family has held power long enough for the memory of exactly *how* they first got it to fade.
 
-**This mirrors real early human political development, with one difference: everyone already knows what a king is.** In actual prehistory, concepts like "king" didn't exist until societies grew into them — band, then tribe, then chiefdom, then state. Here, the survivors are the same people who were alive in 2040, when kings, dukes and crowns still existed in places such as England, so they know exactly what these titles mean. What is missing is the strength to hold them. Nobody in the early Lonely Years has enough real power to be declared king and be believed. A family that controls a village's water source is, in practice, a prehistoric chief or big man — real but small, local and precarious — even though the word is perfectly familiar to everyone around them. Nobody credibly calls themself a king until very late in this process, once a family has accumulated enough real, checkable power. Thalassus's own case, centuries later, is a rare instance of this.
+**This mirrors real early human political development, with one difference: everyone already knows what a king is.** In actual prehistory, concepts like "king" didn't exist until societies grew into them — band, then tribe, then chiefdom, then state. Here, the survivors are the same people who were alive in 2042, when kings, dukes and crowns still existed in places such as England, so they know exactly what these titles mean. What is missing is the strength to hold them. Nobody in the early Lonely Years has enough real power to be declared king and be believed. A family that controls a village's water source is, in practice, a prehistoric chief or big man — real but small, local and precarious — even though the word is perfectly familiar to everyone around them. Nobody credibly calls themself a king until very late in this process, once a family has accumulated enough real, checkable power. Thalassus's own case, centuries later, is a rare instance of this.
 
 **No formal serfdom ever develops.** The structure that emerges is simpler: a royal family, a class of rich nobles, and everyone else who works. Early on, nobility itself is not rigid or official — becoming rich enough is, in practice, enough to make a family noble. It's only in later eras that ennoblement becomes genuinely entrenched and difficult to achieve, in contrast to this early period's fluidity.
 
@@ -124,7 +134,7 @@ Succession itself calcifies as an automatic, sacred inheritance only late in thi
 
 Lidia and Réselia recover fastest — not through virtue but because working firearms never entirely disappeared there, which meant their strongmen could enforce larger and more stable territories sooner. Scale begets scale.
 
-Knowledge recovery lags behind this and continues well past the Lonely Years: books gave back general knowledge early, but recovering the finer, digitally-stored detail required first working out how to pull data off dead old-world servers — a problem not solved until much later, which is part of why the present day still mixes eras of technology rather than sitting at one consistent level.
+Knowledge recovery continued beyond the Lonely Years. Surviving books provided general knowledge early, but much of the finer detail stored digitally remained inaccessible until scholars learned to retrieve data from old-world systems. The Introduction places the major recovery of this material around **50–150 AR**, when scholars succeeded in retrieving almost all the knowledge held in accessible AI models and the old World Wide Web. This recovery accelerated scientific and industrial development, but it did not restore the old world's factories, infrastructure or scale of production. The practical use of the recovered knowledge therefore remained uneven, and the present world still contains very different levels of technology.
 
 ## Era IV — The Rediscovery (400 – 700 AC, 300 years)
 
