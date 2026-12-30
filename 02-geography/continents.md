@@ -1,6 +1,6 @@
 # The continents
 
-The world has **six surface continents** and a **seventh landmass which is submerged**. The Introduction to *An Encyclopaedia of Men* follows the Arstian convention of counting five continents, while acknowledging that other interpretations count as many as seven. The basis of the differing counts has not yet been specified; the physical inventory in this document distinguishes the six surface landmasses from the submerged seventh.
+The Introduction to *An Encyclopaedia of Men* follows the Arstian convention of counting **five continents**. Under this convention, northern and southern Lidia are treated as parts of one continent. Some geographical inventories may count those two portions separately, producing a higher total. The working map and inventory should use this distinction consistently; the polar continent and the submerged former European continent also affect totals depending on what is included.
 
 Four of the six surface continents now have working names. The Introduction calls the Elsring homeland **Avaresse** and describes **Aitra** as the "secret" continent. One further non-polar continent remains unnamed, as does the polar continent.
 
@@ -54,7 +54,7 @@ These are raw measurements from the map, not narrative decisions — the numbers
 ## Open
 
 - The Introduction calls Avaresse the largest continent, but the current map-derived size table below makes the polar continent the largest landmass and Lidia the largest non-polar continent. The map measurements are already marked as stale; confirm the intended size ranking before treating either account as final.
-- What Arstiren excludes or groups differently when it counts five continents rather than the six surface landmasses and the submerged seventh
+- Arstiren treats northern and southern Lidia as one continent. Some working geographical counts may separate them; keep this distinction explicit when reconciling the continental totals.
 - Aitra's exact location, status and the meaning of its description as the "secret" continent
 - The native Elsring name corresponding to Avaresse
 - Name for continent 5
