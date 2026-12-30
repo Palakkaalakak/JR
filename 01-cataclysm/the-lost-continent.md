@@ -1,6 +1,6 @@
 # The lost continent
 
-**This is Europe.** Of the world's seven landmasses, this is the one the Cataclysm drowned outright. It does not resurface. It exists today only as a shallow plateau on the seabed.
+**This is Europe.** Of the world's seven landmasses, this is the one the Cataclysm drowned outright. It does not resurface. It exists today only as a shallow plateau on the seabed. Before the Cataclysm, Europe was connected to the western coast of the continent now called Avaresse; the Cataclysm's changes to the crust submerged that landmass and severed the old geographical connection.
 
 ## Origin of this fact
 
