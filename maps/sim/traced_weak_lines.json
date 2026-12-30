@@ -1,0 +1,38 @@
+{
+  "_note": "Old rifts, joins and faults missing from the downloaded datasets. Points are [lon, lat], placed by hand from general knowledge of published geology, so they are approximate (roughly 100 km). kind: rift, suture or fault. sure=false marks links that are disputed or inferred; they are entered at half weight.",
+  "lines": [
+    {"name": "Benue-Termit-Tenere rift", "where": "Africa", "kind": "rift", "sure": true, "src": "Heine & Brune 2014", "pts": [[6.5,4.5],[8.5,7],[10,9],[12,10.7],[12.8,13],[11.5,16],[10.5,18.5]]},
+    {"name": "Tenere-Sirte link", "where": "Africa", "kind": "rift", "sure": false, "src": "link unconfirmed", "pts": [[10.5,18.5],[12,21.5],[15,25],[17.5,28.5]]},
+    {"name": "Sirte rift", "where": "Africa", "kind": "rift", "sure": true, "src": "Wikipedia: West and Central African Rift System", "pts": [[17.5,28.5],[18.5,30.8]]},
+    {"name": "Central African Shear Zone", "where": "Africa", "kind": "rift", "sure": true, "src": "Wikipedia: Central African Shear Zone", "pts": [[9,5.2],[11.5,6.3],[14.5,7.6],[17,8.5],[20,9.5],[23.5,10.5],[26.5,11.8]]},
+    {"name": "Muglad rift", "where": "Africa", "kind": "rift", "sure": true, "src": "Wikipedia: West and Central African Rift System", "pts": [[26.5,11.8],[28.5,10],[30,8],[31.5,6.2]]},
+    {"name": "Muglad-Anza link", "where": "Africa", "kind": "rift", "sure": false, "src": "GSA 2018 abstract 310203: inferred, not imaged", "pts": [[31.5,6.2],[34,4.8],[36,3.6]]},
+    {"name": "Anza rift", "where": "Africa", "kind": "rift", "sure": true, "src": "Wikipedia: Anza trough", "pts": [[36,3.6],[38,2],[39.5,0.5],[41,-2.3]]},
+    {"name": "Southwest rift branch to Okavango", "where": "Africa", "kind": "rift", "sure": false, "src": "Wikipedia: East African Rift", "pts": [[30.5,-8.5],[28.7,-9.5],[27,-13],[26.5,-16.5],[23,-19.3]]},
+
+    {"name": "Rhine-Rhone rifts", "where": "Europe", "kind": "rift", "sure": true, "src": "Wikipedia: European Cenozoic Rift System", "pts": [[4.8,43.5],[4.9,45.5],[6.5,47.3],[7.7,48.5],[8.5,50],[6.8,51.3],[5,52.3]]},
+    {"name": "North Sea rift", "where": "Europe", "kind": "rift", "sure": true, "src": "Buiter et al., rifting of continents", "pts": [[5,52.3],[3.5,54],[2.5,56.5],[1,58.5],[2,61]]},
+    {"name": "Oslo rift", "where": "Europe", "kind": "rift", "sure": true, "src": "Wikipedia: Oslo Graben", "pts": [[10.5,57.8],[10.5,59.5],[10.6,61]]},
+    {"name": "Tornquist zone", "where": "Europe", "kind": "suture", "sure": true, "src": "Wikipedia: Trans-European Suture Zone", "pts": [[4,56.5],[8.5,57.3],[12,56.2],[15.5,54.8],[19,53],[23,50],[26.5,47.5],[28.8,45]]},
+    {"name": "Iapetus join", "where": "Europe", "kind": "suture", "sure": true, "src": "Wikipedia: Iapetus Suture", "pts": [[-9,52.6],[-6,54],[-2.5,55.3],[3,56]]},
+    {"name": "Ural join", "where": "Europe/Asia", "kind": "suture", "sure": true, "src": "Wikipedia: Ural Mountains", "pts": [[59,47.5],[58.5,51],[59.5,55],[59.5,59],[60,63],[66,68.3]]},
+
+    {"name": "Indus-Yarlung join", "where": "Asia", "kind": "suture", "sure": true, "src": "Wikipedia: Indus-Yarlung suture zone", "pts": [[74,34.8],[78,33],[81,31],[85,29.4],[90,29.3],[94.5,29.6]]},
+    {"name": "Qinling join", "where": "Asia", "kind": "suture", "sure": true, "src": "Wikipedia: Qinling orogenic belt", "pts": [[104,34],[108,33.8],[112,33],[115.5,31.5]]},
+    {"name": "Solonker join", "where": "Asia", "kind": "suture", "sure": true, "src": "van Hinsbergen 2015", "pts": [[97,42],[105,42.5],[112,43.2],[118,43.8],[124,43.8],[129,43]]},
+    {"name": "Tan-Lu fault", "where": "Asia", "kind": "fault", "sure": true, "src": "general knowledge, source to be added", "pts": [[115.5,30.5],[118,34],[120,37],[123,41],[126,44]]},
+    {"name": "Red River fault", "where": "Asia", "kind": "fault", "sure": true, "src": "general knowledge, source to be added", "pts": [[100,26],[103,23.3],[107,20.5]]},
+
+    {"name": "Reelfoot rift", "where": "North America", "kind": "rift", "sure": true, "src": "Wikipedia: Reelfoot Rift", "pts": [[-91,34],[-89.5,36.5],[-88.5,37.6]]},
+    {"name": "Appalachian join", "where": "North America", "kind": "suture", "sure": true, "src": "general knowledge, source to be added", "pts": [[-86,33],[-82,35.8],[-78.5,38.5],[-74.5,41.2],[-71.5,45],[-66,48.3],[-57,49.8]]},
+    {"name": "St Lawrence rift", "where": "North America", "kind": "rift", "sure": true, "src": "general knowledge, source to be added", "pts": [[-79,46.2],[-74,45.6],[-70,47.5],[-65,49.8]]},
+
+    {"name": "Transbrasiliano belt", "where": "South America", "kind": "suture", "sure": true, "src": "Wikipedia: Goias Ocean", "pts": [[-40,-3],[-45,-8],[-48.5,-12.5],[-51,-16.5],[-55,-21.5],[-59,-26],[-63,-31]]},
+
+    {"name": "Paterson belt", "where": "Australia", "kind": "suture", "sure": true, "src": "Betts et al. 2002", "pts": [[121.5,-19.5],[122.5,-22],[125,-24.5]]},
+    {"name": "Musgrave belt", "where": "Australia", "kind": "suture", "sure": true, "src": "Betts et al. 2002", "pts": [[125,-24.5],[129,-26.3],[133,-26.5]]},
+    {"name": "Albany-Fraser belt", "where": "Australia", "kind": "suture", "sure": true, "src": "Betts et al. 2002", "pts": [[118,-34.8],[122,-33],[124.5,-30.5],[125,-24.5]]},
+    {"name": "Capricorn belt", "where": "Australia", "kind": "suture", "sure": true, "src": "Betts et al. 2002", "pts": [[114.5,-24],[117,-24.3],[120,-24.5]]},
+    {"name": "Tasman Line", "where": "Australia", "kind": "suture", "sure": false, "src": "contested, see figshare.utas.edu.au 22846556", "pts": [[144.5,-17],[141,-22],[141.5,-27.5],[141.5,-32],[142,-37.5]]}
+  ]
+}

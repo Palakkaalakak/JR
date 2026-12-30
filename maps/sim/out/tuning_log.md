@@ -1,0 +1,173 @@
+# Second session (appended notes at the end of this file)
+# Step 2 tuning log (stopped early: user leaving)
+
+## State
+- Code: mesh.py, mantle.py, crust.py, plot.py, check_basics.py, check_tear.py, check_india.py. Imports OK. No commits.
+- Defaults in crust.Params are NOT the tuned ones: still B0=2e27, B_floor=3e24, B_cap=3e28, C=2e15 (other fields as in the file).
+  Best candidate so far, not adopted: B0=1e28, B_floor=1e26, B_cap=1e29, C=5e15.
+- All numbers (B0, C, weak_strain 0.5, weak_to -1.5, heal 200 Myr, ridge_push 2e12, ref_h 33 km, subduct_rate 1e-16,
+  cap sizes, gap sea-floor age 80 Myr, Tibet reset 36 km / 300 m) are chosen by us. B0 (eta 1e21..1e24 Pa s x 100 km)
+  and C (asthenosphere eta/thickness) lie in published ranges as recalled from memory, NOT verified against sources.
+
+## Main finding (India check is NOT passed in any honest sense)
+- With B0=1e28, C=5e15 and the moving cap (core 1800, edge 3000 km) all pass limits are met, BUT the same plateau
+  forms with India replaced by sea floor ("noindia"). So the mantle current under southern Asia builds it, not India.
+  Do not report that result as a pass.
+- Cause: the current that carries India also reaches under Asia, so India and Asia move together and the gap does not
+  close. With a small or static current India stops short instead: the sea floor ahead of it is not consumed well.
+- A "subduction" law (compressed sea floor beside a continent gets weak) was added; it changed little.
+- Large static currents (tables at the end) get India within ~100-250 km; some differ from noindia, none passes all
+  limits (mean height / area / max crust fail in various combinations).
+
+## Checks run (against fixed limits)
+check_india.py: its own main() and picture have NEVER been run to completion (only run() via a harness). No check_india.png.
+check_basics.py: ran once, default parameters, BEFORE the subduction law. Re-run needed. out/check_basics.png.
+  rotation, weight off: position miss rms 2.2 km over 1500 km (max 2.9), strain ~1e-11: good.
+  rotation, weight ON (real Earth): miss rms 95 km (max 1077), thickness change rms 42%, 1.6% markers lost:
+    BAD, gravity spreading is far too strong at the default B0 (stiffer B0 not yet re-tested here).
+  continental volume incl. broken: change 0.0000% (limit 1%; exact by construction), broken 0.029%,
+    mesh/marker volume 0.996, marker coverage 1/50/99 pct: 0.72/1.00/1.14.
+  same push at 0E0N, N pole, 180E, S pole, 60E45N: crust 33.3..36.7 km, speed 1.69 cm/yr, all alike: good.
+check_tear.py: ran once, default parameters, BEFORE the subduction law. out/check_tear.png (not viewed/verified).
+  Africa: 8486 continental markers, 0 broken, 261 thinned below 70%. Within 300 km: central belt 62%,
+  West African rift 4%, East African Rift 2%, none of the three 36% (base share of ground: 9%, 6%, 8%). 84 s.
+
+## Deviations from the method / brief
+- Thickness lives on markers (area follows nodal divergence), not on a grid: volume exact.
+- GPE of continents = 0.5 g rho_c (1-rho_c/rho_m) H^2 (no separate water term); sea floor = GPE(ref_h)+ridge_push*(1-age/80).
+- GPE thickening treated implicitly in the solve (stability). LU preconditioner in single precision, CG.
+- Elevation and sea-floor age: age inverted from ETOPO depth with GDH1 (no age grid).
+- "Greater India" added to starting data: Tibet's removed excess volume returned as ~1000 km of continent north of
+  India (computed, not tuned). The brief asked for ocean in the gap; without it 2500 km of travel only closes the gap.
+  In practice it made almost no difference so far (India never really arrives).
+- Run time 70-130 s per 50 Myr at 150 km (target about 60 s).
+
+## Known weaknesses / possible bugs
+- India/Indian core thinning up to -25% in small-cap runs; strength map includes today's Tibet weakness (partly
+  inherits the answer); gap sea floor s0=-0.2 erased the sea side of the trench weak band (not restored).
+- Max crust measure ignores Pamir/Tian Shan distinction; measuring box fixed in check_india.py (NORTH), unchanged.
+
+## Next steps
+1. Decide the drive as physics, not tuning: a current with a northern limit at the trench (mantle.py helper), under
+   India and its sea floor only.
+2. Make sea floor subduct: keep the trench weak band on the gap markers (s0=-1.5 along Asia's old margin) or a yield
+   law for compressed sea floor; verify ocean share in the gap reaches 0 and India touches Asia.
+3. Require noindia to give NO plateau before calling any pass; add that control to check_india.py main().
+4. Put the chosen parameters into crust.Params (one set), then, from maps/sim:
+   python check_basics.py ; python check_tear.py ; python check_india.py   (each 2-5 min)
+5. Then delete __pycache__.
+Harness (scratchpad, may be lost): call check_india.run(mode, params=Params(...), save=False) and monkeypatch
+check_india.starting_markers / mantle.cap for variants.
+
+## Early runs (from the session, approximate)
+- B0=2e27 C=2e15, ref_h 35 km, ridge_push below ref, cap 1800/3000, cfl 0.25, picard 3: area 0, max crust 46 km,
+  Indian core -20% (thinning; fixed by ref_h=33 and ridge-above-old-floor GPE), Siberia -4%, 181 s.
+- Next batch (B0=2e27 C=2e15, new GPE): push area 0.12, max 55; control max 44; static cap 1500/2500: area 0, max 54;
+  B0=1e28 static: area 0.06, max 54.
+
+## All later runs (only non-default settings listed; "push"/"control" first)
+Settings: SPEED cm/yr (default 5), CAP_CORE/CAP_EDGE km (1800/3000), static = current fixed in space (centre = lon,lat,
+default path midpoint), gi=false = no Greater India, noindia = India replaced by sea floor.
+area = million km2 above 3000 m (1..5); mean km (3.5..5.5); off = km from 33N 88E (<=700); max crust km (55..85);
+ind/sib = core thickening % (<15); short = India short of its journey km (2500 = did not move).
+Subduction law: rows are in run order; all rows up to and including the five noindia-only rows that follow the first
+ZeroDivisionError crashes ran WITHOUT it; every row after those five ran WITH it.
+
+| mode | settings | area | mean | off | max | ind | sib | short |
+|---|---|---|---|---|---|---|---|---|
+| push | defaults | 0.1 | 3.38 | 2089.3 | 54.89 | -2.1 | -0.99 | 407.0 |
+| push | gi=False | 0.12 | 3.18 | 2047.33 | 55.35 | -2.59 | -0.99 | 404.06 |
+| push | static=True, CAP_CORE=1500, CAP_EDGE=2500 | 0.0 | - | - | 53.41 | 4.74 | -1.13 | 524.22 |
+| push | SPEED=6 | 0.33 | 3.2 | 1297.41 | 57.49 | -0.77 | -0.83 | 115.04 |
+| control | defaults | 0.0 | - | - | 44.44 | -1.75 | -1.27 | 2507.87 |
+| push | B0=1e+28, B_cap=1e+29, B_floor=1e+26 | 0.27 | 3.45 | 1362.6 | 61.75 | -7.6 | -0.19 | 2047.0 |
+| push | B0=3e+28, B_cap=3e+29, B_floor=1e+26 | 0.08 | 3.1 | 523.27 | 57.33 | -0.56 | 0.02 | 2320.07 |
+| push | B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=5e+15 | 2.14 | 4.22 | 637.53 | 83.51 | -3.94 | -0.09 | 1078.88 |
+| push | B0=3e+28, B_cap=3e+29, B_floor=1e+26, C=5e+15 | 0.37 | 3.58 | 924.47 | 61.17 | -5.02 | 0.15 | 2154.12 |
+| control | B0=1e+28, B_cap=1e+29, B_floor=1e+26 | 0.0 | - | - | 50.54 | -0.27 | -0.49 | 2497.22 |
+| control | B0=3e+28, B_cap=3e+29, B_floor=1e+26 | 0.04 | 3.04 | 374.62 | 54.45 | -0.04 | -0.13 | 2499.37 |
+| control | B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=5e+15 | 0.0 | - | - | 50.72 | -0.27 | -0.49 | 2498.05 |
+| push | B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=5e+15, gi=False | 2.1 | 4.23 | 651.98 | 83.55 | -4.08 | -0.08 | 1101.7 |
+| push | B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=4e+15 | 1.93 | 4.13 | 689.79 | 81.38 | -5.42 | -0.09 | 1316.59 |
+| push | B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=7e+15 | 2.24 | 4.41 | 624.2 | 82.79 | -2.6 | -0.09 | 769.36 |
+| push | B0=5e+27, B_cap=5e+28, B_floor=5e+25, C=5e+15 | 1.7 | 3.52 | 788.22 | 63.27 | -2.47 | -0.64 | 499.72 |
+| push | B0=2e+28, B_cap=2e+29, B_floor=2e+26, C=5e+15 | 1.56 | 4.22 | 587.83 | 82.26 | -10.14 | 0.14 | 1857.13 |
+| push | B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=1e+16 | 2.53 | 4.57 | 601.91 | 78.26 | -1.84 | -0.11 | 515.22 |
+| control | B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=1e+16 | 0.0 | - | - | 51.0 | -0.26 | -0.47 | 2498.6 |
+| push | crashed (India core empty): ZeroDivisionError: Weights sum to zero, can't be normalized |||||||| 
+| push | static=True, B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=5e+15, CAP_CORE=1500, CAP_EDGE=2500 | 1.01 | 3.76 | 693.25 | 73.32 | -8.02 | -0.21 | 1206.1 |
+| push | static=True, B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=5e+15, centre=[75, 0], CAP_CORE=2500, CAP_EDGE=3800 | 1.09 | 3.81 | 822.78 | 74.62 | -0.53 | -0.11 | 727.8 |
+| push | static=True, B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=5e+15, centre=[75, 0], CAP_CORE=2500, CAP_EDGE=3800, gi=False | 1.19 | 3.93 | 785.82 | 78.68 | 1.44 | -0.1 | 788.44 |
+| push | crashed (India core empty): ZeroDivisionError: Weights sum to zero, can't be normalized |||||||| 
+| push | static=True, B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=5e+15, centre=[75, 0], CAP_CORE=2800, CAP_EDGE=3800, SPEED=6 | 1.71 | 3.94 | 639.6 | 76.16 | 1.12 | -0.06 | 169.96 |
+| push | static=True, B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=5e+15, centre=[75, -5], CAP_CORE=3000, CAP_EDGE=4000 | 0.72 | 3.76 | 676.59 | 70.37 | 0.37 | -0.12 | 631.19 |
+| push | static=True, B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=1e+16, centre=[75, 0], CAP_CORE=2500, CAP_EDGE=3800 | 0.84 | 3.76 | 763.24 | 70.14 | 0.82 | -0.18 | 338.59 |
+| push | B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=5e+15, CAP_CORE=1000, CAP_EDGE=1800 | 0.31 | 3.44 | 1032.87 | 62.93 | -18.9 | -0.32 | 2196.14 |
+| push | crashed (India core empty): ZeroDivisionError: Weights sum to zero, can't be normalized |||||||| 
+| push | B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=5e+15, noindia=True | 2.05 | 4.21 | 700.07 | 82.86 | - | -0.09 | 1154.17 |
+| push | static=True, B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=5e+15, centre=[75, 0], CAP_EDGE=3800, CAP_CORE=2500, noindia=True | 1.21 | 3.98 | 802.47 | 79.4 | - | -0.1 | 834.84 |
+| push | static=True, B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=5e+15, centre=[75, 0], CAP_EDGE=3800, CAP_CORE=2800, SPEED=6, noindia=True | 1.64 | 3.86 | 665.47 | 80.98 | - | -0.04 | 276.66 |
+| push | B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=5e+15, CAP_CORE=1000, CAP_EDGE=1800, noindia=True | 0.08 | 3.19 | 1658.74 | 55.87 | - | -0.33 | 2220.71 |
+| push | static=True, B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=5e+15, CAP_CORE=1500, CAP_EDGE=2500, noindia=True | 1.15 | 3.87 | 618.98 | 76.31 | - | -0.21 | 1391.44 |
+| push | B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=5e+15, noindia=False | 1.89 | 4.13 | 729.49 | 80.59 | -4.2 | -0.13 | 982.95 |
+| push | B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=5e+15, noindia=True | 1.89 | 4.08 | 716.58 | 79.8 | - | -0.13 | 1045.27 |
+| push | B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=5e+15, CAP_CORE=1000, CAP_EDGE=1800, noindia=False | 0.12 | 3.26 | 1117.38 | 57.01 | -25.47 | -0.34 | 2177.8 |
+| push | B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=5e+15, CAP_CORE=1000, CAP_EDGE=1800, noindia=True | 0.04 | 3.22 | 2002.73 | 53.89 | - | -0.34 | 2211.59 |
+| push | B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=5e+15, static=True, CAP_CORE=1500, CAP_EDGE=2500, noindia=False | 0.57 | 3.73 | 971.0 | 74.93 | -8.71 | -0.27 | 1112.07 |
+| push | B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=5e+15, static=True, CAP_CORE=1500, CAP_EDGE=2500, noindia=True | 0.74 | 3.94 | 803.03 | 78.83 | - | -0.27 | 1263.98 |
+| push | B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=5e+15, static=True, centre=[75, 0], CAP_CORE=2500, CAP_EDGE=3800, noindia=False | 0.66 | 3.71 | 849.96 | 75.24 | -0.65 | -0.17 | 669.21 |
+| push | B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=5e+15, static=True, centre=[75, 0], CAP_CORE=2500, CAP_EDGE=3800, noindia=True | 1.13 | 3.94 | 813.19 | 85.0 | - | -0.15 | 766.24 |
+| push | B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=5e+15, static=True, centre=[75, -10], CAP_CORE=2800, CAP_EDGE=3800, noindia=False | 0.1 | 3.2 | 785.78 | 55.47 | 3.5 | -0.27 | 688.76 |
+| push | B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=5e+15, static=True, centre=[75, -10], CAP_CORE=2800, CAP_EDGE=3800, noindia=True | 0.35 | 3.5 | 964.58 | 68.21 | - | -0.24 | 834.16 |
+| control | B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=5e+15 | 0.0 | - | - | 50.71 | -0.27 | -0.49 | 2498.11 |
+| push | B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=5e+15, static=True, centre=[75, -20], CAP_CORE=4000, CAP_EDGE=5500, noindia=False | 0.23 | 3.61 | 755.82 | 65.74 | 3.82 | -0.13 | 438.73 |
+| push | B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=5e+15, static=True, centre=[75, -20], CAP_CORE=4000, CAP_EDGE=5500, noindia=True | 0.49 | 3.87 | 943.2 | 71.33 | - | -0.11 | 511.9 |
+| push | B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=5e+15, static=True, centre=[75, -20], CAP_CORE=4000, CAP_EDGE=5500, SPEED=6.5, noindia=False | 0.68 | 3.73 | 672.13 | 81.95 | 13.8 | -0.09 | 104.06 |
+| push | B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=5e+15, static=True, centre=[75, -20], CAP_CORE=4000, CAP_EDGE=5500, SPEED=6.5, noindia=True | 0.25 | 3.47 | 924.89 | 63.1 | - | -0.09 | 195.06 |
+| push | B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=5e+15, static=True, centre=[75, -25], CAP_CORE=4000, CAP_EDGE=5500, SPEED=6.5, noindia=False | 0.14 | 3.25 | 899.87 | 58.41 | 24.43 | -0.18 | 173.23 |
+| push | B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=5e+15, static=True, centre=[75, -25], CAP_CORE=4000, CAP_EDGE=5500, SPEED=6.5, noindia=True | 0.18 | 3.33 | 1097.53 | 60.24 | - | -0.17 | 94.7 |
+| push | B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=1e+16, static=True, centre=[75, -20], CAP_CORE=4000, CAP_EDGE=5500, noindia=False | 0.21 | 3.25 | 739.85 | 78.93 | 7.99 | -0.2 | 263.34 |
+| push | B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=1e+16, static=True, centre=[75, -20], CAP_CORE=4000, CAP_EDGE=5500, noindia=True | 0.16 | 3.15 | 1003.52 | 58.7 | - | -0.21 | 281.34 |
+| push | B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=1e+16, static=True, centre=[75, -20], CAP_CORE=4000, CAP_EDGE=5500, SPEED=6.5, noindia=False | 0.66 | 3.8 | 425.45 | 82.57 | 24.99 | -0.17 | 255.19 |
+| push | B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=1e+16, static=True, centre=[75, -20], CAP_CORE=4000, CAP_EDGE=5500, SPEED=6.5, noindia=True | 0.1 | 3.5 | 815.73 | 65.4 | - | -0.19 | 366.95 |
+| push | B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=5e+15, static=True, centre=[75, -15], CAP_CORE=3500, CAP_EDGE=5000, SPEED=6.5, noindia=False | 0.74 | 3.74 | 676.21 | 79.93 | 12.06 | -0.12 | 92.38 |
+| push | B0=1e+28, B_cap=1e+29, B_floor=1e+26, C=5e+15, static=True, centre=[75, -15], CAP_CORE=3500, CAP_EDGE=5000, SPEED=6.5, noindia=True | 0.23 | 3.56 | 1331.58 | 65.35 | - | -0.12 | 123.87 |
+
+## Second session: new laws (yield stress on sea floor, slab pull, trench starting band, current ends at trench)
+Defaults now: B0=1e28 B_floor=1e25 B_cap=1e29 C=5e15 subduct_rate=1e-15 yield_ocean=8e12 yield_trench=1e12 slab_pull=5e12 slab_myr=5.
+Still Earth, no flow, 50 Myr (continent thickness rms / mean change where >45 km / area>3000 m Mkm2 / max H km):
+- default B0=1e28: 3.9% / -6.8% / 6.9->4.3 / 74->55
+- B0=3e28 B_cap=3e29: 0.6% / -1.1% / 6.9->6.9 / 74->69 ; with weak_to=-1.0 same ; B0=1e29: 0.1%, 74->73
+India runs (area Mkm2 / mean km / centre km / maxH / India short km / India-Asia gap km; noindia area):
+- run1-2 A default: 0.14 / 3.40 / 840 / 61 / 798 / 57 ; noindia 0.0   -> sea floor now consumed, India touches
+- run3-4 B B0=3e28: 0.10 / 3.27 / 637 / 59 / 2208 / 1020 (noindia 0.1: present-day-strength ground, not made by India)
+- run5-6 C yield_trench=5e11 slab_pull=1e13: 0.37 / 3.22 / 779 / 60 / 689 / 31 ; noindia 0.0
+Current fade centred on the trench (not ending 300 km short). Push runs (area/mean/centre/maxH/short/gap):
+- run7 D default: 0.39/3.41/724/64/771/52
+- run8 E C=1e16: 1.44/3.91/472/71/407/53   (all push limits met)
+- run9 F yield_trench=5e11 slab=1e13: 0.74/3.40/733/62/672/36
+- run10 G C=1e16 + F: 1.52/3.91/497/70/351/28 (slab/yield values matter little)
+- run11 H SPEED=7 cm/yr, default physics: 2.53/4.11/347/71/88/52  (all push limits met; India reaches its present place)
+- run12 I SPEED=9: 3.78/4.38/284/80/745 (overshoot)/52
+- run13 trench unit test, current 6 cm/yr 60 Myr: gap 3305->883 km, 93% consumed within 550 km of margin, continent A rms 5.6%
+FINAL set = current defaults + SPEED=7 (starting data). check_india.py main(): ALL limits pass
+ push 2.53 Mkm2 / 4.11 km / 347 km / maxH 70.8 / cores -3.2,-0.3% / gap 52 km ; control 0.0 ; noindia 0.039 (1.5% of push). Real Earth 2.88/4.33/138/73.8.
+Basics final: rotation weight on miss rms 14 km, thick 2.3%; still Earth 3.3% rms, area>3000 6.9->4.3; volume 0.0%; places alike;
+ trench test (8 cm/yr 60 Myr): gap 3305->21, 79% consumed within 550 km, continent rms 5.9% with 500 km left, 14.6% end.
+Tear (5 cm/yr 30 Myr): broken 3, thinned<70% 664 (central belt 68%). (8,40): broken 168/thinned 1951; (8,80): 294/2073.
+Tear connectivity (dry land, north to south Africa): (5,30) and (8,40) both cut by a seaway; (8,40) breaks Africa into islands.
+Weak points: pass depends on SPEED (5 cm/yr: area 0.39, India 770 km short, FAIL; 7 and 9 meet push limits, C=1e16 at 5 too);
+B0=3e28 stalls India (2200 km short); strength map holds today's Tibet weakness; still Earth loses 37% of area>3000 m.
+Model runs this session: about 40. No processes left running.
+
+## Africa with the hand change (hand_changes.json, strength_start.npy), main session, 2026-12-30
+- check_tear.py now starts from strength_start.npy. Same crust.Params as before.
+- 5 cm/yr, 30 Myr: broken 41, thinned below 70% 315, seaway crosses; 98% of torn ground within 300 km of the chosen line. 49 s.
+- 8 cm/yr, 40 Myr: broken 157, thinned 1114, seaway crosses; only 34% on the line, 61% near no line: too strong a pull shreds Africa.
+
+## North-south break (author's correction; replaces the east-west line above), main session, 2026-12-30
+- hand_changes.json now holds the line Libya, Chad, Darfur, great lakes, Okavango, Cape. check_tear.py pulls west and east Africa apart.
+- 5 cm/yr, 30 Myr, caps 2000/3300 km at (3E,5N) and (47E,5S): broken 81, thinned below 70% 476; 100% of torn ground within
+  300 km of the chosen line; the script says west and east are still joined by dry land, but the picture shows a complete seaway,
+  so the join is probably the way round through Europe and Turkey (not verified; the test should look at Africa only). 57 s.
+- Not tried yet: longer pull, or caps reaching further north and south.

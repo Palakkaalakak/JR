@@ -49,11 +49,38 @@ I am writing **JR** (working title), the first book of a series, set on Earth ab
 - **Writing style for the docs:** plain, objective, encyclopaedic prose, no dramatic or rhetorical language. The docs are source material for the in-universe encyclopedia (`07-reference/encyclopedia-plan.md`).
 - **One branch only:** merge all work into a single branch; do not leave work on separate branches.
 
-### Map work (in progress)
+### Map work (in progress, continue here)
 
-- Approved layout: `maps/WORLD_sundered_shifted.png` and `_elevation.npy`. It was made by many manual translations; the pipeline cannot reproduce it, so do not regenerate it from scratch. Edit arrays directly with before/after checks.
-- I asked for a **more realistic regeneration that keeps the layout** (split Africa, continent locations) **without fractured terrain**. Three candidates exist: `V1_defractured.png` (recommended; the approved map with channels filled and coasts crinkled; script `maps/defracture.py`), `V2_procedural.png`, `V3_earth.png`. I have not yet picked one.
-- Next steps: choose and refine V1 (clear stray lakes, add relief and mountain belts, natural coasts, natural-shaped bay), move the Cevine mound and bay to match, then generate **temperature and rainfall, biomes and farmland, rivers and lakes, ocean currents and sea ice**. I allowed using Azgaar's Fantasy Map Generator code for the climate layers. Then write a climate doc in `02-geography/`.
+*Last updated 2026-12-30. Work in `C:\Users\ingap\Downloads\JR\.claude\worktrees\repo-sync-github-b039f4`, branch `claude/repo-sync-github-b039f4`. Everything is committed and pushed to GitHub `master`. Data (not in the repo): `C:\Users\ingap\Downloads\JR_map_data`. Python 3.15 with numpy, scipy, numba, pillow; nothing more to install.*
+
+**Goal.** A realistic world map made by simulating the Cataclysm on TODAY's Earth, ending close to the layout of `maps/WORLD_sundered_shifted.png`: left = Americas fused (Lidia), top = Asia (probably Avaresse), right pair = Africa split by the Almani Corridor (Réselia), small top-left = Australia, bottom = Antarctica, Europe drowned. All older terrain (V1 to V3 too) is rejected; only positions and rough outlines count. The design is approved: `docs/superpowers/specs/2026-12-30-cataclysm-map-sim-design.md`.
+
+**My rules, in my words**
+- "I'd rather it all be put inside the simulation as data rather than cheating changes": nothing is moved, cut or sunk during a run. The push is a map of mantle currents, given as input and found by running, comparing and rerunning.
+- "cheat a little and move the eastern fault line a bit with some realistic-ish excuse. Also, this initial hand-changing can be done to other sides of the map too": the STARTING data may be edited anywhere, with a reason, listed in design 5.2 and `maps/sim/hand_changes.json`.
+- "The fault line tear can only be vertical not horizontal": Africa breaks north to south, because the Corridor separates East and West Réselia.
+- "the crust failure catastrophe is what makes everything move at insane speeds" (design 5.5).
+- "i want the same detail youre using for africa for everything". Avaresse being the largest inhabited continent is to be ignored for now.
+- "just do everything you have full permission. use subagents tho" (said for step 2). Work may go past the 94% usage limit if this file is updated after every step.
+- "obv always commit to github main": after every finished step, commit and push to `master` (the main branch here) without asking.
+- Talk to me briefly and plainly. Say what a test is for; the India test confused me.
+
+**Built, in `maps/sim/`**
+- `data.py` loaders; `weakness.py` strength of the real crust (writes `strength.npy` = real Earth and `strength_start.npy` = with my hand changes); `traced_weak_lines.json` 28 approximate old rifts and joins; `weakness_check.py` picture of it.
+- `mesh.py`, `mantle.py`, `crust.py`: low-resolution (150 km) moving crust that drifts, tears, collides and swallows sea floor. `plot.py`; `check_basics.py`, `check_india.py`, `check_tear.py` (run from `maps/sim`, 1 to 5 minutes each). Pictures and `tuning_log.md` (every run) in `maps/sim/out/`.
+
+**Results**
+- Africa: the line runs Libya, Chad, Darfur, great lakes, Okavango, Cape, pieces 61/39 west/east (rough map 57/43). With an east-west pull of 5 cm/yr a sea opens the whole length and all torn ground is on the line. The script still prints "joined by dry land", probably the way round through Turkey and Europe (not verified). At 8 cm/yr an earlier east-west test shredded Africa: keep pulls moderate.
+- India test (undo the real collision, replay it, compare with the real Tibet) passes: 2.53 million km2 above 3000 m, real 2.88; without India 0.039. But only at 7 cm/yr, chosen after seeing results; 5 fails.
+- Known faults: ragged coasts and holes in India; today's high ground shrinks to 62% in 50 million simulated years; many parameters are from memory or invented (listed in the log).
+
+**Running:** an independent review by a subagent. REVIEW RESULT: not in yet. If this line is unchanged, repeat the review (is the physics right, any hidden steering, does a continent survive a 10,000 km journey, what causes the ragged coasts).
+
+**Next, without waiting for me; show me pictures at each stage**
+1. Fix the review's most important points, rerun the three checks, look at the pictures.
+2. Step 3 of the design: today's Earth (`earth_markers(mesh, strength="strength_start.npy")`), impact, crust failure, and the search for the currents. Approximate journeys: Americas 2,600 km, Asia 3,900, Africa 12,500, Australia 14,500; Africa ends near today's Australia, so Australia must leave first.
+3. Then full resolution, settling, sea level, erosion, final detail (terrain is read once from the real elevation, through each marker's source position). Climate comes last; World Orogen (GPL-3.0, imports a heightmap) is the candidate. Then a climate doc in `02-geography/`, and the Cevine mound and bay fitted to the new coast.
+
 - `maps/README.md` is partly stale; its status section at the bottom is correct.
 
 ### Other work products

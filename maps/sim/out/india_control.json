@@ -1,0 +1,25 @@
+{
+ "area_mkm2": 0.0,
+ "max_crust_km": 50.46129351629473,
+ "indian_thicken_pct": -0.30380785702035507,
+ "siberian_thicken_pct": -0.4853863005327752,
+ "india_short_km": 2495.0775396772606,
+ "india_asia_gap_km": 1142.263184598879,
+ "touching_markers": 0,
+ "cont_volume_change_pct": 0.0,
+ "broken_pct": 0.0016272516613477705,
+ "steps": 50,
+ "seconds": 66.2,
+ "start": {
+  "area_mkm2": 0.038972814764238695,
+  "mean_km": 3.0903930026033954,
+  "centre": [
+   84.00327879483254,
+   32.7166836597019
+  ],
+  "centre_km": 374.6190089581846,
+  "max_crust_km": 55.055932484550965,
+  "indian_thicken_pct": 0.0,
+  "siberian_thicken_pct": 0.0
+ }
+}

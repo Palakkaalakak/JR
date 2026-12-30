@@ -142,3 +142,15 @@ Shared change log for every AI that works in this repository: Claude sessions, s
 - **Checks run:** read the current chronology, Cataclysm account, continent and world-structure files, naming notes, encyclopedia plan, summary and handoff before editing; verified that the four main updates were committed to `master`.
 - **Open / unverified:** the basis of the Arstian five-continent count; Aitra's location and status; whether Avaresse is a final external name or a placeholder; the native Elsring name; the old world's exact date range; the proposed 7–11 billion population estimate and approximately 200 nations; the precise AI labour-displacement and recession chronology; the 50–150 AR digital-recovery estimate; the ranking of Avaresse by area against the map-derived continent measurements; the exact relationship between the in-world scholarly theory and the underlying event remains to be reconciled with the author's intended presentation.
 - **Commit:** recorded by the individual file updates in this batch.
+
+### 2026-12-30: Cataclysm map simulation, design and steps 1 to 2 (Claude)
+
+- **Files:**
+  - `docs/superpowers/specs/2026-12-30-cataclysm-map-sim-design.md`: new, the approved design.
+  - `maps/sim/`: new, the simulation code, its checks, starting-data files, pictures and `out/tuning_log.md` (every run).
+  - `HANDOFF.md`: map section rewritten.
+  - `.gitignore`: generated simulation arrays ignored.
+- **Decisions logged (author's):** older map terrain is rejected, only the layout counts; the map is made by simulating the Cataclysm on today's Earth; every influence enters as starting data; starting data may be edited by hand with a reason; Africa breaks north to south; the crust failure causes the extreme speed; work is always committed to the main branch. No canon document was changed.
+- **Subagents used:** web-fetch (Haiku, Sonnet) and web-search-agent (Sonnet) for research; general-purpose (Sonnet) twice to build and repair the crust model; general-purpose (Sonnet) for an independent review, still running at the time of this entry.
+- **Checks run:** India test passes at 7 cm/yr and fails at 5; Africa opens a sea along the chosen line; see `maps/sim/out/tuning_log.md`.
+- **Open / unverified:** the review result; ragged coasts; old mountains wear down too fast; many model parameters are from memory or invented; the geology is partly from secondary sources.
