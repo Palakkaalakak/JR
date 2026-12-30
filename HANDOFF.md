@@ -51,40 +51,45 @@ I am writing **JR** (working title), the first book of a series, set on Earth ab
 
 ### Map work (in progress, continue here)
 
-*Last updated 2026-12-30. Work in any up-to-date worktree of this repository. Everything is committed and pushed to GitHub `master`. Data (not in the repo): `C:\Users\ingap\Downloads\JR_map_data`. Python 3.15 with numpy, scipy, numba, pillow; nothing more to install.*
+*Last updated 2026-12-30, about 19:45. Data (not in the repo): `C:\Users\ingap\Downloads\JR_map_data`. Python 3.15 with numpy, scipy, numba, pillow; nothing more to install. Run the scripts from `maps/sim`.*
 
-**Goal.** A realistic world map made by simulating the Cataclysm on TODAY's Earth, ending close to the layout of `maps/WORLD_sundered_shifted.png`: left = Americas fused (Lidia), top = Asia (probably Avaresse), right pair = Africa split by the Almani Corridor (Réselia), small top-left = Australia, bottom = Antarctica, Europe drowned. All older terrain (V1 to V3 too) is rejected; only positions and rough outlines count. The design is approved: `docs/superpowers/specs/2026-12-30-cataclysm-map-sim-design.md`.
+**Goal.** A realistic world map made by simulating the Cataclysm on TODAY's Earth, ending close to the layout of `maps/WORLD_sundered_shifted.png`: left = Americas fused (Lidia), top = Asia (probably Avaresse), right pair = Africa split by the Almani Corridor (Réselia), small top-left = Australia, bottom = Antarctica, Europe drowned. All older terrain (V1 to V3 too) is rejected; only positions and rough outlines count. Design: `docs/superpowers/specs/2026-12-30-cataclysm-map-sim-design.md`.
 
 **My rules, in my words**
-- "I'd rather it all be put inside the simulation as data rather than cheating changes": nothing is moved, cut or sunk during a run. The push is a map of mantle currents, given as input and found by running, comparing and rerunning.
-- "cheat a little and move the eastern fault line a bit with some realistic-ish excuse. Also, this initial hand-changing can be done to other sides of the map too": the STARTING data may be edited anywhere, with a reason, listed in design 5.2 and `maps/sim/hand_changes.json`.
-- "The fault line tear can only be vertical not horizontal": Africa breaks north to south, because the Corridor separates East and West Réselia.
+- "I'd rather it all be put inside the simulation as data rather than cheating changes": nothing is moved, cut or sunk during a run. The push is a map of mantle currents, given as input and found by running and comparing.
+- "cheat a little and move the eastern fault line a bit with some realistic-ish excuse. Also, this initial hand-changing can be done to other sides of the map too": STARTING data may be edited anywhere, with a reason, listed in design 5.2 and `maps/sim/hand_changes.json`.
+- "The fault line tear can only be vertical not horizontal": Africa breaks north to south.
 - "the crust failure catastrophe is what makes everything move at insane speeds" (design 5.5).
-- "i want the same detail youre using for africa for everything". Avaresse being the largest inhabited continent is to be ignored for now.
-- "just do everything you have full permission. use subagents tho" (said for step 2). Work may go past the 94% usage limit if this file is updated after every step.
-- "obv always commit to github main": after every finished step, commit and push to `master` (the main branch here) without asking.
-- Talk to me briefly and plainly. Say what a test is for; the India test confused me.
+- "i want the same detail youre using for africa for everything". Avaresse being the largest inhabited continent is ignored for now.
+- "just do everything you have full permission. use subagents tho" and later "remember to use subagetns": delegate the legwork.
+- "obv always commit to github main": commit and push to `master` after each finished step without asking.
+- Talk to me briefly and plainly. Say what a test is for.
 
-**Built, in `maps/sim/`**
-- `data.py` loaders; `weakness.py` strength of the real crust (writes `strength.npy` = real Earth and `strength_start.npy` = with my hand changes); `traced_weak_lines.json` 28 approximate old rifts and joins; `weakness_check.py` picture of it.
-- `mesh.py`, `mantle.py`, `crust.py`: low-resolution (150 km) moving crust that drifts, tears, collides and swallows sea floor. `plot.py`; `check_basics.py`, `check_india.py`, `check_tear.py` (run from `maps/sim`, 1 to 5 minutes each). Pictures and `tuning_log.md` (every run) in `maps/sim/out/`.
+**Latest, in order**
+1. "Start the Africa split" (natural path, clean tearing, narrower sea, shown beside the old split). Done, commit `be1f769`: 400 km weak zone (offset 1.2), 5 cm/yr for 4.5 Myr, 75 km nodes, `yield_cont` 3e13. Picture `maps/sim/out/tear_compare.png`.
+2. My verdict: **"the new one is too perfect compared to the older one"**. So the new one is NOT accepted. I did like the older one (`out/check_tear_before.png`, code at `e95a424`: "this i like").
+3. "fully update ahndoff for other acc" (this update).
 
-**Results**
-- **I like the north-south Africa split in `check_tear.png` ("this i like"): keep this line and this look.** Real parts: Sirte rift (Libya), western arm of the East African Rift (great lakes), its south-western branch to the Okavango. Invented joins: Chad to Darfur to the lakes, and Okavango to the Cape.
-- Africa: the line runs Libya, Chad, Darfur, great lakes, Okavango, Cape, pieces 61/39 west/east (rough map 57/43). With an east-west pull of 5 cm/yr a sea opens the whole length and all torn ground is on the line. The script still prints "joined by dry land", probably the way round through Turkey and Europe (not verified). At 8 cm/yr an earlier east-west test shredded Africa: keep pulls moderate.
-- India test (undo the real collision, replay it, compare with the real Tibet) passes: 2.53 million km2 above 3000 m, real 2.88; without India 0.039. But only at 7 cm/yr, chosen after seeing results; 5 fails.
-- Known faults: ragged coasts and holes in India; today's high ground shrinks to 62% in 50 million simulated years; many parameters are from memory or invented (listed in the log).
+**In progress right now: rougher variants.** A Sonnet subagent was asked to add seeded multi-scale strength variation to the starting data of all continental crust (`noise` block in `hand_changes.json`, applied in `weakness.py`; no new laws in `crust.py`), try three amplitudes (about 0.25, 0.5, 0.8 log10) and save `maps/sim/out/tear_variants.png` with five panels: old liked, current smooth, A, B, C. Aim: uneven coasts that do not mirror each other, varying sea width, one seaway, west/east near 60/40. Amplitude stays 0 until I pick. **Its work is uncommitted in the worktree `.claude/worktrees/handoff-update-0b2355`** (branch `claude/handoff-update-0b2355`). If `tear_variants.png` is missing, the subagent was cut off: check `git status` there and finish it. When it exists, check it, commit, push and show me.
 
-**Africa split redone on 2026-12-30, waiting for my opinion** (`maps/sim/out/tear_compare.png`: top = split I liked before, bottom = new). 400 km weak zone (offset 1.2), 5 cm/yr for 4.5 Myr, 75 km nodes. Route kept, west/east 62/38, whole tear on the line, India check passes. Sea median 329 km between 15S and 35S but 412 km over all latitudes (target about 280); a shorter pull leaves Africa joined. Known failures: the test continent in `check_journey_part.py` still smears (review fix A does not solve it; strong continental yield made Africa worse, so `yield_cont` is 3e13, barely active); trench result in `check_basics.py` got worse.
+**Measured so far**
+- New smooth split: west/east 62/38, all torn ground within 300 km of the chosen line, sea median 329 km (15S-35S) but 412 km over all latitudes (target about 280); a shorter pull leaves Africa joined.
+- India test passes at 7 cm/yr, chosen after seeing results; 5 fails. It does not use the noise (it reads the real `strength.npy`).
 
-**Review done, read `maps/sim/out/review.md`:** India reproduces, no hidden steering, long drift is good, but a continent only partly inside a current smears and drowns where it should tear. The model is NOT ready for the global run until fixes A, B and C there are made. `check_journey_rigid.py` and `check_journey_part.py` are the reviewer's test scripts.
+**Known failures, still open**
+- The test continent (`check_journey_part.py part 200`) still smears and sinks. Review fix A (continental tensile yield) did not solve it, and at 1e13 or 3e12 it made Africa worse (only 40-57% of tearing on the line). Must be solved before the global run.
+- Review fix B (currents wide enough for a whole continent) not started.
+- Trench result in `check_basics.py` got worse (consumed within 550 km 70%, was 79%).
+- Ragged coasts in India; high ground wears down too fast; many parameters are from memory or invented (see `out/tuning_log.md`).
 
-**Next, without waiting for me; show me pictures at each stage**
-1. My opinion on the new Africa split, then the unsolved smearing (review fix A) and review fix B (currents wide enough for a whole continent).
-2. Step 3 of the design: today's Earth (`earth_markers(mesh, strength="strength_start.npy")`), impact, crust failure, and the search for the currents. Approximate journeys: Americas 2,600 km, Asia 3,900, Africa 12,500, Australia 14,500; Africa ends near today's Australia, so Australia must leave first.
-3. Then full resolution, settling, sea level, erosion, final detail (terrain is read once from the real elevation, through each marker's source position). Climate comes last; World Orogen (GPL-3.0, imports a heightmap) is the candidate. Then a climate doc in `02-geography/`, and the Cevine mound and bay fitted to the new coast.
+**Built, in `maps/sim/`**: `data.py` loaders; `weakness.py` strength of the crust (writes `strength.npy` = real Earth, `strength_start.npy` = with hand changes); `traced_weak_lines.json`; `mesh.py`, `mantle.py`, `crust.py` (moving crust); `plot.py`; checks `check_basics.py`, `check_india.py`, `check_tear.py`, `check_journey_part.py`, `check_journey_rigid.py`; `out/review.md` (independent review), `out/tuning_log.md` (every run).
 
-- `maps/README.md` is partly stale; its status section at the bottom is correct.
+**Next, after I pick a split; show me pictures at each stage**
+1. Solve the smearing, then review fix B.
+2. Design step 3: today's Earth (`earth_markers(mesh, strength="strength_start.npy")`), impact, crust failure, search for the currents. Rough journeys: Americas 2,600 km, Asia 3,900, Africa 12,500, Australia 14,500; Africa ends near today's Australia, so Australia must leave first.
+3. Full resolution, settling, sea level, erosion, final detail (terrain read once from real elevation through each marker's source position). Climate last (World Orogen, GPL-3.0, is the candidate), then a climate doc in `02-geography/`, and the Cevine mound and bay fitted to the new coast.
+
+- `maps/README.md` is partly stale (status section at the bottom is correct); the maps section of `SUMMARY.md` still recommends V1, which I rejected.
 
 ### Other work products
 
