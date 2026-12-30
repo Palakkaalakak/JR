@@ -11,11 +11,12 @@ import data as D
 import mantle
 import mesh as M
 import plot
-from crust import Crust, earth_markers
+from crust import Crust, Params, earth_markers
 
 OUT = D.HERE / "out"
 WEST, EAST = (3, 5), (47, -5)     # cap centres (starting data)
-SPEED, MYR, CORE, EDGE = 5.0, 30.0, 2000.0, 3300.0
+SPEED, MYR, CORE, EDGE = 5.0, 4.5, 2000.0, 3300.0
+SPACING = 75.0                          # node spacing, km
 STRENGTH = "strength_start.npy"         # with the hand changes; strength.npy is the real Earth
 BOX = (-30, 65, -42, 42)
 LINES = {   # the hand-made line, then real rifts from out/breaks.png and the traced lines
@@ -26,12 +27,12 @@ LINES = {   # the hand-made line, then real rifts from out/breaks.png and the tr
 }
 
 
-def pull(centre, east):
+def pull(centre, east, speed=SPEED):
     """Cap moving due east (+1) or west (-1)."""
     c = D.unit(*centre)
     heading = np.cross([0, 0, 1.0], c)
     heading *= east / np.linalg.norm(heading)
-    return mantle.cap(centre, np.cross(c, heading), SPEED, CORE, EDGE)
+    return mantle.cap(centre, np.cross(c, heading), speed, CORE, EDGE)
 
 
 def distance_km(p, line):
@@ -45,11 +46,37 @@ def lonlat(p):
     return (np.degrees(np.arctan2(p[:, 1], p[:, 0])), np.degrees(np.arcsin(np.clip(p[:, 2], -1, 1))))
 
 
-def main():
+def gaps(c, k, ours):
+    """Is African dry land still one piece, and how wide is the sea between the two big pieces?"""
+    land = ours & k["cont"] & (c.marker_elevation() > 0)
+    pos, old = k["pos"][land], k["src"][land]
+    pairs = cKDTree(pos).query_pairs(150 / D.R_KM, output_type="ndarray")
+    part = connected_components(coo_matrix((np.ones(len(pairs)), pairs.T), (len(pos),) * 2), directed=False)[1]
+    a, b = (part[np.argmax(old @ D.unit(*at))] for at in ((0, 20), (35, 0)))
+    if a == b:
+        print("west and east Africa still joined by African dry land: yes")
+        return
+    west, east = pos[part == a], pos[part == b]
+    print(f"west and east Africa joined: NO, a seaway crosses. pieces {len(west)}/{len(east)} markers")
+    tree = cKDTree(east)
+    lat = lonlat(west)[1]
+    widths = {}
+    for y in range(-30, 31, 5):
+        band = west[np.abs(lat - y) < 2]
+        if len(band):
+            chord = tree.query(band)[0].min()
+            widths[y] = 2 * np.arcsin(min(chord / 2, 1)) * D.R_KM
+    print("  gap km by latitude:", " ".join(f"{y}:{w:.0f}" for y, w in widths.items()))
+    print(f"  median gap 15S-35S {np.median([w for y, w in widths.items() if -35 <= y <= -15] or [0]):.0f} km, "
+          f"all latitudes {np.median(list(widths.values())):.0f} km")
+
+
+def main(speed=SPEED, myr=MYR, spacing=SPACING, name="check_tear.png", **params):
     t0 = time.time()
-    mesh = M.Mesh(150.0)
-    c = Crust(mesh, earth_markers(mesh, strength=STRENGTH), mantle.add(pull(WEST, -1), pull(EAST, 1)))
-    c.run(MYR)
+    mesh = M.Mesh(spacing)
+    c = Crust(mesh, earth_markers(mesh, strength=STRENGTH),
+              mantle.add(pull(WEST, -1, speed), pull(EAST, 1, speed)), Params(**params))
+    c.run(myr)
     k = c.k
     src = k["src"]
     africa = ~np.isnan(src[:, 0])
@@ -60,19 +87,15 @@ def main():
     broke = was_cont & ~k["cont"]
     thin = was_cont & k["cont"] & (ratio < 0.7)
     print(f"Africa continental markers {was_cont.sum()}: broken {broke.sum()}, thinned below 70% {thin.sum()}")
-    # A tear is a seaway: is the west of Africa still joined to the east by dry land?
-    land = k["cont"] & (c.marker_elevation() > 0)
-    pos = k["pos"][land]
-    pairs = cKDTree(pos).query_pairs(150 / D.R_KM, output_type="ndarray")
-    part = connected_components(coo_matrix((np.ones(len(pairs)), pairs.T), (len(pos),) * 2), directed=False)[1]
-    old = k["src"][land]
-    a, b = (part[np.nanargmax(old @ D.unit(*at))] for at in ((0, 20), (35, 0)))
-    print(f"west and east Africa still joined by dry land: {'yes' if a == b else 'NO, a seaway crosses'}")
+    sunk = was_cont & k["cont"] & (c.marker_elevation() < 0)
+    print(f"  area of surviving African continent {k['area'][was_cont & k['cont']].sum() / (k['area'][was_cont].sum()):.2f}x "
+          f"of its own start-size markers, below the sea {100 * sunk.sum() / was_cont.sum():.0f}%")
+    gaps(c, k, was_cont)
     hit = broke | thin
     if hit.any():
         d = np.stack([distance_km(src[hit], v) for v in LINES.values()], 1)
-        for i, name in enumerate(LINES):
-            print(f"  torn ground within 300 km of {name}: {100 * np.mean(d[:, i] < 300):.0f}%")
+        for i, label in enumerate(LINES):
+            print(f"  torn ground within 300 km of {label}: {100 * np.mean(d[:, i] < 300):.0f}%")
         print(f"  near none of them: {100 * np.mean(d.min(1) >= 300):.0f}%")
     everywhere = np.stack([distance_km(src[was_cont], v) for v in LINES.values()], 1)
     print("  (share of all African ground within 300 km:",
@@ -94,9 +117,9 @@ def main():
         for a, b in zip(x, y):
             draw.ellipse([a - 2, b + 28, a + 2, b + 32], fill=colour)
     after = plot.panel(plot.grid_from_nodes(mesh, c.node_elevation(), BOX), BOX,
-                       f"Simulated surface after {MYR:.0f} Myr", size_w)
+                       f"Simulated surface after {myr:g} Myr", size_w)
     OUT.mkdir(exist_ok=True)
-    plot.save(OUT / "check_tear.png", [left, after],
+    plot.save(OUT / name, [left, after],
               "Yellow/orange/red dots: thinned below 85% / 70% / broken.  Black: chosen line; greys: central belt and West "
               "African rift; purple: East African Rift.")
     print(f"{time.time() - t0:.0f} s")

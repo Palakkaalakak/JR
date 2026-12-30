@@ -171,3 +171,26 @@ Model runs this session: about 40. No processes left running.
   300 km of the chosen line; the script says west and east are still joined by dry land, but the picture shows a complete seaway,
   so the join is probably the way round through Europe and Turkey (not verified; the test should look at Africa only). 57 s.
 - Not tried yet: longer pull, or caps reaching further north and south.
+
+## Narrower sea and clean tear (author: natural path, clean tearing, narrower sea), subagent, 2026-12-30
+- New since the last entry: weak zone 400 km wide, offset 1.2, real strength contrasts kept (weakness.py rerun); crust.py: continental
+  tensile yield, marker splitting, converged picard loop (rtol 1e-5), symmetric coast rule for d_c. Seaway width below = median over
+  latitudes of the nearest dry-land distance between the two African pieces ("south" 15S-35S / "all" 30S-30N).
+- 5 cm/yr, 30 Myr, 150 km: yield_cont 1e13 / 3e12: only 57% / 40% of torn ground near the chosen line, 45-61% of Africa below sea.
+  1e20 (off): 98% on the line, 32% below sea, south 1056 km.
+- check_journey_part.py part 200 (test continent): still smears, 78% below sea at 60 Myr. Not fixed, not rerun after these choices.
+- 5 cm/yr, 150 km, yield 1e20: 3 and 5 Myr still joined (5 Myr: 100% on the line); 8 Myr broken 3, thinned 477, south 515, all 626.
+  Sweep in one run (4, 5, 5.5, 6, 6.5, 7 Myr): first separated at 5.5 (south 358, all 505); 7 Myr 436 / 558.
+- 8 Myr: yield 3e13, 150 km: 100% on the line, south 539, all 649.  yield 1e20, 100 km: 100% on the line, south 459, all 563.
+- 5 cm/yr, 100 km, yield 1e20: 3.5 and 4 Myr joined; separated at 4.5 (south 325, all 414), 5 (335 / 439), 5.5 (359 / 468).
+- 100 km, 4.5 Myr: yield 1e13: 100% on the line, south 412, all 496 (too wide). yield 3e13: 100% on the line, south 338, all 424.
+  So yield_cont default is 3e13 (almost inactive over this short pull; 1e13 widens the sea here and spreads tearing on long pulls).
+  3e13 has not been tried on a 30 Myr pull.
+- FINAL check_tear.py defaults: 5 cm/yr, 4.5 Myr (fixed beforehand), 75 km, yield 3e13: broken 0, thinned<70% 1528, 17% below sea,
+  seaway crosses, pieces 17118/10668 (62/38), south 329, all 412; 100% of torn ground within 300 km of the chosen line. 370-395 s
+  (run twice, same numbers). out/tear_compare.png shows it under the previous split.
+- check_basics.py (yield 3e13): rotation miss rms 14 km, thick 2.3%; still Earth 3.3% rms, area>3000 6.9->4.3; volume 0.0%; places alike;
+  trench: gap 3305->12, 70% consumed within 550 km (was 79%), continent rms 5.0% at contact, 20.7% at end (was 14.6%).
+- check_india.py: all limits pass (push 2.75 Mkm2 / 4.10 km / 371 km / maxH 70.9, gap 38 km; control 0.0; no-India 0.71%).
+- Still wrong: sea over all latitudes is 412 km (only the southern median is near the 280 aim); separation needs about 4.5 Myr and the
+  400 km weak zone floods, so a shorter pull leaves Africa joined. Width depends on node spacing (finer gives narrower).

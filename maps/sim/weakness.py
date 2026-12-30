@@ -90,14 +90,18 @@ def _ground(r):
 
 
 def apply_hand_changes(s, idx, recs):
-    """The author's edits to the starting data: firm ground, one weak line."""
+    """The author's edits to the starting data: firm ground, one weak zone.
+
+    Inside the zone the real strength is lowered by an offset, so its own contrasts
+    (hard cores, old cracks) stay and steer the tear. Outside it the ground is firm."""
     lat, lon = D.grid(s.shape[0])
     cells = D.unit(*np.meshgrid(lon, lat)).reshape(-1, 3)
     for ch in D.hand_changes():
         here = np.array([r["continent"] == ch["region"] for r in recs] + [False])[idx]
-        s = np.where(here, np.maximum(s, ch["ground"]), s)
         segs = [(*p, *q) for p, q in zip(ch["pts"], ch["pts"][1:])]
-        s = np.minimum(s, ch["line"] * _band(cells, segs, ch["width_km"]).reshape(s.shape))
+        zone = _band(cells, segs, ch["width_km"] / 2).reshape(s.shape)
+        firm = np.where(here, np.maximum(s, ch["ground"]), s)
+        s = zone * (s - ch["offset"]) + (1 - zone) * firm
     return s
 
 

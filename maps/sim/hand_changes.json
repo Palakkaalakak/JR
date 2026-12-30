@@ -1,13 +1,13 @@
 {
-  "_note": "Changes made by hand to the starting data, allowed by the author on 2026-12-30. Nothing is changed during a run. Points are [lon, lat]. ground = lowest strength allowed in the region (log10); line = strength on the weak line.",
+  "_note": "Changes made by hand to the starting data, allowed by the author on 2026-12-30. Nothing is changed during a run. Points are [lon, lat]. ground = lowest strength allowed in the region outside the zone (log10); offset = how much the real strength is lowered on the weak zone's centre line; width_km = total width of the zone.",
   "changes": [
     {
       "name": "Eastern rift moved inland, north to south",
       "region": "Africa",
       "reason": "The Almani Corridor separates East and West Reselia, so the break must run north to south. The shock of the impact joins real structures into one line: the dead Sirte rift in Libya, Chad and Darfur, the western arm of the active eastern rift past the great lakes, and its south-western branch towards the Okavango and the Cape.",
       "ground": -0.1,
-      "line": -1.8,
-      "width_km": 110,
+      "offset": 1.2,
+      "width_km": 400,
       "pts": [
         [18.5, 32.5],
         [17.5, 25],

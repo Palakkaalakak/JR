@@ -45,7 +45,9 @@ class Params:
     ref_h: float = 33e3       # continental column with the same GPE as old sea floor
     cfl: float = 0.4          # of the node spacing per step
     dt_max: float = 1.0       # Myr
-    picard: int = 2
+    yield_cont: float = 3e13  # tensile strength of continent at strength 0 (N/m); 1e13 spreads tearing (out/tuning_log.md)
+    picard: int = 10          # at most; stops when velocity changes less than tol
+    tol: float = 0.001        # m/yr
 
 
 def gdh1_depth(age):
@@ -172,12 +174,18 @@ class Crust:
             eta = np.clip(Bm * (np.maximum(E, 1e-18) / q.E0) ** (1 / q.n - 1), q.B_floor, q.B_cap)
             yields = ocean & (div < 0)
             eta = np.where(yields, np.maximum(np.minimum(eta, Y / (4 * np.maximum(E, 1e-18))), q.B_floor), eta)
+            # Continent under extension yields too, weak ground first, so it opens a narrow rift.
+            pulls = ~ocean & (div > 0)
+            Yt = q.yield_cont * 10 ** s * self.failure(self.t)
+            eta = np.where(pulls, np.maximum(np.minimum(eta, Yt / (4 * np.maximum(E, 1e-18))), q.B_floor), eta)
             data = np.bincount(self.slot, (self.K_visc * eta[:, None]
                                            + self.K_bulk * np.broadcast_to(stiff, eta.shape)[:, None]).ravel(),
                                len(self.indices))
             data[self.diag] += drag
             K = csr_matrix((data, self.indices, self.indptr), shape=(2 * m.n, 2 * m.n))
-            self.u = self._solve(K, rhs)
+            old, self.u = self.u, self._solve(K, rhs)
+            if np.abs(self.u - old).max() * YEAR < q.tol:
+                break
         return self.u
 
     def _solve(self, K, rhs):
@@ -187,7 +195,7 @@ class Crust:
                 # Single precision is enough for a preconditioner and much faster.
                 self.lu = splu(K.astype(np.float32).tocsc(), permc_spec="MMD_AT_PLUS_A",
                                diag_pivot_thresh=0, options=dict(SymmetricMode=True))
-            x, info = cg(K, rhs, x0=self.u, rtol=1e-4, maxiter=40, M=LinearOperator(
+            x, info = cg(K, rhs, x0=self.u, rtol=1e-5, maxiter=60, M=LinearOperator(
                 K.shape, lambda r: self.lu.solve(r.astype(np.float32))))
             if info == 0:
                 return x
@@ -223,7 +231,7 @@ class Crust:
         c = k["cont"]
         # Sea floor gives way first: continent meeting ocean rides over it.
         ocean_share = 1 - m.interp(f["fc"], self.where)
-        d_c = np.where(d < 0, d * np.clip(1 - 2 * ocean_share, 0, 1), d)
+        d_c = d * np.clip(1 - 2 * ocean_share, 0, 1)
 
         # Continents: volume kept, area follows the flow.
         grow = np.exp(np.where(c, d_c, np.minimum(d, 0)))
@@ -256,8 +264,25 @@ class Crust:
             k["cont"][br] = False
             k["age"][br] = 0
             k["weak"][br] = 1
+        self._split()
         self.where = m.locate(k["pos"])
         self._fill_and_consume(div_node)
+
+    def _split(self):
+        """A continental marker stretched past twice its size becomes two."""
+        k = self.k
+        big = np.flatnonzero(k["cont"] & (k["area"] > 2 * self.nominal))
+        if not len(big):
+            return
+        p = k["pos"][big]
+        jit = self.rng.normal(0, 1, p.shape)
+        jit -= p * (jit * p).sum(1)[:, None]
+        jit *= 0.35 * np.sqrt(k["area"][big])[:, None] / M.R / np.linalg.norm(jit, axis=1)[:, None]
+        k["area"][big] /= 2
+        for name in k:
+            k[name] = np.concatenate([k[name], k[name][big]])
+        for rows, q in ((big, p + jit), (np.arange(len(k["h"]) - len(big), len(k["h"])), p - jit)):
+            k["pos"][rows] = q / np.linalg.norm(q, axis=1, keepdims=True)
 
     def _fill_and_consume(self, div_node):
         """Empty diverging cells get new sea floor; overfull converging ones lose sea floor."""

@@ -154,3 +154,12 @@ Shared change log for every AI that works in this repository: Claude sessions, s
 - **Subagents used:** web-fetch (Haiku, Sonnet) and web-search-agent (Sonnet) for research; general-purpose (Sonnet) twice to build and repair the crust model; general-purpose (Sonnet) for an independent review, saved as `maps/sim/out/review.md`.
 - **Checks run:** India test passes at 7 cm/yr and fails at 5; Africa opens a sea along the chosen line; see `maps/sim/out/tuning_log.md`.
 - **Open / unverified:** the review's three fixes are not made: a continent partly inside a current drowns where it should tear; ragged coasts; old mountains wear down too fast; many model parameters are from memory or invented; the geology is partly from secondary sources.
+
+### 2026-12-30: more realistic Africa split (Claude)
+
+- **Files:** `maps/sim/` (`crust.py`, `weakness.py`, `hand_changes.json`, `check_tear.py`, outputs, `out/tear_compare.png`, `out/tuning_log.md`), design section 5.2, `HANDOFF.md`.
+- **Decisions logged (author's):** start the Africa split task; use subagents.
+- **Subagents used:** general-purpose (Sonnet): tuned pull speed, duration and spacing, made the comparison picture, ran the checks, wrote the tuning log.
+- **Checks run:** `check_tear.py` (seaway crosses, all torn ground on the chosen line, west/east 62/38); `check_india.py` passes; `check_basics.py` run, trench result worse than before.
+- **Open / unverified:** sea median 412 km over all latitudes against a target of about 280; a continent partly inside a current still drowns; `yield_cont` 3e13 untested on long pulls.
+- **Commit:** the commit that adds this entry.
