@@ -201,3 +201,9 @@ Same Params, zone, pull (5 cm/yr, 4.5 Myr) and 75 km nodes as the smooth split; 
 - B, 0.5: seaway; 315 / 380; 99%; side branch near 15N, small sea in Somalia. 443 s.
 - C, 0.8: seaway; 288 / 354; 95%; long side branch, an island, stray lakes in West Africa. 473 s.
 Not checked: other seeds; basics and India were not rerun (India does not use the variation; crust.py is unchanged).
+
+## Tilting East Africa, 2026-12-30 (split C chosen; strength_start.npy rebuilt with amplitude 0.8)
+Tilt = clockwise turn of the east piece from its best rigid fit. Pull 5 cm/yr, 4.5 Myr.
+- Push under the north only, centre (36,16), 900/2200 km, 75 km nodes: 0 gives -1.0 degrees; 5 gives 1.6; 10 gives 3.7; 15 gives 6.7. Egypt tears off as a third block in all three. Rejected.
+- Swing about the southern tip (24,-34), current centre (45,8), 3000/3800 km, 150 km nodes: 0 leaves Africa joined at this coarse grid; 10 gives 2.3 degrees, one piece, gap 197 km at 30S to 1008 km at 30N; 20 gives 7.1 and 30 gives 11.0, but West Africa is torn up (current reaches under it).
+- 75 km nodes, three at once: out of memory, no result.

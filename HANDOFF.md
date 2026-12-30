@@ -70,7 +70,13 @@ I am writing **JR** (working title), the first book of a series, set on Earth ab
 2. My verdict: **"the new one is too perfect compared to the older one"**. So the new one is NOT accepted. I did like the older one (`out/check_tear_before.png`, code at `e95a424`: "this i like").
 3. "fully update ahndoff for other acc" (this update).
 
-**Rougher variants: done, waiting for my choice.** I said "Continue", so they were finished. Picture: `maps/sim/out/tear_variants.png` (older split, smooth split, A, B, C). Seeded strength variation on all continental crust, `noise` block in `hand_changes.json`; amplitude A 0.25, B 0.5, C 0.8; still set to 0 (off). All three open the whole length. Sea median over all latitudes: A 406, B 380, C 354 km. A still looks smooth; B has uneven coasts, a side branch near 15N and a small sea in Somalia; C has a long side branch, an island and stray lakes in West Africa. Claude recommends B. After my choice: set `amplitude`, run `weakness.py` (rewrites `strength_start.npy`), add the change to design 5.2, rerun `check_tear.py` (about 7 minutes when three run at once). The leftover uncommitted copy in `.claude/worktrees/handoff-update-0b2355` is no longer needed.
+**I chose split C ("Use split C. Set the very uneven rock as final, stray lakes included").** Set: `noise` amplitude 0.8 in `hand_changes.json`, `strength_start.npy` rebuilt and equal to variant C. Pictures: `maps/sim/out/tear_variants.png`, `check_tear.png`.
+
+**IN PROGRESS, my order: "but apply an uneven force to the north part of the east africa side so it tilts to the right".** In `check_tear.py`: a second current (`HINGE`, `SWING*`) turns East Africa clockwise about its southern tip.
+- A push under the north only (centre 36E 16N) tilted it 1.6, 3.7 and 6.7 degrees at 5, 10 and 15 cm/yr, but Egypt tore off as a third block. Rejected.
+- The swing on a coarse 150 km grid, centre (45,8), reach 3000/3800 km: 10 cm/yr gives 2.3 degrees, East Africa whole, strait 200 km in the south to 1000 km in the north. 20 and 30 give 7 and 11 degrees but rip up West Africa.
+- Now running at 75 km, one at a time (three at once ran out of memory; my other programs fill the RAM): 10 as above, then 15 and 20 with the centre moved to (52,10), reach 3300/3800. Results go to the scratchpad `variants/fine10.log`, `finee15.log`, `finee20.log`.
+- Then: show me the tilts beside C in `out/tear_tilt.png`, let me choose, set `SWING*` in `check_tear.py`, refresh `check_tear.png`.
 
 **Measured so far**
 - New smooth split: west/east 62/38, all torn ground within 300 km of the chosen line, sea median 329 km (15S-35S) but 412 km over all latitudes (target about 280); a shorter pull leaves Africa joined.

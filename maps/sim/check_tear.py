@@ -16,6 +16,8 @@ from crust import Crust, Params, earth_markers
 OUT = D.HERE / "out"
 WEST, EAST = (3, 5), (47, -5)     # cap centres (starting data)
 SPEED, MYR, CORE, EDGE = 5.0, 4.5, 2000.0, 3300.0
+# Uneven extra push on the east: a clockwise swing about the southern tip, slow in the south, fast in the north.
+HINGE, SWING_CENTRE, SWING, SWING_CORE, SWING_EDGE = (24, -34), (45, 8), 20.0, 3000.0, 3800.0
 SPACING = 75.0                          # node spacing, km
 STRENGTH = "strength_start.npy"         # with the hand changes; strength.npy is the real Earth
 BOX = (-30, 65, -42, 42)
@@ -58,6 +60,14 @@ def gaps(c, k, ours):
         return
     west, east = pos[part == a], pos[part == b]
     print(f"west and east Africa joined: NO, a seaway crosses. pieces {len(west)}/{len(east)} markers")
+    for side, name in ((west, "west"), (east, "east")):
+        x = old[part == (a if side is west else b)]
+        u, _, vt = np.linalg.svd(x.T @ side)
+        q = u @ np.diag([1, 1, np.sign(np.linalg.det(u @ vt))]) @ vt      # best rigid move, side = x @ q
+        c0 = x.mean(0) / np.linalg.norm(x.mean(0))
+        c1, n0 = c0 @ q, (np.array([0, 0, 1.0]) - c0[2] * c0) @ q
+        print(f"  {name} piece tilt {np.degrees(np.arctan2(n0 @ np.cross([0, 0, 1.0], c1), n0[2])):.1f} degrees "
+              f"(+ = top leans east), misfit {np.sqrt(((side - x @ q) ** 2).sum(1).mean()) * D.R_KM:.0f} km")
     tree = cKDTree(east)
     lat = lonlat(west)[1]
     widths = {}
@@ -71,11 +81,13 @@ def gaps(c, k, ours):
           f"all latitudes {np.median(list(widths.values())):.0f} km")
 
 
-def main(speed=SPEED, myr=MYR, spacing=SPACING, name="check_tear.png", **params):
+def main(speed=SPEED, myr=MYR, swing=SWING, spacing=SPACING, name="check_tear.png", **params):
     t0 = time.time()
     mesh = M.Mesh(spacing)
     c = Crust(mesh, earth_markers(mesh, strength=STRENGTH),
-              mantle.add(pull(WEST, -1, speed), pull(EAST, 1, speed)), Params(**params))
+              mantle.add(pull(WEST, -1, speed), pull(EAST, 1, speed),
+                         mantle.cap(SWING_CENTRE, -D.unit(*HINGE), swing, SWING_CORE, SWING_EDGE)),
+              Params(**params))
     c.run(myr)
     k = c.k
     src = k["src"]

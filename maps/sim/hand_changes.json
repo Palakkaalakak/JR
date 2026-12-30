@@ -1,8 +1,8 @@
 {
   "_note": "Changes made by hand to the starting data, allowed by the author on 2026-12-30. Nothing is changed during a run. Points are [lon, lat]. ground = lowest strength allowed in the region outside the zone (log10); offset = how much the real strength is lowered on the weak zone's centre line; width_km = total width of the zone.",
   "noise": {
-    "_note": "Small seeded strength variation added to the starting data of all continental crust (author allowed). amplitude = standard deviation in log10, 0 = off; scales_km = feature sizes.",
-    "amplitude": 0.0,
+    "_note": "Small seeded strength variation added to the starting data of all continental crust (the author chose this amplitude, split C, on 2026-12-30). amplitude = standard deviation in log10, 0 = off; scales_km = feature sizes.",
+    "amplitude": 0.8,
     "seed": 7,
     "scales_km": [900, 400, 150],
     "weights": [1.0, 0.7, 0.5]

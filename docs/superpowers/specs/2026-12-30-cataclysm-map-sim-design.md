@@ -54,6 +54,7 @@ Changes made by hand to the starting data:
 | Place | Change | Reason given |
 |---|---|---|
 | Africa | One very weak line runs north to south: from Libya through Chad and Darfur, along the western arm of the active eastern rift past the great lakes, then south-west towards the Okavango and the Cape. The line is the centre of a weak zone 400 km wide: the real strength is lowered by 1.2 (log10) at the centre, fading to the sides. The rest of Africa keeps its real strength differences, with a lowest allowed value of -0.1. | All these parts are real rifts or branches, though the gaps between them are not. The shock of the impact joins them into one. |
+| All continental crust | Small random differences in strength, with a fixed seed: feature sizes 900, 400 and 150 km, spread 0.8 (log10). The author chose this version (split C) on 2026-12-30, with the lakes it leaves in West Africa. | Real rock is uneven at scales the public datasets do not show. |
 
 The break must run north to south, because the Almani Corridor separates East and West Réselia (author, 2026-12-30). An east-west line was tried first and rejected for that reason. Of six north-south lines compared with the rough map, this one follows the most real structures and shares the best shape match, 0.77 of 1. Its pieces are 61% in the west and 39% in the east (rough map 57% and 43%).
 
