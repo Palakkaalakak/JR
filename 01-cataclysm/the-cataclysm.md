@@ -2,7 +2,7 @@
 
 **Name.** *The Cataclysm* is the official name of the event, in the documents and in the world. Scholars and the various faiths may use longer names, and these differ by region.
 
-The Cataclysm is dated to year 0 AC, which is also 400 BR (see `04-history/chronology.md` for the dating systems). Dates in these working documents are given in years After the Cataclysm (AC) unless stated otherwise. The present day of the first book is approximately 1500 AC.
+The Cataclysm occurred in **2042 in the old Lidian calendar** and is dated to year 0 AC, which is also 400 BR in the Arstian reckoning (see `04-history/chronology.md` for the dating systems). Dates in these working documents are given in years After the Cataclysm (AC) unless stated otherwise. The present day of the first book is approximately 1500 AC.
 
 ---
 
@@ -42,7 +42,7 @@ The weakened field also thins the magnetosphere, which increases the cosmic radi
 
 The reversal did not cause the climate catastrophe. That was the work of the impact winter, and the two should be kept distinct.
 
-**Language note.** Given the Cataclysm is set around 2040 (see `04-history/chronology.md`), the scholarly bridge language preserved in books is **English**, not Latin or Greek — English is what a real ~2040 world's international academic and scientific literature would overwhelmingly be written in, so that's what survives among the literate.
+**Language note.** Given the Cataclysm is set in 2042 (see `04-history/chronology.md`), the scholarly bridge language preserved in books is **English**, not Latin or Greek — English is what a real ~2040 world's international academic and scientific literature would overwhelmingly be written in, so that's what survives among the literate.
 
 ## 4. The impact and its consequences
 
@@ -74,7 +74,9 @@ What survives of that older knowledge exists in manuscripts, and those manuscrip
 
 **Knowledge was preserved but rendered unusable.** A book requires only a shelf. A factory requires ore, fuel, power, transport and a large trained workforce. The Cataclysm destroyed the second while leaving the first largely intact. The bottleneck in the centuries that followed was never a lack of understanding; it was a lack of means.
 
-**Knowledge preservation was not total, though.** In the years before the Cataclysm, AI data centres had been digitising books at mass scale — destroying the spine, scanning each page, then pulping what remained — as part of feeding training data to their models. Some of what those centres processed no longer existed as physical books by the time of the Cataclysm, only as data on servers that lost power in the collapse and were never recovered. This is the excuse for some knowledge simply not surviving in any form.
+**Artificial intelligence before the Cataclysm.** AI systems became widely adopted in the final pre-Cataclysm decades. Their early use displaced workers and replaced human labour on a substantial scale, especially during BC 22–12. A global recession may have accompanied this disruption, although the evidence is uncertain. After companies and governments adapted and used the technology more productively, AI created new opportunities and most people began to benefit, though some groups never fully recovered from the initial losses.
+
+**Knowledge preservation was not total, though.** In the years before the Cataclysm, AI data centres had been digitising books at mass scale — destroying the spine, scanning each page, then pulping what remained — as part of feeding training data to their models. Much of the training material was drawn from the World Wide Web, but some texts survived only as data inside AI models or on servers. Some of what those centres processed no longer existed as physical books by the time of the Cataclysm; the servers lost power in the collapse, and some of the information could not be recovered. This is the reason that some knowledge did not survive in any form.
 
 What did survive, survived unevenly. Surviving books gave the post-Cataclysm world general knowledge rather than exhaustive detail — people knew a combustion engine existed and roughly how it worked, without every book on the specific engineering inside a given car having survived. It took centuries longer, as recovery progressed, for people to work out how to pull data off dead old-world servers — and only once that became possible did the more detailed, digitally-stored knowledge become available again, on top of what the books had already given back. This is why the modern world's technology is uneven rather than uniform: horses and supercars on the same road, windmills next to an airport. Different pieces of the old world's knowledge came back on different timelines, and industry and population never grew back to a scale that could apply all of it evenly.
 
@@ -84,7 +86,15 @@ A farmer ploughing a field today therefore turns up almost nothing. The occasion
 
 **The population was reduced catastrophically,** by the wave, then the winter, then several centuries of subsistence agriculture. The reduction fell most heavily on the most developed regions, because development meant coastal concentration.
 
-## 7. Open questions
+## 7. The account in contemporary scholarship
+
+The physical sequence described above is the underlying history of the setting. The Introduction to *An Encyclopaedia of Men*, however, presents the Cataclysm as an event whose precise causes remain uncertain to present-day scholars. The mainstream Academy and international interpretation is that it resulted from several overlapping events rather than one isolated occurrence. It includes a geomagnetic reversal and a second major event that filled the atmosphere with dust and debris, obscured the Sun for years and contributed to a prolonged winter. Proposed explanations for the latter include an asteroid impact and a supervolcanic eruption; the scholarly account does not claim that the evidence conclusively distinguishes between them.
+
+The old world's environmental degradation is also considered relevant. Its industrial activity had raised temperatures, produced abnormal climatic events and contributed to the melting of the ice caps. The Introduction reports that contemporary scholars consider these changes unlikely to have caused the full scale of the Cataclysm by themselves. The proposed geomagnetic reversal is supported in part by interpretations of modern cartographic conventions that distinguish geographic north from magnetic north, though this is an inference rather than conclusive proof.
+
+This distinction matters: the setting's actual history includes an oceanic asteroid impact, while the encyclopaedia's in-world account preserves the uncertainty and alternative explanations available to its scholars.
+
+## 8. Open questions
 
 - Which of the faiths attribute the Cataclysm to punishment, and which to accident?
 - How long did the magnetic transition last, and had it finished before the Rediscovery began?
