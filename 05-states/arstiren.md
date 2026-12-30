@@ -10,6 +10,10 @@ Mary Arstian is identified as the future Duchess. The preface does not state her
 
 The adjective and demonym used for Arstiren in the preface are "Arstian", as in "Arstian citizen" and "Arstian interpretation".
 
+## Founding tradition
+
+Arstiren has a founding-community origin myth called *High Climb on Roy*. The story tells how the founders climbed Mount Roy to establish the foundations of what would one day become the ducal capital. The tradition is associated with the early Lonely Years, when many communities' origin myths were set in or formed.
+
 ## The Grand Duke and the Academy
 
 Adran commissioned *An Encyclopaedia of Men*. He is credited with financial assistance and with providing his account of the Arstian line and Arstian history. The author states that Adran tried to remove himself from the work's preparation to avoid exerting political pressure.
