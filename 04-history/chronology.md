@@ -2,7 +2,7 @@
 
 *Dates are in **AC** (After the Cataclysm). All figures are proposals: the shape is fixed by decisions already made, the exact numbers are yours to move. The one hard anchor from the manuscript is that the Elsring were exterminated **~800 years before the present day**.*
 
-*The Cataclysm occurred in **2042 in the old Lidian calendar** (2042 BC), equivalent to **0 AC = 400 BR** in the Arstian reckoning. The Introduction's broader 2020–2050 range for the final pre-Cataclysm decades is attributed to Harington et al., *Who Were We, Once?* (995 AR).*
+*The Cataclysm occurred in **2042 in the old Lidian calendar**, equivalent to **0 AC = 400 BR** in the Arstian reckoning. The Introduction's broader 2020–2050 range for the final pre-Cataclysm decades is attributed to Harington et al., *Who Were We, Once?* (995 AR).*
 
 ## Dating systems
 
