@@ -170,3 +170,17 @@ Shared change log for every AI that works in this repository: Claude sessions, s
 - **Subagents used:** none in this batch; the variation code was started in an earlier session.
 - **Checks run:** three variants; all open a sea along the whole length of Africa.
 - **Open / unverified:** the author has not chosen a variant; other random seeds not tried.
+
+### 2026-12-30 — GPT-6 — Integrate expanded Lonely Years chronology and remove unsupported defensibility claim
+
+- **Requested by:** author
+- **Files changed:**
+  - `04-history/chronology.md` — integrated the author's expanded chronology: absolute isolation (0–150 AC), early council governance, proto-trade (150–270 AC), expanded local trade (270–300 AC), currency adoption around 300 AC, and the Morna–Cielfiore shared-currency agreement (298–301 AC); added Trayne and Dirchester as an example of nearby settlements with divergent cultures; added the *High Climb on Roy* tradition; removed the unsupported AI-generated paragraph about settlement defensibility; removed the unsupported claim that constant violence over defensible resources was a general cause of early population loss; revised resource examples to omit defensible ground.
+  - `05-states/arstiren.md` — recorded Arstiren's *High Climb on Roy* founding-community myth.
+  - `SUMMARY.md` — summarised the author's more precise Lonely Years chronology and clarified the likely source of the continental-count discrepancy.
+  - `HANDOFF.md` — recorded the author-established Lonely Years timeline and the correction that early settlement selection did not consider defensibility or other outsider-dependent factors.
+- **Decisions logged (author's):** absolute isolation lasted approximately 0–150 AC; communities were largely self-sufficient or died out; Arstiren's *High Climb on Roy* is a founding-community origin myth; early governance was egalitarian and consensus-based, with councils and elected leaders common by around 150 AC; limited proto-trade began around 150 AC and expanded around 270 AC; currency became widespread around 300 AC; Morna and Cielfiore established an early shared currency around 298–301 AC, which remains the Kingdom of the Morning's official currency in changed form; early settlement locations were not selected according to defensibility or other outsider-dependent factors because communities had virtually no contact with outsiders.
+- **Subagents used:** none.
+- **Checks run:** verified all target passages before replacement; removed the standalone AI-generated defensibility paragraph; checked that the revised chronology uses the Arstian date conversion (150 AC = 250 BR); retained the earlier AI log entries unchanged.
+- **Open / unverified:** original name of the Morna–Cielfiore currency; precise dates and regional variation in the stages of local political development; exact reconciliation of the Arstian five-continent convention with every element of the working physical inventory.
+- **Commit:** pending.
