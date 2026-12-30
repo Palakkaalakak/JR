@@ -4,13 +4,14 @@
 
 ---
 
-## The three continents
+## The principal continents
 
 | | |
 |---|---|
-| **Lidia** | Retained firearms through the Cataclysm by luck. A Rediscovery power and co-perpetrator of the Elsring extermination. The **Academy** stands here — meaning the world's peace school sits on one of the two conquering continents, which is either bitter irony or hard politics. Famous marble somewhere (Edward's homeland). |
-| **Réselia** | The other gun-bearing continent and the other conqueror. Opàl is Réselian — a *continental* identity, the scale of saying "European", and therefore a vague answer to give a stranger. |
-| **The third continent** *(unnamed)* | Homeland of the **Elsring**, exterminated ~800 years ago during the Rediscovery. Today: **a mix — some states independent, some still held as colonies.** The borders between free and held are the world's rawest wounds. |
+| **Lidia** | Retained firearms through the Cataclysm by luck. A Rediscovery continent containing many independent states and co-perpetrators of the Elsring extermination. The **Academy** stands here. Famous marble somewhere (Edward's homeland). |
+| **Réselia** | The other gun-bearing Rediscovery continent, also containing many independent states. Opàl is Réselian — a *continental* identity, the scale of saying "European", and therefore a vague answer to give a stranger. |
+| **Avaresse** *(working name)* | Homeland of the **Elsring**, exterminated ~800 years ago during the Rediscovery. Today: **a mix — some states independent, some still held as colonies.** The Introduction uses Avaresse as its current name but leaves the native Elsring name unresolved. |
+| **Aitra** | Described in the Introduction as the "secret" continent and associated with lost isles. Its present-day location, political status and the meaning of "secret" remain unspecified. |
 
 **Source landmasses — decided.** Lidia and Réselia are two separate, whole continents. **Réselia is the "Africa" continent** — Cevine, Parvaan, the Almani Corridor and the Fenes are all here. **Lidia is the "America" continent** — the Academy and Edward's marble homeland are here. They are not two halves of a single torn continent; that idea (formerly written below) was wrong and has been removed.
 
