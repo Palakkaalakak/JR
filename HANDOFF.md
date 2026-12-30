@@ -27,7 +27,7 @@ I am writing **JR** (working title), the first book of a series, set on Earth ab
 - **No fractures.** The "Drowned Fractures" web of channels is gone from canon and its document was deleted. Land is continuous within continents. The Almani Corridor stays: a natural strait separating East and West Réselia, internal to Réselia.
 - **Cevine's mound** is about Greater Tokyo's urban area (about 8,500 km²), not 80,000 km². Only a small part is inhabited. One entrance, near (1968, 528) on the 2200×1100 map; Thalassus's ships are in the bay to the west, which should keep about its present size but be naturally shaped.
 - **Deferred, do not raise unless I do:** who murdered Queen Renilda; who proposed the Academy; "Laurevinism" (do not mention).
-- **Still undecided** (see the "open" sections of the docs): the Elsring's society before the extermination; present-day military detail; which Elsring lands are free; names for the third continent and the unnamed ones; Robert's exact parentage.
+- **Still undecided** (see the "open" sections of the docs): the Elsring's society before the extermination; present-day military detail; which Elsring lands are free; the native Elsring name for Avaresse; Aitra's exact location and status; the name of the remaining unnamed non-polar continent; the basis of the Arstian five-continent count; the continent size-ranking discrepancy in `02-geography/continents.md`; Robert's exact parentage.
 
 ### How I work (read carefully; I get angry when this is ignored)
 
