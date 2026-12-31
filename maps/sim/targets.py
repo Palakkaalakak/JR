@@ -22,7 +22,11 @@ HINGE, OPENING = (24, -64), 5.0                 # lon, lat; degrees
 # Set by hand: Australia stands upright on its rough piece (author). The piece is far smaller than the real
 # outline, so the overlap cannot tell which way round it goes. Europe is not on the rough map; it goes where it
 # is in nobody's way. End centre (lon, lat), degrees clockwise.
-PLACE = {"Australia": (-86, 65, 15), "Europe": (1, 7, -99)}
+PLACE = {"Asia": (41,44,0), "Australia": (-86, 53, 15), "Europe": (8, -14, -99)}
+
+# Everything recognisable of Europe drowns, Scandinavia included (author). Only the featureless Russian plain stays
+# with Asia. They part from the Sea of Azov up the old rifts under Russia to the White Sea (lon, lat, south to north).
+EUROPE_EDGE = [(26, 34), (26, 40.5), (38, 43), (39, 47), (36, 51), (34, 56), (36, 61), (40, 65), (44, 68), (50, 72)]
 
 
 def rot(v):
@@ -73,7 +77,9 @@ def owner(lon, lat):
     out[(lon > 129) & (lon < 160) & (lat < 1) & (lat > -45) & (name != "")] = 3      # New Guinea goes with Australia
     out[(name == "North America") & (lon < -10) & (lon > -168)] = 4
     out[name == "South America"] = 5
-    out[(name == "Europe") & (out < 0) | (name == "Asia") & (lon < 58) & (lon > -30) & (out < 0)] = 6
+    europe = (name == "Europe") & (out < 0) | (name == "Asia") & (lon < 58) & (lon > -30) & (out < 0)
+    q = np.array(EUROPE_EDGE, float)
+    out[europe] = np.where(lon[europe] < np.interp(lat[europe], q[:, 1], q[:, 0]), 6, 2)
     return out
 
 
