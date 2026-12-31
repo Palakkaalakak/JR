@@ -1,7 +1,7 @@
 """The whole world at once: today's Earth, every continent carried by its own mantle current.
 
 Usage: python world.py [node spacing km] [name]. The currents are starting data: broad patches that
-follow fixed paths and a fixed timetable (targets.json, TIMES). They never look at where the land is.
+follow fixed paths and a fixed timetable (targets.json, ROUTES). They never look at where the land is.
 """
 import json
 import sys
@@ -19,31 +19,62 @@ from crust import Crust, Params, earth_markers
 
 OUT = D.HERE / "out"
 END = 60.0                                        # Myr of model time
-FULL, FADE = 600.0, 1600.0                        # km beyond the land: current at full strength, current gone
-TIMES = {"West Africa": (12, 58), "East Africa": (10, 56), "Asia": (0, 45), "Australia": (0, 46),
-         "North America": (0, 45), "South America": (0, 40)}      # start and end; Australia clears the way first
+FULL, FADE, BLUR = 400.0, 1200.0, 200.0           # km beyond the land: full strength, gone; softness between neighbours
+# Start and end (Myr) and the places a route bends towards (lon, lat). Australia clears the way first; Africa
+# passes south of India.
+ROUTES = {"West Africa": (5, 58, [(70, -42)]), "East Africa": (2, 55, [(100, -45)]), "Asia": (10, 55, []),
+          "Australia": (0, 38, [(-170, 15)]), "North America": (0, 45, []), "South America": (0, 40, []),
+          "Europe": (10, 55, [])}
+SINK = -1800.0                                    # m, sinking mantle under Europe at the end (upper end of real values)
 BOX = (-180, 180, -90, 90)
+
+
+def path(goal, bends):
+    """Position of a current as a rotation, for a share x of its journey."""
+    a, b = np.array(goal["start"]), np.array(goal["end"])
+    pts = [a, *(D.unit(*q) for q in bends), b]
+
+    def at(x):
+        q = pts
+        while len(q) > 1:                          # a smooth curve that bends towards the given places
+            q = [u * (1 - x) + v * x for u, v in zip(q, q[1:])]
+        c = q[0] / np.linalg.norm(q[0])
+        return T.frame(c) @ T.rot([0, 0, goal["turn"] * x]) @ T.frame(a).T
+    return at
 
 
 def currents(markers):
     goal = json.loads((D.HERE / "targets.json").read_text(encoding="utf-8"))
-    lat, lon = np.degrees(np.arcsin(np.clip(markers["src"][:, 2], -1, 1))), np.degrees(np.arctan2(*markers["src"].T[[1, 0]]))
-    own = np.where(markers["cont"] & (markers["z0"] > -200), T.owner(lon, lat), -1)
-    plates = [(cKDTree(markers["src"][own == i]), np.array(goal[n]["rotvec"]), *TIMES[n]) for i, n in enumerate(T.NAMES)]
+    goal["Europe"] = goal["Asia"]
+    src = markers["src"]
+    lat, lon = np.degrees(np.arcsin(np.clip(src[:, 2], -1, 1))), np.degrees(np.arctan2(src[:, 1], src[:, 0]))
+    dry = markers["cont"] & (markers["z0"] > -200)
+    own = np.where(dry, T.owner(lon, lat), -1)
+    plates = [(n, cKDTree(src[own == i]), path(goal[n], ROUTES[n][2]), *ROUTES[n][:2]) for i, n in enumerate(ROUTES)]
+    still = cKDTree(src[dry & (own < 0)])          # Antarctica and the rest stay where they are
 
     def flow(p, t):
-        total, weight = np.zeros_like(p), np.zeros(len(p))
-        for tree, v, t0, t1 in plates:
-            x = np.clip((t - t0) / (t1 - t0), 0, 1)
-            if x in (0, 1) and not (x == 0 and t == t0):
-                continue
-            done, rate = x - np.sin(2 * np.pi * x) / (2 * np.pi), (1 - np.cos(2 * np.pi * x)) / (t1 - t0)
-            d = 2 * np.arcsin(np.clip(tree.query(p @ T.rot(v * done))[0] / 2, 0, 1)) * D.R_KM
+        num, den, top, rise = np.zeros_like(p), np.full(len(p), 1e-30), np.zeros(len(p)), np.zeros(len(p))
+
+        def add(tree, back, spin):
+            d = 2 * np.arcsin(np.clip(tree.query(back)[0] / 2, 0, 1)) * D.R_KM
             w = np.clip((FADE - d) / (FADE - FULL), 0, 1)
             w = w * w * (3 - 2 * w)
-            total += w[:, None] * np.cross(v * rate, p) * M.R / 1e6         # m/yr
-            weight += w
-        return total / np.maximum(weight, 1)[:, None]
+            soft = w * np.exp(-d / BLUR)
+            num[:] += soft[:, None] * np.cross(spin, p) * M.R / 1e6      # m/yr
+            den[:] += soft
+            np.maximum(top, w, out=top)
+            return w
+        add(still, p, np.zeros(3))
+        for n, tree, at, t0, t1 in plates:
+            ease = lambda u: (lambda x: x - np.sin(2 * np.pi * x) / (2 * np.pi))(np.clip((u - t0) / (t1 - t0), 0, 1))
+            R, h = at(ease(t)), 0.05
+            step = at(ease(t + h)) @ R.T
+            small = np.array([step[2, 1] - step[1, 2], step[0, 2] - step[2, 0], step[1, 0] - step[0, 1]]) / 2
+            w = add(tree, p @ R, small / h)
+            if n == "Europe":
+                rise = w * SINK * ease(t)
+        return num / den[:, None] * top[:, None], rise
     return flow, own
 
 

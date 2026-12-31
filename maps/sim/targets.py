@@ -41,7 +41,7 @@ def rift_side(lon, lat):
 
 
 def owner(lon, lat):
-    """Which landmass a present-day place belongs to (-1 = none). Europe has no current of its own."""
+    """Which landmass a present-day place belongs to (-1 = none). Europe (6) rides with Asia."""
     idx, recs = D.provinces(720)
     h = 720
     r = np.clip(((90 - lat) * 4).astype(int), 0, h - 1)
@@ -56,8 +56,10 @@ def owner(lon, lat):
     out[(asia | arabia) & ((lon > 58) | (lat < 42) & (lon > 26) | (lon < -168))] = 2
     out[(lon > 110) & (lon < 156) & (lat < -9.5) & (lat > -45)] = np.where(
         name[(lon > 110) & (lon < 156) & (lat < -9.5) & (lat > -45)] != "", 3, -1)
+    out[(lon > 129) & (lon < 160) & (lat < 1) & (lat > -45) & (name != "")] = 3      # New Guinea goes with Australia
     out[(name == "North America") & (lon < -10) & (lon > -168)] = 4
     out[name == "South America"] = 5
+    out[(name == "Europe") & (out < 0) | (name == "Asia") & (lon < 58) & (lon > -30) & (out < 0)] = 6
     return out
 
 
@@ -67,14 +69,15 @@ NAMES = list(SEEDS)
 def rough_masks():
     e = np.load(ROUGH)
     h, w = e.shape
-    land = np.roll(e > 0, -w // 2, 1)
+    cut = 300      # a column of open sea, so that no landmass is cut by the map edge
+    land = np.roll(e > 0, -cut, 1)
     yy, xx = np.mgrid[:h, :w]
     s = np.array(sorted(SEAM, key=lambda a: a[1]), float)
     lab, _ = ndimage.label(land)
     out = {}
     for name, (x, y) in SEEDS.items():
-        box = lab[y - 15:y + 15, (x - w // 2) % w - 15:(x - w // 2) % w + 15]
-        m = np.roll(ndimage.binary_fill_holes(lab == np.bincount(box[box > 0]).argmax()), w // 2, 1)
+        box = lab[y - 15:y + 15, (x - cut) % w - 15:(x - cut) % w + 15]
+        m = np.roll(ndimage.binary_fill_holes(lab == np.bincount(box[box > 0]).argmax()), cut, 1)
         if "America" in name:
             m &= (xx < np.interp(yy, s[:, 1], s[:, 0])) == (name == "North America")
             m &= yy < 800
@@ -115,12 +118,15 @@ def main():
                          options=dict(initial_simplex=np.vstack([np.zeros(3), np.eye(3) * 0.1])))
             spins.append((d, -f.fun, rot(f.x) @ R1))
         R = spins[0][2]
+        turn = frame(R @ c).T @ R @ frame(c)
         go = lambda u: (round(float(np.degrees(np.arctan2(u[1], u[0])))), round(float(np.degrees(np.arcsin(u[2])))))
         v = rotvec(R)
         print(f"{name:14} area now {a.sum():5.1f} rough {B:5.1f} Mkm2 | {go(c)} -> {go(R @ c)} | "
               f"{np.arccos(c @ R @ c) * D.R_KM:6.0f} km, turned {-spins[0][0]:4d} deg clockwise, overlap {spins[0][1]:.2f} "
               f"(any spin: {-spins[1][0]} deg {spins[1][1]:.2f})")
-        result[name] = dict(rotvec=[round(float(x), 5) for x in v], overlap=round(float(spins[0][1]), 3))
+        result[name] = dict(rotvec=[round(float(x), 5) for x in v], overlap=round(float(spins[0][1]), 3),
+                            start=[float(x) for x in c], end=[float(x) for x in R @ c],
+                            turn=float(np.arctan2(turn[1, 0], turn[0, 0])))
     (D.HERE / "targets.json").write_text(json.dumps(result, indent=1), encoding="utf-8")
 
 

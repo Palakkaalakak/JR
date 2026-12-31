@@ -92,10 +92,14 @@ I am writing **JR** (working title), the first book of a series, set on Earth ab
 
 **CHANGE OF COURSE (my words): "Look at the final map though, all this is obsolete if it has different behaviours with everything else considered."** So nothing is tuned in isolation any more. The whole world runs together, coarse and fast, and every landmass (Africa's split and tilt too) is judged and tuned in that run. The Africa-only settings are a starting point, not final.
 - `maps/sim/targets.py` lays each of today's landmasses on the rough map and writes `targets.json` (overlap: West Africa 0.84, East Africa 0.64, Asia 0.77, Australia 0.54, North America 0.80, South America 0.88). On the rough map the Americas lie side by side: North America on the left, South America on the right.
-- `maps/sim/world.py [spacing km] [name]` runs all continents at once: one broad current per continent on a fixed path and timetable (`TIMES`), wide enough for the whole continent (review fix B). It prints the miss and the share of each landmass on its rough shape, and saves `out/world.png`. First run at 250 km: started 2026-12-31, result not in yet. Missing so far: impact, crust failure, Europe sinking.
+- `maps/sim/world.py [spacing km] [name]` runs all continents at once: one broad current per continent on a fixed route and timetable (`ROUTES`), wide enough for the whole continent (review fix B). It never looks at where the land is. At 250 km a run takes about 23 minutes. Saves `out/world.png`.
+- **Run 1** (`out/world_run1.png`, shortest routes): the Americas landed, but both Africas went through Asia and past the South Pole and were destroyed.
+- **Run 2** (`out/world.png`, corrected routes): **the layout holds.** Share of the surviving dry land on its rough shape: West Africa 84%, North America 83, South America 79, Asia 73, East Africa 71, Australia 32. Europe sinks completely (lowered by up to 1,800 m, the upper end of real values).
+- **Faults in run 2:** dry land lost: West Africa 17.5 to 10.7 million km2, East Africa 12.2 to 8.3, South America 17.8 to 14.5, Australia with New Guinea 8.6 to 6.3. The two Africas touch in the north, so the Corridor is a wedge open to the south, the reverse of the tilt I asked for. East Africa ran into Antarctica on the way. Large inland seas in the Americas. Australia breaks in two.
+- Missing so far: impact and crater, crust failure, erosion, fine detail.
 
 **Next; show me pictures at each stage**
-1. Judge the first world run, fix what breaks (smearing, order of the journeys, collisions), rerun until the layout holds.
+1. Fix those faults in the whole-world run: Africa first (stretching at the start, distance from Antarctica, Corridor open along its whole length and wider in the north), then Australia and the inland seas.
 2. Design step 3: today's Earth (`earth_markers(mesh, strength="strength_start.npy")`), impact, crust failure, search for the currents. Rough journeys: Americas 2,600 km, Asia 3,900, Africa 12,500, Australia 14,500; Africa ends near today's Australia, so Australia must leave first.
 3. Full resolution, settling, sea level, erosion, final detail (terrain read once from real elevation through each marker's source position). Climate last (World Orogen, GPL-3.0, is the candidate), then a climate doc in `02-geography/`, and the Cevine mound and bay fitted to the new coast.
 

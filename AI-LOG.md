@@ -199,3 +199,11 @@ Shared change log for every AI that works in this repository: Claude sessions, s
 - **Decisions logged (author's):** the author first chose the strong tilt, then changed to the gentle one, which is set; manual edits to the map come at the end.
 - **Subagents used:** none.
 - **Checks run:** none new; the picture is from the gentle-tilt run with the same settings.
+
+### 2026-12-31: First runs of the whole world together (Claude)
+
+- **Files:** `maps/sim/targets.py`, `maps/sim/targets.json`, `maps/sim/world.py`, `maps/sim/out/world.png`, `maps/sim/out/world_run1.png` (new); `maps/sim/out/tuning_log.md`; `HANDOFF.md`.
+- **Decisions logged (author's):** landmasses are judged in the whole-world run, not in isolation; the gentle tilt of East Africa.
+- **Subagents used:** none.
+- **Checks run:** two world runs; the second reaches the layout of the rough map.
+- **Open / unverified:** Africa, South America and Australia lose too much land; the two parts of Africa touch in the north; impact, crust failure and erosion are not included.

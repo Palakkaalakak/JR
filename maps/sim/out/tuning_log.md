@@ -211,3 +211,8 @@ Tilt = clockwise turn of the east piece from its best rigid fit. Pull 5 cm/yr, 4
   swing 10, centre (45,8), 3000/3800: 2.3 degrees, 193/822 km, 81%, Egypt joined, inlets in Cameroon and Ghana. 938 s.
   swing 15, centre (52,10), 3300/3800: 5.9 degrees, 185/2173 km (measured without Egypt, which is an island), 74%. 1129 s.
   swing 20, same centre: 7.9 degrees, 184/2344 km (without Egypt), 70%. 1416 s.
+
+## Whole world together (world.py, 250 km nodes, 62 Myr), 2026-12-31
+Dry land in million km2, start to end; share of the surviving land on its rough shape.
+- Run 1, shortest single rotations, currents reach 600/1600 km: W Africa 17.5 to 2.4, 1%; E Africa 12.2 to 3.8, 11%; Asia 41.6 to 27.9, 33%; Australia 7.7 to 3.9, 26%; N America 24.2 to 23.3, 85%; S America 17.8 to 15.8, 64%. 971 s.
+- Run 2, bent routes, Africa before Asia, reach 400/1200 km, softer borders between currents, Europe with Asia and sinking 1800 m, New Guinea with Australia: W Africa 17.5 to 10.7, 84%; E Africa 12.2 to 8.3, 71%; Asia 41.5 to 38.3, 73%; Australia 8.6 to 6.3, 32%; N America 24.2 to 23.3, 83%; S America 17.8 to 14.5, 79%. 1345 s.
