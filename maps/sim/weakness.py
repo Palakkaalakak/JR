@@ -119,11 +119,15 @@ def apply_hand_changes(s, idx, recs, amplitude=None):
     # Small uneven strength on all continental crust, so that coasts are not smooth copies of the zone.
     q = D.hand_noise()
     amplitude = q["amplitude"] if amplitude is None else amplitude
+    cont = np.array([r["crust_type"] != "oceanic" for r in recs] + [False])[idx].ravel()
     if amplitude:
-        cont = np.array([r["crust_type"] != "oceanic" for r in recs] + [False])[idx].ravel()
         s = s.ravel().copy()
         s[cont] += amplitude * _noise(cells[cont], q["scales_km"], q["weights"], q["seed"])
         s = s.reshape(len(lat), len(lon))
+    for f in D.hand_firm():
+        w, e, south, north = f["box"]
+        inside = (lon > w) & (lon < e) & ((lat > south) & (lat < north))[:, None]
+        s = np.where(inside & cont.reshape(s.shape), f["strength"], s)
     return s
 
 

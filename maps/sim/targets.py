@@ -22,7 +22,7 @@ HINGE, OPENING = (24, -64), 5.0                 # lon, lat; degrees
 # Set by hand: Australia stands upright on its rough piece (author). The piece is far smaller than the real
 # outline, so the overlap cannot tell which way round it goes. Europe is not on the rough map; it goes where it
 # is in nobody's way. End centre (lon, lat), degrees clockwise.
-PLACE = {"Asia": (41,44,0), "Australia": (-86, 53, 15), "Europe": (8, -14, -99)}
+PLACE = {"Asia": (41,44,0), "Australia": (-88, 55, 0), "Europe": (8, -14, -99)}
 
 # Everything recognisable of Europe drowns, Scandinavia included (author). Only the featureless Russian plain stays
 # with Asia. They part from the Sea of Azov up the old rifts under Russia to the White Sea (lon, lat, south to north).

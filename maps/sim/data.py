@@ -103,5 +103,9 @@ def hand_noise():
     return json.loads((HERE / "hand_changes.json").read_text(encoding="utf-8"))["noise"]
 
 
+def hand_firm():
+    return json.loads((HERE / "hand_changes.json").read_text(encoding="utf-8"))["firm"]
+
+
 def hand_changes():
     return json.loads((HERE / "hand_changes.json").read_text(encoding="utf-8"))["changes"]

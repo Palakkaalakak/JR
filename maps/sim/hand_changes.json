@@ -7,6 +7,14 @@
     "scales_km": [900, 400, 150],
     "weights": [1.0, 0.7, 0.5]
   },
+  "firm": [
+    {
+      "name": "Australia stays in one piece",
+      "box": [110, 156, -45, -9.5],
+      "reason": "The author wants Australia to stay recognisable. Most of it is some of the oldest and thickest crust on Earth, so its continental crust gets one even, high strength (log10) in place of the random variation.",
+      "strength": 1.0
+    }
+  ],
   "changes": [
     {
       "name": "Eastern rift moved inland, north to south",
