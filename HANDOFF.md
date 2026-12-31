@@ -74,9 +74,9 @@ I am writing **JR** (working title), the first book of a series, set on Earth ab
 
 **I chose split C ("Use split C. Set the very uneven rock as final, stray lakes included").** Set: `noise` amplitude 0.8 in `hand_changes.json`, `strength_start.npy` rebuilt and equal to variant C. Pictures: `maps/sim/out/tear_variants.png`, `check_tear.png`.
 
-**Tilt of East Africa: I chose 3, the strong one: "we'll apply manual edits at the end, for now, 3 strong tilt".** Set in `check_tear.py` (`HINGE`, `SWING*`: 20 cm/yr, centre (52,10), 3300/3800 km). East Africa leans 7.9 degrees; Egypt is an island for now. Pictures: `maps/sim/out/check_tear.png` (current state), `tear_tilt.png` (all tilts). Run full-detail tests one at a time (about 24 minutes each); three at once ran out of memory.
+**Tilt of East Africa: I chose 1, the gentle one** (first 3, then "1 actually"). Set in `check_tear.py` (`HINGE`, `SWING*`: 10 cm/yr, centre (45,8), 3000/3800 km). East Africa leans 2.3 degrees and Egypt stays attached. Pictures: `maps/sim/out/check_tear.png` (current state), `tear_tilt.png` (all tilts). Run full-detail tests one at a time (about 16 minutes each); three at once ran out of memory.
 
-**New rule: hand edits to the finished map are allowed, but only at the end** (my words above). Until then the simulation is not touched up. Collect candidates here: Egypt as a third piece (canon has two, East and West Réselia); stray lakes in West Africa; width of the strait (184 km in the south, over 2,000 km in the north; the rough map has 126 to 450).
+**New rule: hand edits to the finished map are allowed, but only at the end** ("we'll apply manual edits at the end"). Until then the simulation is not touched up. Collect candidates here: long inlets in Cameroon and Ghana; stray lakes in West Africa; the side branch south of Egypt; width of the strait (193 km in the south to 822 km in the north; the rough map has 126 to 450).
 
 **Measured so far**
 - New smooth split: west/east 62/38, all torn ground within 300 km of the chosen line, sea median 329 km (15S-35S) but 412 km over all latitudes (target about 280); a shorter pull leaves Africa joined.
