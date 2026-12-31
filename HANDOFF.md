@@ -90,8 +90,12 @@ I am writing **JR** (working title), the first book of a series, set on Earth ab
 
 **Built, in `maps/sim/`**: `data.py` loaders; `weakness.py` strength of the crust (writes `strength.npy` = real Earth, `strength_start.npy` = with hand changes); `traced_weak_lines.json`; `mesh.py`, `mantle.py`, `crust.py` (moving crust); `plot.py`; checks `check_basics.py`, `check_india.py`, `check_tear.py`, `check_journey_part.py`, `check_journey_rigid.py`; `out/review.md` (independent review), `out/tuning_log.md` (every run).
 
-**Next (the split is chosen); show me pictures at each stage**
-1. Solve the smearing, then review fix B.
+**CHANGE OF COURSE (my words): "Look at the final map though, all this is obsolete if it has different behaviours with everything else considered."** So nothing is tuned in isolation any more. The whole world runs together, coarse and fast, and every landmass (Africa's split and tilt too) is judged and tuned in that run. The Africa-only settings are a starting point, not final.
+- `maps/sim/targets.py` lays each of today's landmasses on the rough map and writes `targets.json` (overlap: West Africa 0.84, East Africa 0.64, Asia 0.77, Australia 0.54, North America 0.80, South America 0.88). On the rough map the Americas lie side by side: North America on the left, South America on the right.
+- `maps/sim/world.py [spacing km] [name]` runs all continents at once: one broad current per continent on a fixed path and timetable (`TIMES`), wide enough for the whole continent (review fix B). It prints the miss and the share of each landmass on its rough shape, and saves `out/world.png`. First run at 250 km: started 2026-12-31, result not in yet. Missing so far: impact, crust failure, Europe sinking.
+
+**Next; show me pictures at each stage**
+1. Judge the first world run, fix what breaks (smearing, order of the journeys, collisions), rerun until the layout holds.
 2. Design step 3: today's Earth (`earth_markers(mesh, strength="strength_start.npy")`), impact, crust failure, search for the currents. Rough journeys: Americas 2,600 km, Asia 3,900, Africa 12,500, Australia 14,500; Africa ends near today's Australia, so Australia must leave first.
 3. Full resolution, settling, sea level, erosion, final detail (terrain read once from real elevation through each marker's source position). Climate last (World Orogen, GPL-3.0, is the candidate), then a climate doc in `02-geography/`, and the Cevine mound and bay fitted to the new coast.
 
