@@ -53,7 +53,7 @@ I am writing **JR** (working title), the first book of a series, set on Earth ab
 
 ### Map work (in progress, continue here)
 
-*Last updated 2026-12-31, about 17:15. Nothing is running. Data (not in the repo): `C:\Users\ingap\Downloads\JR_map_data`. Python 3.15 with numpy, scipy, numba, pillow; nothing more to install. Run the scripts from `maps/sim`.*
+*Last updated 2026-12-31, about 19:30. Nothing is running. Data (not in the repo): `C:\Users\ingap\Downloads\JR_map_data`. Python 3.15 with numpy, scipy, numba, pillow; nothing more to install. Run the scripts from `maps/sim`.*
 
 **Goal.** A realistic world map made by simulating the Cataclysm on TODAY's Earth, ending close to the layout of `maps/WORLD_sundered_shifted.png`: left = Americas fused (Lidia), top = Asia (probably Avaresse), right pair = Africa split by the Almani Corridor (Réselia), small top-left = Australia, bottom = Antarctica, Europe drowned. All older terrain (V1 to V3 too) is rejected; only positions and rough outlines count. Design: `docs/superpowers/specs/2026-12-30-cataclysm-map-sim-design.md`.
 
@@ -92,20 +92,35 @@ I am writing **JR** (working title), the first book of a series, set on Earth ab
 
 **CHANGE OF COURSE (my words): "Look at the final map though, all this is obsolete if it has different behaviours with everything else considered."** So nothing is tuned in isolation any more. The whole world runs together, coarse and fast, and every landmass (Africa's split and tilt too) is judged and tuned in that run. The Africa-only settings are a starting point, not final.
 - `maps/sim/targets.py` lays each of today's landmasses on the rough map and writes `targets.json`. Both halves of Africa move as a pair (`HINGE`, `OPENING` 5 degrees). Australia and Europe are placed by hand (`PLACE`).
-- `maps/sim/world.py [spacing km] [name]` runs everything at once: one broad current per continent on a fixed route and timetable (`ROUTES`). It never looks at where the land is. **To repeat the current map: `python targets.py`, then `python world.py 190`** (about 38 minutes; 250 km gives the same picture faster). Run one at a time.
-- **CURRENT BASE (Opus agent, finished 2026-12-31; figures recomputed by the main session):** `out/world.png`, `out/australia.png`. All main continents whole and near their places. Dry land, million km2, start to end: West Africa 17.6 to 15.1, East Africa 12.2 to 10.0, Asia 41.7 to 41.5, Australia with New Guinea 8.6 to 8.5, North America 24.4 to 25.5, South America 17.8 to 18.5. On the rough shape: 79, 63, 70, 28, 88, 83%. Australia is low because its rough piece is much smaller than the real continent, which keeps its real size.
+- `maps/sim/world.py [spacing km] [name]` runs everything at once: one broad current per continent on a fixed route and timetable (`ROUTES`). It never looks at where the land is. **To make the map: `python targets.py`, then `python world.py 190`** (about 38 minutes; 250 km gives the same picture faster). Run one at a time.
+- **OLDER BASE, replaced by the settings below (Opus agent, finished 2026-12-31; figures recomputed by the main session):** `out/world.png`, `out/australia.png`. All main continents whole and near their places. Dry land, million km2, start to end: West Africa 17.6 to 15.1, East Africa 12.2 to 10.0, Asia 41.7 to 41.5, Australia with New Guinea 8.6 to 8.5, North America 24.4 to 25.5, South America 17.8 to 18.5. On the rough shape: 79, 63, 70, 28, 88, 83%. Australia is low because its rough piece is much smaller than the real continent, which keeps its real size.
 - What fixed the land loss: sea floor now also breaks in tension (`tension` 0.25 in `crust.py`), routes no longer run over other land, nameless coastal land rides with its nearest continent.
-- **Australia is the north-west landmass** (my correction: "look at the original map"): upright, 86W 65N, turned 15 degrees clockwise.
+- **Australia is the north-west landmass** (my correction: "look at the original map"): upright (place: see below).
 - Europe now leaves on its own route and drowns in the equatorial Atlantic (1E 7N) as a pale shelf. This agrees with `02-geography/the-lost-continent.md` (shallows in the middle of an ocean). My answer on the place (now 8E 14S, underwater): "leave it for now". Do not ask again; it may change in the manual fixes.
 - Not checked: `check_tear.py` was not rerun with the new sea-floor law; other noise seeds not tried. `check_india.py` passes with it (agent's run).
 - More candidates for the final hand edits: the Corridor is almost closed at the southern tip (about 46 km at 35S in Africa's own frame) and very wide in the middle and north (600 to 1,070 km); East Africa's southern end trails too far west; Egypt's Mediterranean coast is lost; New Zealand is run into East Africa's south-east coast; loose islands south of Arabia; a bay in north-west Asia; inland seas in the Americas and Queensland; a too-high block in south-east Australia; Greenland stays as a separate piece north of the Americas.
 - Earlier runs: `out/world_run1.png`, `out/tuning_log.md`.
 - Missing so far: impact and crater, crust failure, erosion, fine detail, climate.
 
-**IN PROGRESS (2026-12-31, main session).** My verdict on the base: "18 and 25 are pretty good but asia and australia need to be more recognisable. The rest is ok"; "sink a smaller portion of europe maybe that'll help asia"; then "no, europe has to be unrecognisable meaning recognisable formations like scandinavia must be gone". Cause found: drowned Europe was pushed into India and crushed it; Australia stood so far north that the flat map stretched it. Change, already in `maps/sim/targets.py` and `targets.json`, being tested in the scratchpad folder `world_trials/n9` (`n9.log`; the same files are already in `maps/sim`): all of recognisable Europe drowns, only the Russian plain east of `EUROPE_EDGE` (Azov to the White Sea) stays with Asia; `PLACE` is Asia (41,44) upright, Australia (-88,55) upright (I said of the 15-degree version: "it isnt that recogniseable (australia)"), its rock one even strong block (`firm` in `hand_changes.json`; `strength_start.npy` rebuilt), Europe (8,-14). To resume: `python world.py 250`, look at Asia and Australia, then `python world.py 190`.
+**STOPPED HERE (2026-12-31, "Stop for now cuz i gtg"). Nothing is running.**
+My verdicts, in order: "18 and 25 are pretty good but asia and australia need to be more recognisable. The rest is ok"; "sink a smaller portion of europe maybe that'll help asia"; "no, europe has to be unrecognisable meaning recognisable formations like scandinavia must be gone"; of Australia turned 15 degrees: "no it isnt that recogniseable"; of Europe's underwater place: "leave it for now".
+
+**Resume with, from `maps/sim`:** `python world.py 250` (about 11 minutes, trial n9, stopped at 12 of 25 million years, no result yet). All settings are already in the files. `strength_start.npy` in the data folder is rebuilt; if it is missing, run `python weakness.py`. Then:
+1. Look at `out/australia.png` first. It must read as Australia: Gulf, Cape York, Bight, pointed west, no extra mountain range on the east side. Check that Asia and Africa are still as good as in `out/world_trial_n7.png`.
+2. If good: `python world.py 190` (about 40 minutes), show me the map, log it, commit.
+3. If the range is still there: the drowned shelf around New Zealand (158E-174W, 17S-54S) is still being pushed; change Australia's route in `ROUTES`.
+
+**Changed since the base:**
+- All recognisable Europe drowns. Only the Russian plain east of `EUROPE_EDGE` (Azov to the White Sea) stays with Asia. Drowned Europe goes to 8E 14S, clear of India, which it crushed before.
+- Asia upright at (41,44). Australia upright at (-88,55); further north the flat map stretches it too much.
+- Australia's rock is one even strong block (`firm` in `hand_changes.json`); the uneven rock tore its coast. All other land keeps split C.
+- New routes for Africa, Asia and Australia, searched with land lagging behind its current.
+
+**Best result so far, trial n7 (250 km)**, `out/world_trial_n7.png`, `out/australia_trial_n7.png`: Asia clear (India, Arabia, Turkey, Southeast Asia), Africa whole with its northern coast, West Africa 14.9 million km2. Fault: Australia pushed New Zealand's shelf onto its east side as a false mountain range. n9 only changes Australia's route to avoid that. `out/world.png` and `out/australia.png` are still the older base. Letting New Zealand travel with Australia was rejected: it lands on Greenland.
+- Not rerun since these changes: `check_india.py` and `check_basics.py` (`crust.py` is unchanged).
 
 **Next; show me pictures at each stage**
-1. Get my verdict on the current base and on where Europe drowned.
+1. Finish the Asia and Australia fix above.
 2. Rest of design step 3: add the impact with its crater, and the crust failure, to the whole-world run.
 3. Full resolution, settling, sea level, erosion, final detail (terrain read once from real elevation through each marker's source position). Climate last (World Orogen, GPL-3.0, is the candidate), then a climate doc in `02-geography/`, and the Cevine mound and bay fitted to the new coast.
 

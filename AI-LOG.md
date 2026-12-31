@@ -216,3 +216,12 @@ Shared change log for every AI that works in this repository: Claude sessions, s
 - **Subagents used:** one Opus agent (simulation work and test runs).
 - **Checks run:** land areas and positions recomputed by the main session from the saved run, equal to the agent's; the agent's run of the India check passes.
 - **Open / unverified:** the trench check got worse (25%, was 70%); the Africa-only check was not rerun; the Corridor is nearly closed at its southern tip; impact, crust failure and erosion are not included.
+
+### 2026-12-31: Asia and Australia made recognisable, Europe fully drowned; stopped midway (Claude)
+
+- **Files:** `maps/sim/targets.py`, `targets.json`, `world.py`, `weakness.py`, `data.py`, `hand_changes.json`; `maps/sim/out/` (`world_trial_n7.png`, `australia_trial_n7.png`, `tuning_log.md`); the map design document (section 5.2); `HANDOFF.md`.
+- **Decisions logged (author's):** Asia and Australia must be recognisable; nothing recognisable of Europe may stay above water, Scandinavia included; drowned Europe stays where it is for now.
+- **Assistant's choices, not yet approved:** the Russian plain stays with Asia; Australia's rock is one even strong block.
+- **Subagents used:** none.
+- **Checks run:** two complete world runs at 250 km (n5, n7).
+- **Open / unverified:** the last run (n9, Australia's new route) was stopped before the end; no fine run yet; the India and basic checks were not rerun.
