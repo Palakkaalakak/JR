@@ -1,6 +1,6 @@
 """The whole world at once: today's Earth, every continent carried by its own mantle current.
 
-Usage: python world.py [node spacing km] [name]. The currents are starting data: broad patches that
+Usage: python world.py [node spacing km] [name] [pace]. The currents are starting data: broad patches that
 follow fixed paths and a fixed timetable (targets.json, ROUTES). They never look at where the land is.
 """
 import json
@@ -22,14 +22,15 @@ END = 60.0                                        # Myr of model time
 FULL, FADE, BLUR = 400.0, 1200.0, 200.0           # km beyond the land: full strength, gone; softness between neighbours
 # Start and end (Myr) and the places a route bends towards (lon, lat). Australia clears the way first; Africa
 # passes south of India.
-ROUTES = {"West Africa": (5, 58, [(70, -42)]), "East Africa": (2, 55, [(100, -45)]), "Asia": (10, 55, []),
+ROUTES = {"West Africa": (2, 56, [(75, -40)]), "East Africa": (2, 56, [(75, -40)]), "Asia": (10, 55, []),
           "Australia": (0, 38, [(-170, 15)]), "North America": (0, 45, []), "South America": (0, 40, []),
           "Europe": (10, 55, [])}
+PACE = 0.4                                        # all times above are multiplied by this
 SINK = -1800.0                                    # m, sinking mantle under Europe at the end (upper end of real values)
 BOX = (-180, 180, -90, 90)
 
 
-def path(goal, bends):
+def path(goal, bends, swing=0.0):
     """Position of a current as a rotation, for a share x of its journey."""
     a, b = np.array(goal["start"]), np.array(goal["end"])
     pts = [a, *(D.unit(*q) for q in bends), b]
@@ -39,7 +40,7 @@ def path(goal, bends):
         while len(q) > 1:                          # a smooth curve that bends towards the given places
             q = [u * (1 - x) + v * x for u, v in zip(q, q[1:])]
         c = q[0] / np.linalg.norm(q[0])
-        return T.frame(c) @ T.rot([0, 0, goal["turn"] * x]) @ T.frame(a).T
+        return T.frame(c) @ T.rot([0, 0, goal["turn"] * x]) @ T.frame(a).T @ T.rot(-np.radians(swing * min(1, 2 * x)) * D.unit(*T.HINGE))
     return at
 
 
@@ -50,10 +51,11 @@ def currents(markers):
     lat, lon = np.degrees(np.arcsin(np.clip(src[:, 2], -1, 1))), np.degrees(np.arctan2(src[:, 1], src[:, 0]))
     dry = markers["cont"] & (markers["z0"] > -200)
     own = np.where(dry, T.owner(lon, lat), -1)
-    plates = [(n, cKDTree(src[own == i]), path(goal[n], ROUTES[n][2]), *ROUTES[n][:2]) for i, n in enumerate(ROUTES)]
+    plates = [(n, cKDTree(src[own == i]), path(goal[n], ROUTES[n][2], T.OPENING if n == "East Africa" else 0.0), *ROUTES[n][:2]) for i, n in enumerate(ROUTES)]
     still = cKDTree(src[dry & (own < 0)])          # Antarctica and the rest stay where they are
 
     def flow(p, t):
+        t = t / PACE
         num, den, top, rise = np.zeros_like(p), np.full(len(p), 1e-30), np.zeros(len(p)), np.zeros(len(p))
 
         def add(tree, back, spin):
@@ -61,7 +63,7 @@ def currents(markers):
             w = np.clip((FADE - d) / (FADE - FULL), 0, 1)
             w = w * w * (3 - 2 * w)
             soft = w * np.exp(-d / BLUR)
-            num[:] += soft[:, None] * np.cross(spin, p) * M.R / 1e6      # m/yr
+            num[:] += soft[:, None] * np.cross(spin, p) * M.R / 1e6 / PACE      # m/yr
             den[:] += soft
             np.maximum(top, w, out=top)
             return w
@@ -93,7 +95,9 @@ def report(c, own, rough):
               f"{np.median(miss):5.0f} km, on its rough shape {100 * rough[n][y, x].mean():3.0f}%")
 
 
-def main(spacing=250.0, name="world"):
+def main(spacing=250.0, name="world", pace=PACE):
+    global PACE
+    PACE = pace
     t0 = time.time()
     mesh = M.Mesh(spacing)
     k = earth_markers(mesh, strength="strength_start.npy")
@@ -106,7 +110,7 @@ def main(spacing=250.0, name="world"):
     panels = []
     for stop in (0, 15, 30, 45, END + 2):
         if stop:
-            c.run(stop)
+            c.run(stop * PACE)
         print(f"t = {c.t:.0f} Myr, {time.time() - t0:.0f} s", flush=True)
         report(c, own, rough)
         panels.append(plot.panel(plot.grid_from_nodes(mesh, c.node_elevation(), BOX), BOX, f"After {c.t:.0f} million model years", 1000))
@@ -123,4 +127,5 @@ def main(spacing=250.0, name="world"):
 
 
 if __name__ == "__main__":
-    main(float(sys.argv[1]) if len(sys.argv) > 1 else 250.0, sys.argv[2] if len(sys.argv) > 2 else "world")
+    main(float(sys.argv[1]) if len(sys.argv) > 1 else 250.0, sys.argv[2] if len(sys.argv) > 2 else "world",
+         float(sys.argv[3]) if len(sys.argv) > 3 else PACE)

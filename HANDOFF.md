@@ -98,6 +98,8 @@ I am writing **JR** (working title), the first book of a series, set on Earth ab
 - **Faults in run 2:** dry land lost: West Africa 17.5 to 10.7 million km2, East Africa 12.2 to 8.3, South America 17.8 to 14.5, Australia with New Guinea 8.6 to 6.3. The two Africas touch in the north, so the Corridor is a wedge open to the south, the reverse of the tilt I asked for. East Africa ran into Antarctica on the way. Large inland seas in the Americas. Australia breaks in two.
 - Missing so far: impact and crater, crust failure, erosion, fine detail.
 
+**IN PROGRESS, my order: "Run an opus model to figure it out. Remember that at the end we'll have manual fixes so we just need a good base".** An Opus subagent is improving `world.py` and `targets.py`, trial copies in the scratchpad folder `world_trials`, runs logged in `tuning_log.md`. Prepared for it, not yet run in the world: both halves of Africa travel as a pair with one opening between them (`HINGE`, `OPENING` in `targets.py`; overlap 0.82 and 0.65), and `PACE` 0.4 (faster journeys, so land has less time to sag). If interrupted: read the end of `tuning_log.md`, run `python targets.py`, then `python world.py 250 world`. Aim for a good base, not perfection.
+
 **Next; show me pictures at each stage**
 1. Fix those faults in the whole-world run: Africa first (stretching at the start, distance from Antarctica, Corridor open along its whole length and wider in the north), then Australia and the inland seas.
 2. Design step 3: today's Earth (`earth_markers(mesh, strength="strength_start.npy")`), impact, crust failure, search for the currents. Rough journeys: Americas 2,600 km, Asia 3,900, Africa 12,500, Australia 14,500; Africa ends near today's Australia, so Australia must leave first.

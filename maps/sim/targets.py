@@ -16,6 +16,11 @@ SEEDS = {"West Africa": (1910, 678), "East Africa": (2100, 741), "Asia": (1361, 
 SEAM = [(735, 530), (715, 600), (640, 720), (610, 800)]     # between the two Americas on the rough map (pixels)
 
 
+# East Africa travels with West Africa and swings away from it: clockwise about a point south of the Cape, so
+# the Almani Corridor is open along its whole length and wider in the north (author: East Africa leans right).
+HINGE, OPENING = (24, -64), 4.0                 # lon, lat; degrees
+
+
 def rot(v):
     a = np.linalg.norm(v) + 1e-12
     x, y, z = np.asarray(v) / a
@@ -95,7 +100,7 @@ def main():
     glat = 90 - (np.arange(h) + 0.5) * 180 / h
     G = D.unit(*np.meshgrid(-180 + (np.arange(w) + 0.5) * 360 / w, glat))
     cell = np.cos(np.radians(glat))[:, None] * (D.R_KM * np.pi / h) ** 2 / 1e6
-    result = {}
+    result, africa = {}, []
     for i, name in enumerate(NAMES):
         M, sel = masks[name], own == i
         p = D.unit(lon[sel], lat[sel])
@@ -124,9 +129,40 @@ def main():
         print(f"{name:14} area now {a.sum():5.1f} rough {B:5.1f} Mkm2 | {go(c)} -> {go(R @ c)} | "
               f"{np.arccos(c @ R @ c) * D.R_KM:6.0f} km, turned {-spins[0][0]:4d} deg clockwise, overlap {spins[0][1]:.2f} "
               f"(any spin: {-spins[1][0]} deg {spins[1][1]:.2f})")
+        if "Africa" in name:
+            africa.append((p, a, M, B, R @ c))
         result[name] = dict(rotvec=[round(float(x), 5) for x in v], overlap=round(float(spins[0][1]), 3),
                             start=[float(x) for x in c], end=[float(x) for x in R @ c],
                             turn=float(np.arctan2(turn[1, 0], turn[0, 0])))
+    # Africa as a pair: one turn for both halves, East Africa with the opening added.
+    swing = rot(-np.radians(OPENING) * D.unit(*HINGE))
+
+    def pair(R, each=False):
+        out = []
+        for (p, a, M, B, _), extra in zip(africa, (np.eye(3), swing)):
+            q = p @ (R @ extra).T
+            y = np.clip(((90 - np.degrees(np.arcsin(np.clip(q[:, 2], -1, 1)))) * h / 180).astype(int), 0, h - 1)
+            x = ((np.degrees(np.arctan2(q[:, 1], q[:, 0])) + 180) * w / 360).astype(int) % w
+            out.append(2 * (a * M[y, x]).sum() / (a.sum() + B))
+        return out if each else np.mean(out)
+    P = np.concatenate([q[0] for q in africa])
+    c = P.mean(0) / np.linalg.norm(P.mean(0))
+    t = africa[0][4] + africa[1][4]
+    t /= np.linalg.norm(t)
+    R0 = frame(t) @ frame(c).T
+    tries = []
+    for d in range(-90, 91, 15):
+        R1 = rot(t * np.radians(d)) @ R0
+        f = minimize(lambda v: -pair(rot(v) @ R1), np.zeros(3), method="Nelder-Mead",
+                     options=dict(initial_simplex=np.vstack([np.zeros(3), np.eye(3) * 0.15])))
+        tries.append((-f.fun, d, rot(f.x) @ R1))
+    fit, d, R = max(tries, key=lambda q: q[0])
+    print("Africa as a pair: overlap west %.2f, east %.2f" % tuple(pair(R, True)), "| centre", go(c), "->", go(R @ c), "| turned",
+          -d, "deg clockwise | all turns:", " ".join(f"{-q[1]}:{q[0]:.2f}" for q in tries))
+    turn = frame(R @ c).T @ R @ frame(c)
+    both = dict(start=[float(x) for x in c], end=[float(x) for x in R @ c], turn=float(np.arctan2(turn[1, 0], turn[0, 0])))
+    for name, R1 in (("West Africa", R), ("East Africa", R @ swing)):
+        result[name] = dict(rotvec=[round(float(x), 5) for x in rotvec(R1)], **both)
     (D.HERE / "targets.json").write_text(json.dumps(result, indent=1), encoding="utf-8")
 
 
