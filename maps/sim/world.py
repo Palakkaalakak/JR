@@ -19,19 +19,20 @@ from crust import Crust, Params, earth_markers
 
 OUT = D.HERE / "out"
 END = 60.0                                        # Myr of model time
-FULL, FADE, BLUR = 400.0, 1200.0, 200.0           # km beyond the land: full strength, gone; softness between neighbours
-# Start and end (Myr) and the places a route bends towards (lon, lat). Australia clears the way first; Africa
-# passes south of India.
-ROUTES = {"West Africa": (2, 56, [(75, -40)]), "East Africa": (2, 56, [(75, -40)]), "Asia": (10, 55, []),
-          "Australia": (0, 38, [(-170, 15)]), "North America": (0, 45, []), "South America": (0, 40, []),
-          "Europe": (10, 55, [])}
+FULL, FADE, BLUR = 400.0, 1200.0, 80.0            # km beyond the land: full strength, gone; softness between neighbours
+# Start and end (Myr), the places a route bends towards (lon, lat) and an extra turn on the way (degrees). Searched
+# beforehand with rigid outlines so that no landmass runs over another: Africa first slips south of Asia lying on its
+# side while Asia bends north, Australia goes round through the Pacific, Europe turns off into the empty Atlantic.
+ROUTES = {"West Africa": (1, 59, [(73, -53), (122, 15)], 52), "East Africa": (1, 59, [(73, -53), (122, 15)], 52),
+          "Asia": (2, 58, [(65, 73)]), "Australia": (14, 59, [(198, 18), (183, 9)], 14),
+          "North America": (3, 48, [(-123, 23)]), "South America": (3, 35, []), "Europe": (1, 38, [(-28, 33)])}
 PACE = 0.4                                        # all times above are multiplied by this
 SINK = -1800.0                                    # m, sinking mantle under Europe at the end (upper end of real values)
 BOX = (-180, 180, -90, 90)
 
 
-def path(goal, bends, swing=0.0):
-    """Position of a current as a rotation, for a share x of its journey."""
+def path(goal, bends, lean=0.0, swing=0.0):
+    """Position of a current as a rotation, for a share x of its journey. lean = extra turn halfway (degrees)."""
     a, b = np.array(goal["start"]), np.array(goal["end"])
     pts = [a, *(D.unit(*q) for q in bends), b]
 
@@ -40,18 +41,23 @@ def path(goal, bends, swing=0.0):
         while len(q) > 1:                          # a smooth curve that bends towards the given places
             q = [u * (1 - x) + v * x for u, v in zip(q, q[1:])]
         c = q[0] / np.linalg.norm(q[0])
-        return T.frame(c) @ T.rot([0, 0, goal["turn"] * x]) @ T.frame(a).T @ T.rot(-np.radians(swing * min(1, 2 * x)) * D.unit(*T.HINGE))
+        return (T.frame(c) @ T.rot([0, 0, goal["turn"] * x + np.radians(lean) * np.sin(np.pi * x) ** 2])
+                @ T.frame(a).T @ T.rot(-np.radians(swing * min(1, 2 * x)) * D.unit(*T.HINGE)))
     return at
 
 
 def currents(markers):
     goal = json.loads((D.HERE / "targets.json").read_text(encoding="utf-8"))
-    goal["Europe"] = goal["Asia"]
     src = markers["src"]
     lat, lon = np.degrees(np.arcsin(np.clip(src[:, 2], -1, 1))), np.degrees(np.arctan2(src[:, 1], src[:, 0]))
     dry = markers["cont"] & (markers["z0"] > -200)
     own = np.where(dry, T.owner(lon, lat), -1)
-    plates = [(n, cKDTree(src[own == i]), path(goal[n], ROUTES[n][2], T.OPENING if n == "East Africa" else 0.0), *ROUTES[n][:2]) for i, n in enumerate(ROUTES)]
+    # Coastal islands and shelves that the province map leaves nameless ride with the nearest continent.
+    stray = np.flatnonzero(dry & (own < 0) & (lat > -60))
+    d, near = cKDTree(src[own >= 0]).query(src[stray])
+    own[stray] = np.where(d * D.R_KM < 600, own[own >= 0][near], -1)
+    plates = [(n, cKDTree(src[own == i]), path(goal[n], *ROUTES[n][2:], swing=T.OPENING if n == "East Africa" else 0.0), *ROUTES[n][:2])
+              for i, n in enumerate(ROUTES)]
     still = cKDTree(src[dry & (own < 0)])          # Antarctica and the rest stay where they are
 
     def flow(p, t):
@@ -107,7 +113,7 @@ def main(spacing=250.0, name="world", pace=PACE):
     z = c.marker_elevation()
     c.start_land = [k["area"][(own == i) & k["cont"] & (z > 0)].sum() / 1e12 for i in range(len(T.NAMES))]
     rough = T.rough_masks()
-    panels = []
+    panels, aus = [], [plot.local(mesh, c.node_elevation(), 134, -25, "Australia today")]
     for stop in (0, 15, 30, 45, END + 2):
         if stop:
             c.run(stop * PACE)
@@ -116,6 +122,8 @@ def main(spacing=250.0, name="world", pace=PACE):
         panels.append(plot.panel(plot.grid_from_nodes(mesh, c.node_elevation(), BOX), BOX, f"After {c.t:.0f} million model years", 1000))
         plot.save(OUT / f"{name}_{stop:.0f}.png", [panels[-1]])
         np.savez_compressed(OUT / f"{name}_last.npz", **c.k)
+    x, y, _ = T.PLACE["Australia"]
+    plot.save(OUT / "australia.png", aus + [plot.local(mesh, c.node_elevation(), x, y, "Australia at the end")], "Equal-area view centred on Australia, local north up.")
     m = np.any(list(rough.values()), 0)
     e = np.load(T.ROUGH)
     target = plot.panel(np.where(e[::2, ::2] > 0, np.where(m[::2, ::2], 900.0, 100.0), -3000.0), BOX, "Rough map (target)", 1000)

@@ -64,6 +64,18 @@ def panel(z, box, title, width=720, lines=()):
     return out
 
 
+def local(mesh, field, lon, lat, title, half_km=3000.0):
+    """Undistorted (equal-area) view centred on a place, its local north up."""
+    x, y = np.meshgrid(np.linspace(-1, 1, 600), np.linspace(1, -1, 600))
+    r = np.hypot(x, y) * half_km / D.R_KM
+    c = D.unit(lon, lat)
+    e = np.cross([0, 0, 1.0], c)
+    e /= np.linalg.norm(e)
+    q = np.stack([x, y], -1) * (half_km / D.R_KM * np.sqrt(1 - r ** 2 / 4))[..., None]
+    p = q @ np.stack([e, np.cross(c, e)]) + (1 - r ** 2 / 2)[..., None] * c
+    return panel(mesh.interp(field, mesh.locate(p.reshape(-1, 3))).reshape(x.shape), (1, 2, 1, 2), title, 600)
+
+
 def save(path, panels, note=""):
     w = sum(p.width for p in panels) + 8 * (len(panels) - 1)
     out = Image.new("RGB", (w, max(p.height for p in panels) + 60), "white")

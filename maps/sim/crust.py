@@ -37,6 +37,7 @@ class Params:
     subduct_rate: float = 1e-15  # compression (1/s) at which sea floor counts as subducting
     yield_ocean: float = 8e12    # compressive strength of intact sea floor (N/m)
     yield_trench: float = 1e12   # the same along an active trench
+    tension: float = 0.25        # sea floor breaks in tension at this share of it (friction of rock: a quarter to a third)
     slab_pull: float = 5e12      # pull of a slab of sea floor 80 Myr or older (N/m)
     slab_myr: float = 5.0        # how long a slab goes on pulling after consumption stops
     ocean_h: float = 7e3
@@ -164,16 +165,16 @@ class Crust:
         stiff = 0.0
         if self.gravity:
             stiff = (2 * GPE * f["fc"] * f["H"] ** 2)[m.t].mean(1) * dt * MYR * YEAR
-        # Sea floor in compression is pseudo-plastic: it cannot carry more than its yield force,
-        # much less along an active trench.
+        # Sea floor is pseudo-plastic: it cannot carry more than its yield force, much less along an
+        # active trench. In tension it is weaker still: it opens a new ridge before it can tear a continent.
         ocean = f["fc"][m.t].mean(1) < 0.8
         trench = np.minimum(1, 2 * f["slab"][m.t].mean(1))
         Y = q.yield_ocean * (q.yield_trench / q.yield_ocean) ** trench
         for _ in range(q.picard):
             E, div = self.strain_rate(self.u)
             eta = np.clip(Bm * (np.maximum(E, 1e-18) / q.E0) ** (1 / q.n - 1), q.B_floor, q.B_cap)
-            yields = ocean & (div < 0)
-            eta = np.where(yields, np.maximum(np.minimum(eta, Y / (4 * np.maximum(E, 1e-18))), q.B_floor), eta)
+            yields = ocean
+            eta = np.where(yields, np.maximum(np.minimum(eta, np.where(div > 0, q.tension, 1) * Y / (4 * np.maximum(E, 1e-18))), q.B_floor), eta)
             # Continent under extension yields too, weak ground first, so it opens a narrow rift.
             pulls = ~ocean & (div > 0)
             Yt = q.yield_cont * 10 ** s * self.failure(self.t)

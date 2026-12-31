@@ -18,7 +18,11 @@ SEAM = [(735, 530), (715, 600), (640, 720), (610, 800)]     # between the two Am
 
 # East Africa travels with West Africa and swings away from it: clockwise about a point south of the Cape, so
 # the Almani Corridor is open along its whole length and wider in the north (author: East Africa leans right).
-HINGE, OPENING = (24, -64), 4.0                 # lon, lat; degrees
+HINGE, OPENING = (24, -64), 5.0                 # lon, lat; degrees
+# Set by hand: Australia stands upright on its rough piece (author). The piece is far smaller than the real
+# outline, so the overlap cannot tell which way round it goes. Europe is not on the rough map; it goes where it
+# is in nobody's way. End centre (lon, lat), degrees clockwise.
+PLACE = {"Australia": (-86, 65, 15), "Europe": (1, 7, -99)}
 
 
 def rot(v):
@@ -39,6 +43,11 @@ def frame(c):
     return np.stack([e, np.cross(c, e), c], 1)
 
 
+def placed(name, c):
+    x, y, deg = PLACE[name]
+    return frame(D.unit(x, y)) @ rot([0, 0, -np.radians(deg)]) @ frame(c).T
+
+
 def rift_side(lon, lat):
     """True west of the chosen Africa line."""
     q = np.array(sorted(D.hand_changes()[0]["pts"], key=lambda a: a[1]), float)
@@ -46,7 +55,7 @@ def rift_side(lon, lat):
 
 
 def owner(lon, lat):
-    """Which landmass a present-day place belongs to (-1 = none). Europe (6) rides with Asia."""
+    """Which landmass a present-day place belongs to (-1 = none). Europe is 6."""
     idx, recs = D.provinces(720)
     h = 720
     r = np.clip(((90 - lat) * 4).astype(int), 0, h - 1)
@@ -123,6 +132,8 @@ def main():
                          options=dict(initial_simplex=np.vstack([np.zeros(3), np.eye(3) * 0.1])))
             spins.append((d, -f.fun, rot(f.x) @ R1))
         R = spins[0][2]
+        if name in PLACE:
+            R = placed(name, c)
         turn = frame(R @ c).T @ R @ frame(c)
         go = lambda u: (round(float(np.degrees(np.arctan2(u[1], u[0])))), round(float(np.degrees(np.arcsin(u[2])))))
         v = rotvec(R)
@@ -131,7 +142,7 @@ def main():
               f"(any spin: {-spins[1][0]} deg {spins[1][1]:.2f})")
         if "Africa" in name:
             africa.append((p, a, M, B, R @ c))
-        result[name] = dict(rotvec=[round(float(x), 5) for x in v], overlap=round(float(spins[0][1]), 3),
+        result[name] = dict(rotvec=[round(float(x), 5) for x in v], overlap=round(float(score(R)), 3),
                             start=[float(x) for x in c], end=[float(x) for x in R @ c],
                             turn=float(np.arctan2(turn[1, 0], turn[0, 0])))
     # Africa as a pair: one turn for both halves, East Africa with the opening added.
@@ -163,6 +174,11 @@ def main():
     both = dict(start=[float(x) for x in c], end=[float(x) for x in R @ c], turn=float(np.arctan2(turn[1, 0], turn[0, 0])))
     for name, R1 in (("West Africa", R), ("East Africa", R @ swing)):
         result[name] = dict(rotvec=[round(float(x), 5) for x in rotvec(R1)], **both)
+    p, w = D.unit(lon[own == 6], lat[own == 6]), np.cos(np.radians(lat[own == 6]))
+    c = (p * w[:, None]).sum(0) / np.linalg.norm((p * w[:, None]).sum(0))
+    R = placed("Europe", c)
+    result["Europe"] = dict(rotvec=[round(float(x), 5) for x in rotvec(R)], start=[float(x) for x in c],
+                            end=[float(x) for x in R @ c], turn=float(-np.radians(PLACE["Europe"][2])))
     (D.HERE / "targets.json").write_text(json.dumps(result, indent=1), encoding="utf-8")
 
 

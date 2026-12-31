@@ -53,7 +53,7 @@ I am writing **JR** (working title), the first book of a series, set on Earth ab
 
 ### Map work (in progress, continue here)
 
-*Last updated 2026-12-30, about 22:20. Data (not in the repo): `C:\Users\ingap\Downloads\JR_map_data`. Python 3.15 with numpy, scipy, numba, pillow; nothing more to install. Run the scripts from `maps/sim`.*
+*Last updated 2026-12-31, about 17:15. Nothing is running. Data (not in the repo): `C:\Users\ingap\Downloads\JR_map_data`. Python 3.15 with numpy, scipy, numba, pillow; nothing more to install. Run the scripts from `maps/sim`.*
 
 **Goal.** A realistic world map made by simulating the Cataclysm on TODAY's Earth, ending close to the layout of `maps/WORLD_sundered_shifted.png`: left = Americas fused (Lidia), top = Asia (probably Avaresse), right pair = Africa split by the Almani Corridor (Réselia), small top-left = Australia, bottom = Antarctica, Europe drowned. All older terrain (V1 to V3 too) is rejected; only positions and rough outlines count. Design: `docs/superpowers/specs/2026-12-30-cataclysm-map-sim-design.md`.
 
@@ -65,6 +65,7 @@ I am writing **JR** (working title), the first book of a series, set on Earth ab
 - "i want the same detail youre using for africa for everything". Avaresse being the largest inhabited continent is ignored for now.
 - "just do everything you have full permission. use subagents tho" and later "remember to use subagetns": delegate the legwork.
 - "obv always commit to github main": commit and push to `master` after each finished step without asking.
+- **"always stop agents to continue later at 95% 5hr limit and update handoff fully for other acc"** (2026-12-31; replaces the earlier permission to run past 94%). Check usage after each step and while agents run.
 - Talk to me briefly and plainly. Say what a test is for.
 
 **Latest, in order**
@@ -83,26 +84,27 @@ I am writing **JR** (working title), the first book of a series, set on Earth ab
 - India test passes at 7 cm/yr, chosen after seeing results; 5 fails. It does not use the noise (it reads the real `strength.npy`).
 
 **Known failures, still open**
-- The test continent (`check_journey_part.py part 200`) still smears and sinks. Review fix A (continental tensile yield) did not solve it, and at 1e13 or 3e12 it made Africa worse (only 40-57% of tearing on the line). Must be solved before the global run.
-- Review fix B (currents wide enough for a whole continent) not started.
-- Trench result in `check_basics.py` got worse (consumed within 550 km 70%, was 79%).
+- The test continent (`check_journey_part.py part 200`) still smears and sinks. Review fix A (continental tensile yield) did not solve it, and at 1e13 or 3e12 it made Africa worse (only 40-57% of tearing on the line). The whole-world run got round it with wide currents and the sea-floor law below.
+- Trench result in `check_basics.py` got worse again: only 25% of the sea floor sinks within 550 km of the margin (was 70%, before that 79%). Any limit on sea-floor tension causes it. Not solved.
 - Ragged coasts in India; high ground wears down too fast; many parameters are from memory or invented (see `out/tuning_log.md`).
 
 **Built, in `maps/sim/`**: `data.py` loaders; `weakness.py` strength of the crust (writes `strength.npy` = real Earth, `strength_start.npy` = with hand changes); `traced_weak_lines.json`; `mesh.py`, `mantle.py`, `crust.py` (moving crust); `plot.py`; checks `check_basics.py`, `check_india.py`, `check_tear.py`, `check_journey_part.py`, `check_journey_rigid.py`; `out/review.md` (independent review), `out/tuning_log.md` (every run).
 
 **CHANGE OF COURSE (my words): "Look at the final map though, all this is obsolete if it has different behaviours with everything else considered."** So nothing is tuned in isolation any more. The whole world runs together, coarse and fast, and every landmass (Africa's split and tilt too) is judged and tuned in that run. The Africa-only settings are a starting point, not final.
-- `maps/sim/targets.py` lays each of today's landmasses on the rough map and writes `targets.json` (overlap: West Africa 0.84, East Africa 0.64, Asia 0.77, Australia 0.54, North America 0.80, South America 0.88). On the rough map the Americas lie side by side: North America on the left, South America on the right.
-- `maps/sim/world.py [spacing km] [name]` runs all continents at once: one broad current per continent on a fixed route and timetable (`ROUTES`), wide enough for the whole continent (review fix B). It never looks at where the land is. At 250 km a run takes about 23 minutes. Saves `out/world.png`.
-- **Run 1** (`out/world_run1.png`, shortest routes): the Americas landed, but both Africas went through Asia and past the South Pole and were destroyed.
-- **Run 2** (`out/world.png`, corrected routes): **the layout holds.** Share of the surviving dry land on its rough shape: West Africa 84%, North America 83, South America 79, Asia 73, East Africa 71, Australia 32. Europe sinks completely (lowered by up to 1,800 m, the upper end of real values).
-- **Faults in run 2:** dry land lost: West Africa 17.5 to 10.7 million km2, East Africa 12.2 to 8.3, South America 17.8 to 14.5, Australia with New Guinea 8.6 to 6.3. The two Africas touch in the north, so the Corridor is a wedge open to the south, the reverse of the tilt I asked for. East Africa ran into Antarctica on the way. Large inland seas in the Americas. Australia breaks in two.
-- Missing so far: impact and crater, crust failure, erosion, fine detail.
-
-**IN PROGRESS, my order: "Run an opus model to figure it out. Remember that at the end we'll have manual fixes so we just need a good base".** An Opus subagent is improving `world.py` and `targets.py`, trial copies in the scratchpad folder `world_trials`, runs logged in `tuning_log.md`. Prepared for it, not yet run in the world: both halves of Africa travel as a pair with one opening between them (`HINGE`, `OPENING` in `targets.py`; overlap 0.82 and 0.65), and `PACE` 0.4 (faster journeys, so land has less time to sag). If interrupted: read the end of `tuning_log.md`, run `python targets.py`, then `python world.py 250 world`. Aim for a good base, not perfection.
+- `maps/sim/targets.py` lays each of today's landmasses on the rough map and writes `targets.json`. Both halves of Africa move as a pair (`HINGE`, `OPENING` 5 degrees). Australia and Europe are placed by hand (`PLACE`).
+- `maps/sim/world.py [spacing km] [name]` runs everything at once: one broad current per continent on a fixed route and timetable (`ROUTES`). It never looks at where the land is. **To repeat the current map: `python targets.py`, then `python world.py 190`** (about 38 minutes; 250 km gives the same picture faster). Run one at a time.
+- **CURRENT BASE (Opus agent, finished 2026-12-31; figures recomputed by the main session):** `out/world.png`, `out/australia.png`. All main continents whole and near their places. Dry land, million km2, start to end: West Africa 17.6 to 15.1, East Africa 12.2 to 10.0, Asia 41.7 to 41.5, Australia with New Guinea 8.6 to 8.5, North America 24.4 to 25.5, South America 17.8 to 18.5. On the rough shape: 79, 63, 70, 28, 88, 83%. Australia is low because its rough piece is much smaller than the real continent, which keeps its real size.
+- What fixed the land loss: sea floor now also breaks in tension (`tension` 0.25 in `crust.py`), routes no longer run over other land, nameless coastal land rides with its nearest continent.
+- **Australia is the north-west landmass** (my correction: "look at the original map"): upright, 86W 65N, turned 15 degrees clockwise.
+- Europe now leaves on its own route and drowns in the equatorial Atlantic (1E 7N) as a pale shelf. This agrees with `02-geography/the-lost-continent.md` (shallows in the middle of an ocean). I have not yet approved the place.
+- Not checked: `check_tear.py` was not rerun with the new sea-floor law; other noise seeds not tried. `check_india.py` passes with it (agent's run).
+- More candidates for the final hand edits: the Corridor is almost closed at the southern tip (about 46 km at 35S in Africa's own frame) and very wide in the middle and north (600 to 1,070 km); East Africa's southern end trails too far west; Egypt's Mediterranean coast is lost; New Zealand is run into East Africa's south-east coast; loose islands south of Arabia; a bay in north-west Asia; inland seas in the Americas and Queensland; a too-high block in south-east Australia; Greenland stays as a separate piece north of the Americas.
+- Earlier runs: `out/world_run1.png`, `out/tuning_log.md`.
+- Missing so far: impact and crater, crust failure, erosion, fine detail, climate.
 
 **Next; show me pictures at each stage**
-1. Fix those faults in the whole-world run: Africa first (stretching at the start, distance from Antarctica, Corridor open along its whole length and wider in the north), then Australia and the inland seas.
-2. Design step 3: today's Earth (`earth_markers(mesh, strength="strength_start.npy")`), impact, crust failure, search for the currents. Rough journeys: Americas 2,600 km, Asia 3,900, Africa 12,500, Australia 14,500; Africa ends near today's Australia, so Australia must leave first.
+1. Get my verdict on the current base and on where Europe drowned.
+2. Rest of design step 3: add the impact with its crater, and the crust failure, to the whole-world run.
 3. Full resolution, settling, sea level, erosion, final detail (terrain read once from real elevation through each marker's source position). Climate last (World Orogen, GPL-3.0, is the candidate), then a climate doc in `02-geography/`, and the Cevine mound and bay fitted to the new coast.
 
 - `maps/README.md` is partly stale (status section at the bottom is correct); the maps section of `SUMMARY.md` still recommends V1, which I rejected.

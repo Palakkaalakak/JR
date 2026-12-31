@@ -207,3 +207,12 @@ Shared change log for every AI that works in this repository: Claude sessions, s
 - **Subagents used:** none.
 - **Checks run:** two world runs; the second reaches the layout of the rough map.
 - **Open / unverified:** Africa, South America and Australia lose too much land; the two parts of Africa touch in the north; impact, crust failure and erosion are not included.
+
+### 2026-12-31: Whole-world base: continents whole, Corridor open, Australia upright (Claude)
+
+- **Files:** `maps/sim/crust.py`, `world.py`, `targets.py`, `targets.json`, `plot.py`; `maps/sim/out/` (`world.png`, `australia.png`, check results, `tuning_log.md`); `HANDOFF.md`.
+- **Decisions logged (author's):** a good base is enough because manual fixes come at the end; Australia is the north-west landmass; agents stop at 95% of the 5-hour limit and the handoff is updated in full.
+- **Assistant's choices, not yet approved:** Europe leaves on its own route and drowns in the equatorial Atlantic; sea floor breaks in tension at a quarter of its strength.
+- **Subagents used:** one Opus agent (simulation work and test runs).
+- **Checks run:** land areas and positions recomputed by the main session from the saved run, equal to the agent's; the agent's run of the India check passes.
+- **Open / unverified:** the trench check got worse (25%, was 70%); the Africa-only check was not rerun; the Corridor is nearly closed at its southern tip; impact, crust failure and erosion are not included.
