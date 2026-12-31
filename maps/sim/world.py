@@ -24,7 +24,7 @@ FULL, FADE, BLUR = 400.0, 1200.0, 80.0            # km beyond the land: full str
 # beforehand with rigid outlines so that no landmass runs over another: Africa first slips south of Asia lying on its
 # side while Asia bends north, Australia goes round through the Pacific, Europe turns off into the empty Atlantic.
 ROUTES = {"West Africa": (1, 59, [(88, -65), (91, 2)], 63), "East Africa": (1, 59, [(88, -65), (91, 2)], 63),
-          "Asia": (8, 57, [(0, 73)]), "Australia": (0, 59, [(245, -36), (159, -2)], 30),
+          "Asia": (8, 57, [(0, 73)]), "Australia": (10, 59, [(141, 50), (182, -1)], -18),
           "North America": (3, 48, [(-123, 23)]), "South America": (3, 35, []), "Europe": (1, 38, [(-28, 33)])}
 PACE = 0.4                                        # all times above are multiplied by this
 SINK = -1800.0                                    # m, sinking mantle under Europe at the end (upper end of real values)
