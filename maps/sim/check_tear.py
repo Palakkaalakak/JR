@@ -17,7 +17,7 @@ OUT = D.HERE / "out"
 WEST, EAST = (3, 5), (47, -5)     # cap centres (starting data)
 SPEED, MYR, CORE, EDGE = 5.0, 4.5, 2000.0, 3300.0
 # Uneven extra push on the east: a clockwise swing about the southern tip, slow in the south, fast in the north.
-HINGE, SWING_CENTRE, SWING, SWING_CORE, SWING_EDGE = (24, -34), (45, 8), 20.0, 3000.0, 3800.0
+HINGE, SWING_CENTRE, SWING, SWING_CORE, SWING_EDGE = (24, -34), (52, 10), 20.0, 3300.0, 3800.0
 SPACING = 75.0                          # node spacing, km
 STRENGTH = "strength_start.npy"         # with the hand changes; strength.npy is the real Earth
 BOX = (-30, 65, -42, 42)

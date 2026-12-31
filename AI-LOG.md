@@ -192,3 +192,10 @@ Shared change log for every AI that works in this repository: Claude sessions, s
 - **Subagents used:** none.
 - **Checks run:** three tilts at full detail; results in the tuning log.
 - **Open / unverified:** the author has not chosen a tilt; basics and India were not rerun (`crust.py` is unchanged).
+
+### 2026-12-31: Strong tilt chosen (Claude)
+
+- **Files:** `maps/sim/check_tear.py`, `maps/sim/out/check_tear.png`, the map design document (section 5.2), `HANDOFF.md`.
+- **Decisions logged (author's):** strong tilt of East Africa for now; manual edits to the map come at the end.
+- **Subagents used:** none.
+- **Checks run:** none new; the picture is from the strong-tilt run with the same settings.

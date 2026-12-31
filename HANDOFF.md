@@ -74,15 +74,9 @@ I am writing **JR** (working title), the first book of a series, set on Earth ab
 
 **I chose split C ("Use split C. Set the very uneven rock as final, stray lakes included").** Set: `noise` amplitude 0.8 in `hand_changes.json`, `strength_start.npy` rebuilt and equal to variant C. Pictures: `maps/sim/out/tear_variants.png`, `check_tear.png`.
 
-**IN PROGRESS, my order: "but apply an uneven force to the north part of the east africa side so it tilts to the right".** In `check_tear.py`: a second current (`HINGE`, `SWING*`) turns East Africa clockwise about its southern tip.
-- A push under the north only (centre 36E 16N) tilted it 1.6, 3.7 and 6.7 degrees at 5, 10 and 15 cm/yr, but Egypt tore off as a third block. Rejected.
-- The swing on a coarse 150 km grid, centre (45,8), reach 3000/3800 km: 10 cm/yr gives 2.3 degrees, East Africa whole, strait 200 km in the south to 1000 km in the north. 20 and 30 give 7 and 11 degrees but rip up West Africa.
-- Done at 75 km, **waiting for my choice**; picture `maps/sim/out/tear_tilt.png`. Run one at a time (16 to 24 minutes each; three at once ran out of memory).
-  1. Gentle: swing 10, centre (45,8), 3000/3800 km. Leans 2.3 degrees; East Africa and Egypt stay joined; strait 193 km at 30S to 822 km at 30N; but long inlets open in Cameroon and Ghana.
-  2. Medium: swing 15, centre (52,10), 3300/3800. Leans 5.9 degrees; West Africa stays whole; Egypt becomes an island.
-  3. Strong: swing 20, same place. Leans 7.9 degrees; Egypt an island.
-- Untested idea: gentle strength with the current of 2, to keep both Egypt and West Africa whole.
-- After my choice: set `SWING*` in `check_tear.py` (now 20 with the centre of 1, which matches none of these), refresh `check_tear.png`, add the current to the design.
+**Tilt of East Africa: I chose 3, the strong one: "we'll apply manual edits at the end, for now, 3 strong tilt".** Set in `check_tear.py` (`HINGE`, `SWING*`: 20 cm/yr, centre (52,10), 3300/3800 km). East Africa leans 7.9 degrees; Egypt is an island for now. Pictures: `maps/sim/out/check_tear.png` (current state), `tear_tilt.png` (all tilts). Run full-detail tests one at a time (about 24 minutes each); three at once ran out of memory.
+
+**New rule: hand edits to the finished map are allowed, but only at the end** (my words above). Until then the simulation is not touched up. Collect candidates here: Egypt as a third piece (canon has two, East and West Réselia); stray lakes in West Africa; width of the strait (184 km in the south, over 2,000 km in the north; the rough map has 126 to 450).
 
 **Measured so far**
 - New smooth split: west/east 62/38, all torn ground within 300 km of the chosen line, sea median 329 km (15S-35S) but 412 km over all latitudes (target about 280); a shorter pull leaves Africa joined.
@@ -96,7 +90,7 @@ I am writing **JR** (working title), the first book of a series, set on Earth ab
 
 **Built, in `maps/sim/`**: `data.py` loaders; `weakness.py` strength of the crust (writes `strength.npy` = real Earth, `strength_start.npy` = with hand changes); `traced_weak_lines.json`; `mesh.py`, `mantle.py`, `crust.py` (moving crust); `plot.py`; checks `check_basics.py`, `check_india.py`, `check_tear.py`, `check_journey_part.py`, `check_journey_rigid.py`; `out/review.md` (independent review), `out/tuning_log.md` (every run).
 
-**Next, after I pick a split; show me pictures at each stage**
+**Next (the split is chosen); show me pictures at each stage**
 1. Solve the smearing, then review fix B.
 2. Design step 3: today's Earth (`earth_markers(mesh, strength="strength_start.npy")`), impact, crust failure, search for the currents. Rough journeys: Americas 2,600 km, Asia 3,900, Africa 12,500, Australia 14,500; Africa ends near today's Australia, so Australia must leave first.
 3. Full resolution, settling, sea level, erosion, final detail (terrain read once from real elevation through each marker's source position). Climate last (World Orogen, GPL-3.0, is the candidate), then a climate doc in `02-geography/`, and the Cevine mound and bay fitted to the new coast.
