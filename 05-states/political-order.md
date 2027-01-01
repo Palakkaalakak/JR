@@ -28,6 +28,12 @@ Because of how it was rebuilt. The Lonely Years produced power at the scale of t
 
 There was no bourgeois revolution and no nationalism to sweep the map clean. Each technological leap made the incumbents richer instead of displacing them. **The map is a fossil of the Lonely Years, running modern technology.**
 
+## Long Acceleration: wars and colonial independence
+
+The first Lidian–Réselian war was fought during the Long Acceleration between the southern states of **Avwandi and Coxenú**, principally over their possessions in Avaresse. Neither state invaded the other's home territory; the conflict was fought chiefly around their overseas interests.
+
+Several colonies also separated from their mother countries during the era. **Ytteran**, now **Yetria**, fought an independence war against **House Yttáry**, the ruling house of the **Kingdom of Itria**. Cevinese colonies also attempted to leave the kingdom, but their rebellions were suppressed by expeditions sent by different Cevinese royals. **Parvaan** was distinct: it was a Réselian province rather than a colony, and nevertheless obtained independence.
+
 ## Consequences
 
 - **Diplomacy is the dominant art**, which is precisely what the Academy teaches — Social Relations, Religion-as-statecraft, Ramwin's ratios of loyalty and coercion. The curriculum is shaped by the map.
@@ -47,4 +53,6 @@ The preface mentions the Academy's founding in the context of Queen Renilda's de
 - How many realms were *not* invited to the Academy, and how do they feel about it?
 - Is the Great Council standing, or was it a one-off?
 - What is the mechanism by which a knight becomes a sovereign duke — purchase, grant, conquest, election?
-- Which realms are ex-colonies of the third continent, and are they counted as equals?
+- Which realms are former colonies of Avaresse, which dependencies remain, and how are former colonies treated in diplomatic and constitutional practice?
+- What were the dates, political causes and settlement terms of the Avwandi–Coxenú war and Ytteran's independence war?
+- Which Cevinese royal houses led the expeditions that suppressed colonial rebellions?
