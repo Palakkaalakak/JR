@@ -106,7 +106,10 @@ I am writing **JR** (working title), the first book of a series, set on Earth ab
 **STOPPED HERE (2026-12-31, "Stop for now cuz i gtg"). Nothing is running.**
 My verdicts, in order: "18 and 25 are pretty good but asia and australia need to be more recognisable. The rest is ok"; "sink a smaller portion of europe maybe that'll help asia"; "no, europe has to be unrecognisable meaning recognisable formations like scandinavia must be gone"; of Australia turned 15 degrees: "no it isnt that recogniseable"; of Europe's underwater place: "leave it for now".
 
-**Resumed 2027-01-01: trial n9 (250 km) worked** (`out/world_trial_n9.png`, `out/australia_trial_n9.png`): Australia has no false mountain range and shows the Gulf, Cape York and the Bight; Asia and Africa as good as n7. **Running now: `python world.py 190`** (about 40 minutes). When done: show me `out/world.png` and `out/australia.png`, log, commit. If the run was cut off, run it again.
+**2027-01-01.** Trial n9 (250 km) fixed Australia's false mountain range. Then I said:
+- "australia should be further north": `PLACE` moved from 55N to 65N; trial n10 keeps it in one recognisable piece.
+- With a red line drawn on today's Europe: "cut asia around about where the red line is, as rn you cut it too much"; "It isnt, look a lot more sunk". The line runs (lon, lat) 62/78, 60/70, 59/61, 55/52, 50/47, 48.5/43 (Caspian), 44/41.5, 39/38, 36/36. Everything west of it sinks with Europe; **everything east of it must stay dry**. In n9 and n10 much land east of the line had sunk (stretched lowlands: Russian plain, north-west Siberia, west Kazakhstan).
+Then: "ensure that it tightly follows that fracture line tho and doesnt expand ebyond itlike before". Done in the files: `EUROPE_EDGE` in `targets.py` is the red line, and a `firm` region (`east_of`) in `hand_changes.json` keeps Asia unstretched. Trial n11: no Asian land lost overall, but 82% of the strip 0-3 degrees east of the line flooded (9% at 3-10, 2% beyond), so the break was moved 3 degrees west (`MARGIN`). Running trial n12 (`python world.py 250 n12`); then measure, show me, commit.
 
 **Changed since the base:**
 - All recognisable Europe drowns. Only the Russian plain east of `EUROPE_EDGE` (Azov to the White Sea) stays with Asia. Drowned Europe goes to 8E 14S, clear of India, which it crushed before.

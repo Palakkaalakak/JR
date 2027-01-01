@@ -127,6 +127,9 @@ def apply_hand_changes(s, idx, recs, amplitude=None):
     for f in D.hand_firm():
         w, e, south, north = f["box"]
         inside = (lon > w) & (lon < e) & ((lat > south) & (lat < north))[:, None]
+        if "east_of" in f:  # the western side is a drawn line, [lon, lat] south to north, not the box edge
+            line = np.array(f["east_of"], float)
+            inside = inside & (lon[None, :] >= np.interp(lat, line[:, 1], line[:, 0])[:, None])
         s = np.where(inside & cont.reshape(s.shape), f["strength"], s)
     return s
 
