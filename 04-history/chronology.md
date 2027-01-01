@@ -1,6 +1,6 @@
 # Chronology — from the Cataclysm to the present
 
-*Dates are in **AC** (After the Cataclysm). All figures are proposals: the shape is fixed by decisions already made, the exact numbers are yours to move. The one hard anchor from the manuscript is that the Elsring were exterminated **~800 years before the present day**.*
+*Dates are presented primarily in **BR/AR** (Before/After the Rediscovery). BC/AC remain useful for events tied directly to the Cataclysm and for older scholarship. Population figures are estimates, not census totals.*
 
 *The Cataclysm occurred in **2042 in the old Lidian calendar**, equivalent to **0 AC = 400 BR** in the Arstian reckoning. The Introduction's broader 2020–2050 range for the final pre-Cataclysm decades is attributed to Harington et al., *Who Were We, Once?* (995 AR).*
 
@@ -8,7 +8,7 @@
 
 Four notations are in use, in two pairs. **BR** and **AR** (Before / After the Rediscovery) are the common notation. **BC** and **AC** (Before / After the Cataclysm) are the older notation, used by older scholars, often for events long before the Rediscovery, and the one whose year 0 is most disputed. Different countries disagree on the correct year 0 for each system; the encyclopedia (see `07-reference/encyclopedia-plan.md`) uses the **Arstian** interpretation.
 
-In the Arstian reckoning the Cataclysm is **0 AC = 400 BR**, and the Rediscovery begins at **0 AR = 400 AC**. The present is usually rounded to about 1500 AC / 1100 AR in this working chronology. The in-world encyclopaedia is dated more exactly to the **Seventh of Aust, 1104 AR / 1504 AC**, in Arten. The Elsring extermination, about 800 years before the present, falls at about 300 AR. These working documents keep giving dates in AC unless they say otherwise.
+In the Arstian reckoning the Cataclysm is **0 AC = 400 BR**, and the Rediscovery begins at **0 AR = 400 AC**. BR/AR are the conventional dating forms; BC/AC are older forms, used chiefly for pre-Rediscovery events. The present is approximately **1100 AR / 1500 AC**; the in-world encyclopaedia is dated **1104 AR / 1504 AC**. The Long Acceleration ends at **1050 AR**; the period thereafter is provisionally called the Modern Age.
 
 ## The world before the Cataclysm
 
@@ -30,15 +30,28 @@ Artificial intelligence became widely adopted during this period. Its early depl
 | II — The Lonely Years | 400y | 0 – 400 AC (400 BR – 0 AR) |
 | III — Recovery | *(folded into the Lonely Years' final stretch, not a separate block — see Era II)* | — |
 | IV — Rediscovery | 300y | 400 – 700 AC |
-| V — Colonial Age | 400y | 700 – 1100 AC |
-| VI — Long Acceleration | 400y | 1100 – 1500 AC |
-| VII — Present | — | ~1500 AC |
+| V — Colonial Age | 400y | 300–700 AR |
+| VI — Long Acceleration | 350y | 700–1050 AR |
+| VII — Modern Age | ~50y so far | 1050–~1100 AR |
 
-400 + 300 + 400 + 400 = 1,500.
+400 + 300 + 400 + 350 + ~50 = ~1,500 years from the Cataclysm to the present.
 
 **Note on the hard anchor:** the extermination happens in Era IV's closing 100 years (600–700 AC). With the manuscript figure now set to ~800 years before present, that lines up exactly with the end of that window (1,500 − 700 = 800).
 
 ---
+
+
+### Additions from the current encyclopaedia draft
+
+The Rediscovery had two broad phases: approximately 0–200 AR was chiefly exploratory, with Lidia and Réselia re-establishing contact and mapping the world; approximately 200–300 AR was increasingly exploitative. The first verified ship to reach Avaresse was *the Avaresse*, commanded by Nessey Laurgh and Ava Nestrini. The continent's external name derives from the ship; its native Elsring name remains unknown. Colonisation began around 300 AR.
+
+Aitra was discovered around **320 AR** and was not colonised. Its peoples were considered more advanced than those of Avaresse, and their language was similar to that of western Lidia, creating a sense of kinship.
+
+The encyclopaedia estimates **120 million Elsring deaths**, approximately **80%** of the population. The remaining approximately 20% were absorbed into Lidian and Réselian families and bloodlines, losing their separate cultures and languages. These figures imply a pre-extermination population of about **150 million**. The exact dates of the century-long destruction still need reconciliation with colonisation beginning around 300 AR.
+
+By around **700 AR**, world population is estimated at **500 million**. During the Long Acceleration (700–1050 AR), it grew to approximately **4.5 billion**, chiefly through growth in Lidia and Réselia. The first Lidian–Réselian war was fought between the southern states of **Avwandi and Coxenú**, principally over Avaressian possessions; neither invaded the other's home territory. **Ytteran**, now **Yetria**, gained independence after a war against **House Yttáry**, the ruling house of the **Kingdom of Itria**. Several Cevinese colonies also attempted to secede, but their revolts were suppressed by expeditions sent by different Cevinese royals. Parvaan was a distinct case: it was a Réselian province, not a colony, and did gain independence.
+
+The period after 1050 AR is provisionally called the **Modern Age**. The extraordinary population growth associated with the Long Acceleration is considered to have ended around that date.
 
 ## The causal spine
 
@@ -143,7 +156,7 @@ Lidia and Réselia recover fastest — not through virtue but because working fi
 
 Knowledge recovery continued beyond the Lonely Years. Surviving books provided general knowledge early, but much of the finer detail stored digitally remained inaccessible until scholars learned to retrieve data from old-world systems. The Introduction places the major recovery of this material around **50–150 AR**, when scholars succeeded in retrieving almost all the knowledge held in accessible AI models and the old World Wide Web. This recovery accelerated scientific and industrial development, but it did not restore the old world's factories, infrastructure or scale of production. The practical use of the recovered knowledge therefore remained uneven, and the present world still contains very different levels of technology.
 
-## Era IV — The Rediscovery (400 – 700 AC, 300 years)
+## Era IV — The Rediscovery (0–300 AR, 300 years)
 
 **First contact runs on a mix, split by class.** Given how hard everyday speech has fragmented, ordinary traders and sailors meeting across the language gap build rough pidgin trade-tongues on the docks — slow, ad hoc, good enough for commerce. Captains, scholars and nobles, meanwhile, lean on the shared scholarly English preserved in books, which makes literacy itself a form of power at first contact: the educated can talk to each other directly while everyone else is still gesturing over crates.
 
@@ -167,19 +180,19 @@ Ships good enough to cross open ocean. Expeditions go out to find what the world
 
 **How it is remembered.** The Rediscovery is remembered as a heroic age, with the captains, first landfalls and national epics that implies. The extermination of the Elsring is not denied, and appears in the textbooks in much the way the fate of the Native Americans appears in ours: acknowledged, taught, deplored in general terms, and never acted upon. A student can cite it in a classroom as an illustration of the value of technology without any particular feeling. This is a footnote in the world's history rather than a central concern of it.
 
-## Era V — The Colonial Age (700 – 1100 AC)
+## Era V — The Colonial Age (300–700 AR)
 
 Extracted wealth accelerates industry. Rivalry between Lidian and Réselian powers is fought out on the third continent and at sea.
 
 **Cevine** rises here: a naval power on the Venetian model, but with the landmass and manpower of France — the rare state that is both a thalassocracy and a great territorial power. Its monarchs sit the **Throne of Thalassus**. Its dominance of the **Almani Corridor** dates from this era.
 
-## Era VI — The Long Acceleration (1100 – 1500 AC)
+## Era VI — The Long Acceleration (700–1050 AR)
 
 Technology reaches roughly the *kind* of things pre-Cataclysm civilisation had — medicine, flight, electronics, eventually networks — but not the *scale*. Industry stays fractured across many small, feudally-held territories instead of consolidating the way a modern nation-state's economy would. Total production and infrastructure never reach, let alone pass, pre-Cataclysm levels. This is why the present world can have aircraft and cyber-attacks in some places while still running on horses and windmills in others — it's not that a uniform modern civilisation was rebuilt, it's that scattered pieces of old-world-equivalent technology exist unevenly across a much smaller, much less integrated industrial base than the old world had.
 
 Society does not follow the technology it does have, either. Titles, vassalage and household guards persist through every technological revolution, because each revolution made the existing holders of power *richer* rather than displacing them. There was no bourgeois revolution. The aristocracy simply bought the factories.
 
-## Era VII — The Present (~1500 AC)
+## Era VII — The Modern Age (1050–~1100 AR)
 
 - Aircraft, vaccines, cyber-warfare, wristwatches, mass media — alongside kings, dukes, lordlings and direct vassals.
 - The **sevaravirus** pandemic: a Black-Death-scale plague in a world with the means to make vaccines, which makes distribution a weapon.
