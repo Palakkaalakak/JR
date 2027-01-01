@@ -10,12 +10,12 @@ The model concerns the government of a settlement. It does not describe the late
 
 The general arrangement has four principal elements:
 
-1. **The Community Assembly**, consisting of the adult population, is the settlement's highest participatory and legislative authority. It elects the Council and can review its decisions.
+1. **The Community Assembly**, consisting of the adult population, is the settlement's highest participatory authority. It elects the Council and officeholders, selects judges, scrutinises government, and can review Council actions when properly invoked.
 2. **The Governing Council** conducts the ordinary business of government. It consists of ordinary councillors and elected councillors who hold specialised offices.
 3. **The specialised offices** administer particular areas of communal responsibility under the authority of the Council. Their officeholders have delegated powers and voting membership of the Council.
 4. **The judiciary** hears disputes, interprets laws and regulations, and provides a route of appeal. Judges are selected by the Assembly from among former councillors.
 
-The Council and its offices provide continuity in day-to-day government, while the Assembly remains available to legislate, scrutinise and intervene.
+The Council and its offices provide continuity in day-to-day government. The Assembly provides community participation, elections and scrutiny, and can intervene in Council decisions when properly invoked.
 
 ## The Community Assembly
 
@@ -28,7 +28,7 @@ An Assembly can be convened in several ways:
 - Any single councillor can invoke it.
 - Any adult resident can initiate a petition for a meeting. A fixed number of supporting signatures is required, but the precise threshold has not been established.
 - It convenes for elections.
-- It can be convened when residents or councillors seek consideration of other important communal matters.
+- Other matters can be brought before it when the Assembly is properly invoked by an authorised actor.
 
 The frequency of meetings is not fixed and can vary between settlements.
 
@@ -40,13 +40,13 @@ If a meeting fails to achieve quorum, it is postponed and reconvened. This proce
 
 ### Powers
 
-The Assembly can introduce its own proposals and initiatives, establish fundamental and ordinary laws, issue binding instructions to the Council, and create, abolish or reorganise governmental offices. It also elects councillors and officeholders, selects judges from among former councillors, scrutinises government and can remove elected officials through the applicable procedure.
+The Assembly elects councillors and specialised officeholders, selects judges from among former councillors, scrutinises government and can remove elected officials through the applicable procedure. It can also create, abolish or reorganise governmental offices. It does not ordinarily enact laws: laws and provisions approved by the Council take effect immediately upon Council approval.
 
-The Assembly can review Council actions, including provisions concerning taxation. Its review is not limited to legislation: the author has established that the Assembly can be invoked to adjudicate or reject what the Council does.
+The Assembly can review Council actions, including provisions concerning taxation, when properly invoked. Its review is not limited to legislation: it can be invoked to consider and reject other Council actions as well.
 
 ### Review of Council provisions
 
-Council provisions take effect when passed; they do not all require prior Assembly approval. Any single councillor can invoke the Assembly to challenge a provision or bring another Council action before it.
+Council-approved laws and provisions take effect immediately upon Council approval; they do not require prior Assembly approval. Any single councillor can invoke the Assembly to challenge a provision or bring another Council action before it.
 
 When the Assembly is convened to consider a provision, that provision remains temporarily effective while the Assembly deliberates. The Assembly can amend, reject or repeal it. The Assembly can also decide that its ruling has retrospective effect.
 
