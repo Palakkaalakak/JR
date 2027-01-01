@@ -268,3 +268,22 @@ Shared change log for every AI that works in this repository: Claude sessions, s
 - **Checks run:** checked the wording against the author's recorded answer on taxation and the settlement-government diagram.
 - **Open / unverified:** none for this clarification.
 - **Commit:** `be52727` (detailed model); `c4b24c1` (summary); `5b6a941` (log)
+
+### 2027-01-01 — ChatGPT (GPT-6) — Integrate current encyclopaedia chronology and political developments
+
+- **Requested by:** author
+- **Files changed:**
+  - `04-history/chronology.md` — changed era boundaries to BR/AR; recorded the Rediscovery's phases, the first verified Avaresse ship, Aitra's discovery, the Elsring population estimate and assimilation, the 700 AR and 1050 AR population estimates, the Avwandi–Coxenú war, Yetria's independence and the Modern Age.
+  - `03-peoples/elsring.md` — recorded the 120 million death estimate (about 80%) and assimilation of the remaining population.
+  - `02-geography/continents.md` — recorded the origin of the name Avaresse and Aitra's discovery and non-colonisation.
+  - `02-geography/world-structure.md` — updated Avaresse and Aitra and clarified Parvaan's status as a province rather than a colony.
+  - `05-states/political-order.md` — added the first Lidian–Réselian war and the colonial independence movements.
+  - `05-states/itria.md` — created an entry for Itria, House Yttáry and Ytteran/Yetria.
+  - `SUMMARY.md` — updated the chronology and new demographic and political developments.
+  - `HANDOFF.md` — updated the working dates and new historical facts.
+  - `AI-LOG.md` — recorded this batch.
+- **Decisions logged (author's):** the Long Acceleration ends at 1050 AR; the Rediscovery runs 0–300 AR, the Colonial Age 300–700 AR and the Long Acceleration 700–1050 AR; the period after 1050 AR is provisionally the Modern Age; the Rediscovery's first phase (0–200 AR) was chiefly exploratory and its second phase (200–300 AR) increasingly exploitative; the first verified ship to reach Avaresse was `the Avaresse`, commanded by Nessey Laurgh and Ava Nestrini; Aitra was discovered around 320 AR and was not colonised; the Elsring death estimate is 120 million, approximately 80%, with the remainder absorbed into Lidian and Réselian families and bloodlines; world population was about 500 million at 700 AR and 4.5 billion at 1050 AR; the first Lidian–Réselian war was between Avwandi and Coxenú over Avaressian possessions; Ytteran (now Yetria) gained independence from House Yttáry, ruling house of Itria; Cevinese colonial revolts were suppressed; Parvaan was a Réselian province rather than a colony and gained independence.
+- **Subagents used:** none.
+- **Checks run:** compared additions against the supplied encyclopaedia draft; checked era boundaries and population estimates in the chronology, summary and handoff.
+- **Open / unverified:** exact start and end dates of the century-long destruction of the Elsring relative to colonisation beginning around 300 AR; exact world population at 0 AR and 200 AR; detailed dates and outcomes of the Avwandi–Coxenú war and independence movements; Itria's geography, dynasty and post-independence relationship with Yetria; present-day status of former colonies.
+- **Commit:** this entry's commit.
