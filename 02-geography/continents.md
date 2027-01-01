@@ -2,14 +2,14 @@
 
 The Introduction to *An Encyclopaedia of Men* follows the Arstian convention of counting **five continents**. Under this convention, northern and southern Lidia are treated as parts of one continent. Some geographical inventories may count those two portions separately, producing a higher total. The working map and inventory should use this distinction consistently; the polar continent and the submerged former European continent also affect totals depending on what is included.
 
-Four of the six surface continents now have working names. The Introduction calls the Elsring homeland **Avaresse** and describes **Aitra** as the "secret" continent. One further non-polar continent remains unnamed, as does the polar continent.
+Four of the six surface continents now have working names. **Avaresse** is the Elsring homeland; its external name derives from *the Avaresse*, the first verified ship to reach it, commanded by Nessey Laurgh and Ava Nestrini. The Elsring's own name for their continent remains unknown. **Aitra** is the "secret" continent, discovered in approximately **320 AR** and not colonised. One further non-polar continent remains unnamed, as does the polar continent.
 
 | # | Continent | Status |
 |---|---|---|
 | 1 | **Lidia** | Named. Retained firearms through the Cataclysm. A Rediscovery continent containing many independent states. The Academy stands here. |
 | 2 | **Réselia** | Named. Retained firearms through the Cataclysm. The other major Rediscovery continent, also containing many independent states. |
-| 3 | **Avaresse** *(working name)* | Homeland of the Elsring. Reached during the Rediscovery. Today a mixture of independent states and remaining colonies. The native Elsring name has not yet been supplied; see `03-peoples/names-and-languages.md`. |
-| 4 | **Aitra** | Described in the Introduction as the "secret" continent. Its present-day status, location and relationship to its lost isles remain to be detailed. |
+| 3 | **Avaresse** | Homeland of the Elsring. Named after the first verified ship to reach it, *the Avaresse*, commanded by Nessey Laurgh and Ava Nestrini. Colonisation began around 300 AR; today it contains independent states and remaining colonies. Its native name remains unknown. |
+| 4 | **Aitra** | The "secret" continent, discovered around 320 AR and not colonised. Its peoples were considered more advanced than those of Avaresse, and their language was similar to that of western Lidia. Its location and relationship to its lost isles remain open. |
 | 5 | *Unnamed* | Open. |
 | 6 | *Unnamed, polar* | The Antarctic equivalent. Ice-covered, effectively uninhabited, claimed by nobody in any meaningful sense. |
 | 7 | *The submerged continent* | Drowned by the Cataclysm and never resurfaced. See `the-lost-continent.md`. |
@@ -55,7 +55,7 @@ These are raw measurements from the map, not narrative decisions — the numbers
 
 - The Introduction calls Avaresse the largest continent, but the current map-derived size table below makes the polar continent the largest landmass and Lidia the largest non-polar continent. The map measurements are already marked as stale; confirm the intended size ranking before treating either account as final.
 - Arstiren treats northern and southern Lidia as one continent. Some working geographical counts may separate them; keep this distinction explicit when reconciling the continental totals.
-- Aitra's exact location, status and the meaning of its description as the "secret" continent
+- Aitra's exact location and relationship to its associated lost isles
 - The native Elsring name corresponding to Avaresse
 - Name for continent 5
 - Which continents were reached during the Rediscovery and which were already known
