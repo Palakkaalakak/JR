@@ -132,7 +132,7 @@ An office can be supported by permanent administrative staff, specialists, tempo
 
 ## Public finance
 
-The principal sources of government income are taxes, fines and revenue from events organised by the government.
+The principal sources of government income are taxes, fines and revenue from events organised by the government. The Council proposes and determines ordinary taxation.
 
 The Council approves the general budget. Each officeholder administers the budget allocated to their area. The Assembly can be invoked to review or reject Council decisions, including decisions concerning taxation.
 
