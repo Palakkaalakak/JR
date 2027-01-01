@@ -18,7 +18,7 @@ The impact crater is the Marreni Sea in the south of the world, but in-world thi
 
 ## The pre-Cataclysm world
 
-The Introduction draft describes the old world as having an estimated population of 7–11 billion and approximately 200 nations. Population was concentrated in south-eastern Avaresse and Aitra, including Aitra's lost isles, while much industrial capacity and economic power lay farther west in the Sunken Continent (then connected to Avaresse's western coast) and in what is now eastern Lidia. Industry and technology had surpassed those of the present world in many respects, and another major transformation was approaching.
+The Introduction draft describes the old world as having an estimated population of 7–11 billion and approximately 200 nations. Population was concentrated in south-eastern Avaresse and Aitra, including Aitra's lost isles, while much industrial capacity and economic power lay farther west in the Sunken Continent (then connected to Avaresse's western coast) and in what is now western Lidia. Industry and technology had surpassed those of the present world in many respects, and another major transformation was approaching.
 
 Artificial intelligence became widely adopted before the Cataclysm. Early deployment caused substantial labour displacement, especially around BC 22–12; the possibility of a global recession is unverified. Later productivity gains and new opportunities benefited most populations, although some did not recover from the initial disruption. AI models were trained on large quantities of World Wide Web material and digitised books, some of which were pulped after scanning. The Introduction places the recovery of much of this digital knowledge around 50–150 AR.
 
