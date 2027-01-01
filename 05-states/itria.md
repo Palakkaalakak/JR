@@ -4,7 +4,7 @@
 
 The **Kingdom of Itria** was ruled by **House Yttáry** during the period described in the current encyclopaedia draft. House Yttáry is also identified in the manuscript-derived canon through **Caroline**, who is described as a princess of the House.
 
-During the Long Acceleration, the colony or colonial possession of **Ytteran** fought an independence war against House Yttáry. It subsequently became independent as **Yetria**. The similarity between the names *Yttáry* and *Ytteran* is noted in the encyclopaedia draft, but the exact historical or linguistic relationship between them has not been established.
+During the Long Acceleration, the colony of **Ytteran** fought an independence war against House Yttáry. It subsequently became independent as **Yetria**. The similarity between the names *Yttáry* and *Ytteran* is noted in the encyclopaedia draft, but the exact historical or linguistic relationship between them has not been established.
 
 ## Open questions
 
