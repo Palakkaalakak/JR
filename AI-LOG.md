@@ -287,3 +287,16 @@ Shared change log for every AI that works in this repository: Claude sessions, s
 - **Checks run:** compared additions against the supplied encyclopaedia draft; checked era boundaries and population estimates in the chronology, summary and handoff.
 - **Open / unverified:** exact start and end dates of the century-long destruction of the Elsring relative to colonisation beginning around 300 AR; exact world population at 0 AR and 200 AR; detailed dates and outcomes of the Avwandi–Coxenú war and independence movements; Itria's geography, dynasty and post-independence relationship with Yetria; present-day status of former colonies.
 - **Commit:** this entry's commit.
+
+### 2027-01-01 — ChatGPT (GPT-6) — Reconcile chronology table and date conflict
+
+- **Requested by:** author
+- **Files changed:**
+  - `04-history/chronology.md` — corrected the era table to show the Rediscovery as 0–300 AR, clarified the rounded present and publication anchors, and recorded the unresolved conflict between colonisation beginning around 300 AR and a century-long destruction placed in the closing century of the Rediscovery.
+  - `SUMMARY.md` — updated the Avaresse naming origin and Aitra discovery entry.
+  - `AI-LOG.md` — recorded this correction.
+- **Decisions logged (author's):** none beyond the decisions already recorded in the preceding entry.
+- **Subagents used:** none.
+- **Checks run:** fetched the updated chronology, summary, handoff, Itria entry and AI log from the repository; confirmed the 1050 AR boundary, population estimates, Aitra discovery and Yetria independence are present.
+- **Open / unverified:** the dating conflict between colonisation beginning around 300 AR and the century-long destruction of the Elsring; exact world population at 0 AR and 200 AR; the details of Itria and Yetria; detailed dates and outcomes of the wars and independence movements.
+- **Commit:** this entry's commit.
