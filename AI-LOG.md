@@ -240,3 +240,17 @@ Shared change log for every AI that works in this repository: Claude sessions, s
 - **Checks run:** compared the document against the author's answers and clarifications across the government-structure rounds; checked that the Records administration is not presented as a separately elected office; checked that settlement-specific variation and unresolved procedural questions are explicit.
 - **Open / unverified:** exact petition thresholds, final quorum rule, removal supermajority, deadlock sequence, boundaries of officeholder rulemaking, formal status of the external-affairs office, emergency powers, judicial tenure and appeal hierarchy, and detailed rules for communal assets and budget changes remain undecided.
 - **Commit:** recorded by the individual file updates in this batch.
+
+
+### 2027-01-01 — ChatGPT (GPT-6) — Correct Assembly and Council legislative roles
+
+- **Requested by:** author
+- **Files changed:**
+  - `05-states/settlement-government.md` — clarified that the Assembly does not ordinarily enact laws, that Council-approved provisions take effect immediately, and that Assembly review of Council actions requires proper invocation.
+  - `SUMMARY.md` — corrected the overview of the Assembly's legislative and review role to match the detailed government model.
+  - `AI-LOG.md` — recorded this correction.
+- **Decisions logged (author's):** Council approval brings laws and provisions into effect immediately; the Assembly does not enact them and intervenes in Council provisions only when properly invoked.
+- **Subagents used:** none
+- **Checks run:** verified the updated passages against the author's latest clarification and the current Canva government diagram.
+- **Open / unverified:** detailed procedural thresholds and other unresolved matters remain as identified in `05-states/settlement-government.md`.
+- **Commit:** pending
