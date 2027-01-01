@@ -34,6 +34,12 @@ The eras are defined by length and each starts when the previous one ends. The C
 
 The Elsring were exterminated about 800 years before the present, in the closing century of the Rediscovery. The Rediscovery is remembered as a heroic age, and the world celebrates it while acknowledging what happened during it.
 
+## Settlement government
+
+*Detail: `05-states/settlement-government.md`.*
+
+By the later Lonely Years, some settlements had developed more formal governments beyond their original informal councils. A general model consisted of a directly elected Community Assembly, a mixed Governing Council of ordinary councillors and specialised officeholders, a coordinating President elected by the Council, portfolio administrations, and a judiciary whose judges were selected by the Assembly from former councillors. The Assembly could legislate, issue instructions, create or reorganise offices, remove elected officials, and review Council actions when convened; Council provisions otherwise took effect when passed. The Council approved the general budget, while officeholders administered their allocated budgets. The offices and arrangements varied by settlement. The suggested numbers and terms of office are guidelines, not universal rules. The detailed model and unresolved procedural questions are recorded in the linked document.
+
 ## The map and the continents
 
 *Detail: `02-geography/continents.md`, `02-geography/world-structure.md`.*
