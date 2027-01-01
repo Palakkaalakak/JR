@@ -10,8 +10,8 @@
 |---|---|
 | **Lidia** | Retained firearms through the Cataclysm by luck. A Rediscovery continent containing many independent states and co-perpetrators of the Elsring extermination. The **Academy** stands here. Famous marble somewhere (Edward's homeland). |
 | **Réselia** | The other gun-bearing Rediscovery continent, also containing many independent states. Opàl is Réselian — a *continental* identity, the scale of saying "European", and therefore a vague answer to give a stranger. |
-| **Avaresse** *(working name)* | Homeland of the **Elsring**, exterminated ~800 years ago during the Rediscovery. Today: **a mix — some states independent, some still held as colonies.** The Introduction uses Avaresse as its current name but leaves the native Elsring name unresolved. |
-| **Aitra** | Described in the Introduction as the "secret" continent and associated with lost isles. Its present-day location, political status and the meaning of "secret" remain unspecified. |
+| **Avaresse** | Homeland of the **Elsring**. Its external name derives from *the Avaresse*, the first verified ship to reach it, commanded by Nessey Laurgh and Ava Nestrini. Colonisation by Lidian and Réselian powers began around 300 AR; today it contains independent states and remaining colonies. Its native name remains unknown. |
+| **Aitra** | The "secret" continent, discovered around 320 AR. It was not colonised: its peoples were considered more advanced, and their language was similar to that of western Lidia, encouraging a sense of kinship. Its precise location and relationship to its lost isles remain open. |
 
 **Source landmasses — decided.** Lidia and Réselia are two separate, whole continents. **Réselia is the "Africa" continent** — Cevine, Parvaan, the Almani Corridor and the Fenes are all here. **Lidia is the "America" continent** — the Academy and Edward's marble homeland are here. They are not two halves of a single torn continent; that idea (formerly written below) was wrong and has been removed.
 
@@ -83,7 +83,7 @@ He extended the river network out to the (by then stabilized) surrounding rivers
 
 ## Parvaan
 
-Seceded from Cevine ~15 years ago. Was **landlocked**, which is why the **Port of Ouspré** was the one gift that could buy its trust — a great but not major port. Valuable enough to be believed, affordable enough for a naval empire to lose. A ruinous concession would have aroused suspicion; this one didn't.
+Seceded from Cevine ~15 years ago. It was technically a **Réselian province, not a colony**, although its independence formed part of the wider period of colonial and provincial separation. It was **landlocked**, which is why the **Port of Ouspré** was the one gift that could buy its trust — a great but not major port. Valuable enough to be believed, affordable enough for a naval empire to lose. A ruinous concession would have aroused suspicion; this one didn't.
 
 Ouspré was the only port unfortified against sevaravirus. Roughly a third of Parvaan died.
 
