@@ -225,3 +225,18 @@ Shared change log for every AI that works in this repository: Claude sessions, s
 - **Subagents used:** none.
 - **Checks run:** two complete world runs at 250 km (n5, n7).
 - **Open / unverified:** the last run (n9, Australia's new route) was stopped before the end; no fine run yet; the India and basic checks were not rerun.
+
+
+### 2027-01-01 — ChatGPT (GPT-6) — Record general settlement government model
+
+- **Requested by:** author
+- **Files changed:**
+  - `05-states/settlement-government.md` — added the general late-Lonely-Years settlement-government model, covering the Community Assembly, Governing Council, elections, President, specialised offices, public finance, external relations, emergency arrangements, judiciary, enforcement and records; separated established arrangements from unresolved details.
+  - `SUMMARY.md` — added a concise summary and link to the detailed government model.
+  - `HANDOFF.md` — added the new government document to the reading path and clarified that its numbers and terms are guidelines rather than universal rules.
+  - `AI-LOG.md` — appended this entry.
+- **Decisions logged (author's):** the Assembly directly elects ordinary councillors and specialised officeholders; any single councillor can invoke the Assembly; Council provisions take effect unless the Assembly is convened to review them, and Assembly decisions can have retrospective effect; the Council consists of ordinary councillors and portfolio officeholders and elects its President annually; the general guidelines are four or five ordinary councillors, two-year ordinary councillor terms and three-year officeholder terms; the Council seeks broad consensus with majority voting when needed; specialised offices exercise delegated administrative and rulemaking powers subject to Council review *sua sponte*; judges are selected by the Assembly from former councillors on a general five-year cycle; the Assembly has an approximately 90 per cent physical-attendance quorum; government revenue comes from taxes, fines and government-organised events; the Council approves the general budget and officeholders administer their allocated budgets; workers are paid by the government; external relations involve the President and a dedicated function, formal agreements are approved by the Council, and routine commercial agreements can be concluded by the Trade office; the Records administration is a central function under the Council, not a separate elected portfolio.
+- **Subagents used:** none.
+- **Checks run:** compared the document against the author's answers and clarifications across the government-structure rounds; checked that the Records administration is not presented as a separately elected office; checked that settlement-specific variation and unresolved procedural questions are explicit.
+- **Open / unverified:** exact petition thresholds, final quorum rule, removal supermajority, deadlock sequence, boundaries of officeholder rulemaking, formal status of the external-affairs office, emergency powers, judicial tenure and appeal hierarchy, and detailed rules for communal assets and budget changes remain undecided.
+- **Commit:** recorded by the individual file updates in this batch.
