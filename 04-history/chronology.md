@@ -36,7 +36,7 @@ Artificial intelligence became widely adopted during this period. Its early depl
 
 400 + 300 + 400 + 350 + ~50 = ~1,500 years from the Cataclysm to the present.
 
-**Dating issue to resolve:** the earlier chronology places the century-long destruction of the Elsring in the closing century of the Rediscovery (200–300 AR / 600–700 AC), while the current encyclopaedia draft says colonisation began around 300 AR. These statements do not yet fit together if the destruction followed colonisation over a century. Confirm whether the colonisation date, the century-long duration, or the dating of the destruction should be adjusted.
+**Chronology clarification:** the final century of the Rediscovery (200–300 AR / 600–700 AC) was a period of war with the Elsring. Organised colonisation began only after 300 AR, at the opening of the Colonial Age. The war and destruction of the Elsring therefore precede the colonial settlement and exploitation that define Era V.
 
 ---
 
@@ -150,13 +150,13 @@ Knowledge recovery continued beyond the Lonely Years. Surviving books provided g
 
 Ships good enough to cross open ocean. Expeditions go out to find what the world now looks like. The first verified ship to reach the third continent was *the Avaresse*, commanded by **Nessey Laurgh and Ava Nestrini**; the continent's external name derives from the ship. Its native Elsring name remains unknown.
 
-**Two phases.** The first ~200 years (0–200 AR; 400–600 AC) are spent establishing communication and discovering most of the world — first contact between Lidia and Réselia, mapping, and early expeditions. The last ~100 years (200–300 AR; 600–700 AC) see the arrival in Avaresse, the beginning of colonisation and the destruction of the Elsring.
+**Two phases.** The first ~200 years (0–200 AR; 400–600 AC) are spent establishing communication and discovering most of the world — first contact between Lidia and Réselia, mapping, and early expeditions. The last ~100 years (200–300 AR; 600–700 AC) see the arrival in Avaresse and the war with the Elsring, during which their destruction unfolds. Organised colonisation begins after 300 AR, with the Colonial Age.
 
 - Lidia and Réselia make contact with each other first, and only later with the **third continent** and the **Elsring** — not a planned joint venture, simply two separate continents each reaching the Elsring independently once they were capable of it. The order isn't chosen either: the open-ocean crossing between Lidia and Réselia happens to be shorter and calmer than the crossings toward the third continent, so ship technology that was already good enough for the first reunion took longer to be good enough for the second. (Note: this is a *different* stretch of water from the Almani Corridor, which is internal to Réselia alone — see `02-geography/world-structure.md`.)
 - The Elsring's own regions found *each other* late too, and separately from being found by Lidia/Réselia — the waters around and between Elsring territories were frozen or treacherous, so the third continent was internally fragmented for longer than either Lidia or Réselia was.
 - **Who started the fighting on landing is genuinely unknown** — the record is murky rather than one-sided. This is part of why history does not treat the Lidian/Réselian response as wholly condemnable, unlike a clean-cut unprovoked conquest would be; the ambiguity over who struck first leaves room for the "retaliation" framing alongside the conquest framing.
-- The destruction of the Elsring extends over roughly a century. The current encyclopaedia estimates **120 million deaths**, approximately **80% of the population**; the remaining approximately 20% are absorbed into Lidian and Réselian families and bloodlines, losing their distinct cultures and languages. These figures imply a pre-extermination population of about **150 million**. The precise dates of the century-long process remain to be reconciled with the draft's statement that colonisation began around 300 AR.
-- Colonies are planted. The wealth extracted funds the next four centuries.
+- The destruction of the Elsring extends over roughly a century. The current encyclopaedia estimates **120 million deaths**, approximately **80% of the population**; the remaining approximately 20% are absorbed into Lidian and Réselian families and bloodlines, losing their distinct cultures and languages. These figures imply a pre-extermination population of about **150 million**. The century-long destruction takes place during the war of 200–300 AR; organised colonisation follows after 300 AR.
+Organised colonies are established after 300 AR. The wealth subsequently extracted funds the next four centuries.
 
 **By the later Rediscovery, radio already exists.** Technology moved fast enough within this single era that near its end, long-distance wireless communication is available. This is why Lidia and Réselia are in full contact with each other and fully aware of one another's presence and actions on the Elsring's continent by the time the extermination happens — it isn't two isolated conquests that later turn out to overlap, both sides know exactly what the other is doing as it happens.
 
@@ -170,7 +170,7 @@ Ships good enough to cross open ocean. Expeditions go out to find what the world
 
 ## Era V — The Colonial Age (300–700 AR)
 
-The colonies in Avaresse supply minerals and other resources to Lidian and Réselian states. Its southern shores provide substantial lumber, with Parsha identified as an exception; timber supports shipbuilding and trading stations for long-distance voyages. Extracted wealth accelerates industry in the mother countries. As colonisation proceeds, rivalry between individual Lidian and Réselian powers is fought out on the third continent and at sea. These are state-level rivalries, not a conflict between unified continental blocs.
+Following the war with the Elsring, organised colonisation expands across Avaresse. The colonies supply minerals and other resources to Lidian and Réselian states. Its southern shores provide substantial lumber, with Parsha identified as an exception; timber supports shipbuilding and trading stations for long-distance voyages. Extracted wealth accelerates industry in the mother countries. As colonisation proceeds, rivalry between individual Lidian and Réselian powers is fought out on the third continent and at sea. These are state-level rivalries, not a conflict between unified continental blocs.
 
 Aitra is discovered around **320 AR** and is not colonised. Its peoples are considered more advanced than those of Avaresse, and their language is similar to that of western Lidia, encouraging a sense of kinship.
 
