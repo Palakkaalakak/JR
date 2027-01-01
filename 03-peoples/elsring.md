@@ -2,9 +2,9 @@
 
 ## Public history
 
-The Elsring were the native population of the third continent. They were encountered during the Rediscovery, roughly 800 years before the present day, and were destroyed over the following century by disease, dispossession and firearms, in that order of significance. The Lidian and Réselian expeditions had firearms; the Elsring did not.
+The Elsring were the native population of Avaresse, the third continent. The current encyclopaedia draft estimates that approximately **120 million Elsring died**, representing about **80% of their population**. These figures imply a pre-extermination population of approximately **150 million**. The remaining roughly **30 million people** were absorbed into Lidian and Réselian families and bloodlines. Their distinct cultures, languages and collective identity disappeared, although not all Elsring lives ended in the killings. The destruction involved disease, the conquerors' firearms and military advantages, dispossession and colonial expansion. The process is described elsewhere as extending over about a century; its exact dates need to be reconciled with the draft's placement of colonisation around 300 AR.
 
-They are held today to be extinct. There is no surviving Elsring nation, community or living culture. What remains consists of artefacts, place-names, a few loanwords, and a certain amount of unresolved discomfort. Where Elsring ancestry survives at all, it is diluted and only half-acknowledged among the population of the third continent.
+They are held today to be extinct as a distinct people. There is no surviving Elsring nation, community, language or independent living culture. What remains consists of artefacts, place-names, a few loanwords, and ancestry incorporated into Lidian and Réselian families. The term *extermination* describes the destruction of the Elsring as a distinct people, but should not imply that every individual was killed: the draft estimates that approximately one fifth of the population survived through absorption and assimilation.
 
 ## How it is regarded in the present day
 
