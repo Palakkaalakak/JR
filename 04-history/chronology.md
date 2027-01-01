@@ -20,23 +20,23 @@ By the final decades before the Cataclysm, industry and technology had reached a
 
 Artificial intelligence became widely adopted during this period. Its early deployment caused substantial job displacement and the replacement of human labour, particularly during BC 22–12. A global recession may have followed, but the evidence is not considered conclusive. As companies and governments learned to use the technology more effectively, productivity and new opportunities increased, and most populations eventually benefited, although some groups never fully recovered from the initial disruption. The creation, adoption and economic consequences of AI are also relevant to the preservation and later recovery of pre-Cataclysm knowledge; see `01-cataclysm/the-cataclysm.md` §6.
 
-**Precision note:** the 1500 AC / 1100 AR present anchor and era boundaries below are rounded working dates. The preface supplies an exact publication date four years later; the chronology has not yet been recalculated around that four-year difference.
+**Precision note:** the present is rounded to approximately 1500 AC / 1100 AR. The in-world encyclopaedia is dated four years later, in 1504 AC / 1104 AR. The era boundaries are rounded working dates rather than exact calendar transitions.
 
-**Rounded total span: approximately 1,500 years from the Cataclysm to the present.** Each era below is defined by its *approximate length*, and starts when the previous one ends. The exact publication date in the preface is 1504 AC; the working era table has not been recalculated to that year.
+**Rounded total span: approximately 1,500 years from the Cataclysm to the present.** Each era starts when the previous one ends. The Modern Age begins around 1050 AR; the present anchor is approximately 1100 AR, while the encyclopaedia is dated 1104 AR.
 
 | Era | Length | Runs |
 |---|---|---|
 | I — Cataclysm | instant | 0 AC |
 | II — The Lonely Years | 400y | 0 – 400 AC (400 BR – 0 AR) |
 | III — Recovery | *(folded into the Lonely Years' final stretch, not a separate block — see Era II)* | — |
-| IV — Rediscovery | 300y | 400 – 700 AC |
+| IV — Rediscovery | 300y | 0–300 AR (400–700 AC) |
 | V — Colonial Age | 400y | 300–700 AR |
 | VI — Long Acceleration | 350y | 700–1050 AR |
 | VII — Modern Age | ~50y so far | 1050–~1100 AR |
 
 400 + 300 + 400 + 350 + ~50 = ~1,500 years from the Cataclysm to the present.
 
-**Note on the hard anchor:** the extermination happens in Era IV's closing 100 years (600–700 AC). With the manuscript figure now set to ~800 years before present, that lines up exactly with the end of that window (1,500 − 700 = 800).
+**Dating issue to resolve:** the earlier chronology places the century-long destruction of the Elsring in the closing century of the Rediscovery (200–300 AR / 600–700 AC), while the current encyclopaedia draft says colonisation began around 300 AR. These statements do not yet fit together if the destruction followed colonisation over a century. Confirm whether the colonisation date, the century-long duration, or the dating of the destruction should be adjusted.
 
 ---
 
