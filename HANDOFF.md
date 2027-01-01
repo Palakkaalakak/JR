@@ -15,7 +15,7 @@ I am writing **JR** (working title), the first book of a series, set on Earth ab
 2. `04-history/chronology.md` — the era table, the four dating systems and the long timeline.
 3. `01-cataclysm/the-cataclysm.md` — the five-process mechanism. In-world the asteroid impact is only a theory.
 4. `02-geography/world-structure.md` — the main canon: Réselia, the Almani Corridor, Cevine, Thalassus and the Throne, the Karois and the Central Bank, the Marreni crater, Parvaan. Also `02-geography/continents.md` and the two `the-lost-continent.md` files (Europe, drowned).
-5. `05-states/` (including `05-states/arstiren.md`), `03-peoples/`, `07-reference/in-world-texts.md` (the myth of the Throne of Thalassus, its distortions, the poem), `07-reference/canon-from-manuscript.md`, `07-reference/seeded-mysteries.md`.
+5. `05-states/settlement-government.md` — the general model of late-Lonely-Years settlement government and its open procedural details. Its electoral numbers and terms are guidelines, not universal rules.\n6. `05-states/` (including `05-states/arstiren.md`), `03-peoples/`, `07-reference/in-world-texts.md` (the myth of the Throne of Thalassus, its distortions, the poem), `07-reference/canon-from-manuscript.md`, `07-reference/seeded-mysteries.md`.
 
 ### Decisions that override anything older
 
