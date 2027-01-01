@@ -254,3 +254,17 @@ Shared change log for every AI that works in this repository: Claude sessions, s
 - **Checks run:** verified the updated passages against the author's latest clarification and the current Canva government diagram.
 - **Open / unverified:** detailed procedural thresholds and other unresolved matters remain as identified in `05-states/settlement-government.md`.
 - **Commit:** `47a8ca2` (detailed model); `94d8c6e` (summary); `142545c` (log)
+
+
+### 2027-01-01 — ChatGPT (GPT-6) — Clarify ordinary taxation authority
+
+- **Requested by:** author
+- **Files changed:**
+  - `05-states/settlement-government.md` — stated explicitly that the Council proposes and determines ordinary taxation.
+  - `SUMMARY.md` — aligned the settlement-government summary with the Council's taxation authority.
+  - `AI-LOG.md` — recorded this canon clarification.
+- **Decisions logged (author's):** ordinary taxation is proposed and set by the Governing Council.
+- **Subagents used:** none
+- **Checks run:** checked the wording against the author's recorded answer on taxation and the settlement-government diagram.
+- **Open / unverified:** none for this clarification.
+- **Commit:** pending
