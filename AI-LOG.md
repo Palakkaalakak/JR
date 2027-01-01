@@ -314,3 +314,15 @@ Shared change log for every AI that works in this repository: Claude sessions, s
 - **Checks run:** fetched all updated canon files from `master`; confirmed the 1050 AR Long Acceleration boundary, 500 million and 4.5 billion population estimates, 120 million Elsring deaths, Aitra's discovery, Yetria's independence and the Itria entry.
 - **Open / unverified:** colonisation beginning around 300 AR remains in tension with the century-long Elsring destruction being placed in the closing century of the Rediscovery; the exact dates need author confirmation. The present-day status of former colonies and the detailed histories of Itria, Yetria, Avwandi and Coxenú remain to be developed.
 - **Commit:** this entry's commit.
+
+### 2027-01-01 — ChatGPT (GPT-6) — Standardise Lonely Years dates
+
+- **Requested by:** author
+- **Files changed:**
+  - `04-history/chronology.md` — changed the Lonely Years heading, table entry and dated milestones to BR/AR notation, retaining AC only as a parenthetical equivalent where useful.
+  - `AI-LOG.md` — recorded this final dating correction.
+- **Decisions logged (author's):** none; this applies the existing Arstian conversion (0 AC = 400 BR; 400 AC = 0 AR).
+- **Subagents used:** none.
+- **Checks run:** verified the updated era headings and BR/AR boundaries in the chronology.
+- **Open / unverified:** the Elsring campaign dating issue recorded above remains unresolved.
+- **Commit:** this entry's commit.
