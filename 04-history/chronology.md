@@ -162,7 +162,7 @@ Knowledge recovery continued beyond the Lonely Years. Surviving books provided g
 
 Ships good enough to cross open ocean. Expeditions go out to find what the world now looks like.
 
-**Two phases.** The first ~200 years (400–600 AC) are spent establishing communication and discovering most of the world — first contact between Lidia and Réselia, mapping, the early expeditions. The last ~100 years (600–700 AC) are the closing years of the era: reaching and exterminating the Elsring.
+**Two phases.** The first ~200 years (0–200 AR; 400–600 AC) are spent establishing communication and discovering most of the world — first contact between Lidia and Réselia, mapping, and early expeditions. The last ~100 years (200–300 AR; 600–700 AC) see the arrival in Avaresse, the beginning of colonisation and the destruction of the Elsring.
 
 - Lidia and Réselia make contact with each other first, and only later with the **third continent** and the **Elsring** — not a planned joint venture, simply two separate continents each reaching the Elsring independently once they were capable of it. The order isn't chosen either: the open-ocean crossing between Lidia and Réselia happens to be shorter and calmer than the crossings toward the third continent, so ship technology that was already good enough for the first reunion took longer to be good enough for the second. (Note: this is a *different* stretch of water from the Almani Corridor, which is internal to Réselia alone — see `02-geography/world-structure.md`.)
 - The Elsring's own regions found *each other* late too, and separately from being found by Lidia/Réselia — the waters around and between Elsring territories were frozen or treacherous, so the third continent was internally fragmented for longer than either Lidia or Réselia was.
@@ -182,28 +182,39 @@ Ships good enough to cross open ocean. Expeditions go out to find what the world
 
 ## Era V — The Colonial Age (300–700 AR)
 
-Extracted wealth accelerates industry. Rivalry between Lidian and Réselian powers is fought out on the third continent and at sea.
+The colonies in Avaresse supply minerals and other resources to Lidian and Réselian states. Its southern shores provide substantial lumber, with Parsha identified as an exception; timber supports shipbuilding and trading stations for long-distance voyages. Extracted wealth accelerates industry in the mother countries. As colonisation proceeds, rivalry between individual Lidian and Réselian powers is fought out on the third continent and at sea. These are state-level rivalries, not a conflict between unified continental blocs.
 
-**Cevine** rises here: a naval power on the Venetian model, but with the landmass and manpower of France — the rare state that is both a thalassocracy and a great territorial power. Its monarchs sit the **Throne of Thalassus**. Its dominance of the **Almani Corridor** dates from this era.
+Aitra is discovered around **320 AR** and is not colonised. Its peoples are considered more advanced than those of Avaresse, and their language is similar to that of western Lidia, encouraging a sense of kinship.
+
+By approximately **700 AR**, most settlements have become part of nations or have been absorbed into them. Many of these states become kingdoms as aristocratic settlements turn monarchical, often after one Great House incorporates or destroys its local rivals. Cevine is an important exception to this general pattern.
+
+**Cevine** rises during this period: a naval power on the Venetian model, but with the landmass and manpower of France — the rare state that is both a thalassocracy and a great territorial power. Its monarchs sit the **Throne of Thalassus**. Its dominance of the **Almani Corridor** dates from this era. Colonial activity gradually shifts from acquiring new possessions to improving the yield of existing holdings.
 
 ## Era VI — The Long Acceleration (700–1050 AR)
 
-Technology reaches roughly the *kind* of things pre-Cataclysm civilisation had — medicine, flight, electronics, eventually networks — but not the *scale*. Industry stays fractured across many small, feudally-held territories instead of consolidating the way a modern nation-state's economy would. Total production and infrastructure never reach, let alone pass, pre-Cataclysm levels. This is why the present world can have aircraft and cyber-attacks in some places while still running on horses and windmills in others — it's not that a uniform modern civilisation was rebuilt, it's that scattered pieces of old-world-equivalent technology exist unevenly across a much smaller, much less integrated industrial base than the old world had.
+During this era, states develop more established governments, institutions, traditions and shared national cultures and languages. The world's population rises from approximately **500 million at 700 AR to 4.5 billion by 1050 AR**, with growth concentrated chiefly in Lidia and Réselia.
 
-Society does not follow the technology it does have, either. Titles, vassalage and household guards persist through every technological revolution, because each revolution made the existing holders of power *richer* rather than displacing them. There was no bourgeois revolution. The aristocracy simply bought the factories.
+The first Lidian–Réselian war is fought between the southern states of **Avwandi and Coxenú**, principally over their possessions in Avaresse. Neither power invades the other's home territory; the conflict is fought chiefly around their overseas interests.
+
+Several colonies separate from their mother countries. **Ytteran**, now **Yetria**, fights an independence war against **House Yttáry**, the ruling house of the **Kingdom of Itria**. Cevinese colonies also attempt to leave the kingdom, but their rebellions are suppressed by expeditions sent by different Cevinese royals. **Parvaan** is distinct: it is a Réselian province rather than a colony, and nevertheless obtains independence.
+
+Technology reaches roughly the *kind* of things pre-Cataclysm civilisation had — medicine, flight, electronics, eventually networks — but not the *scale*. Industry stays fractured across many small, feudally-held territories instead of consolidating the way a modern nation-state's economy would. Total production and infrastructure never reach, let alone pass, pre-Cataclysm levels. This is why the present world can have aircraft and cyber-attacks in some places while still running on horses and windmills in others — scattered pieces of old-world-equivalent technology exist unevenly across a much smaller, much less integrated industrial base.
+
+Society does not follow the technology it does have, either. Titles, vassalage and household guards persist through every technological revolution, because each revolution makes the existing holders of power richer rather than displacing them. There is no bourgeois revolution; the aristocracy acquires the factories.
 
 ## Era VII — The Modern Age (1050–~1100 AR)
 
-- Aircraft, vaccines, cyber-warfare, wristwatches, mass media — alongside kings, dukes, lordlings and direct vassals.
-- The **sevaravirus** pandemic: a Black-Death-scale plague in a world with the means to make vaccines, which makes distribution a weapon.
-- **~15 years ago:** Parvaan secedes from Cevine. Cevine grants the **Port of Ouspré** as a gesture of goodwill — a great but not major port. Precisely calibrated: valuable enough to be believed, affordable enough to lose. A ruinous concession would have aroused suspicion. Ouspré is the one port unfortified against sevaravirus. Roughly a third of Parvaan dies.
-- **Recently:** Queen Renilda is murdered. The Great Council convenes — the first unanimous act in history — and founds the Academy.
+The extraordinary population growth of the Long Acceleration has ended. The present world combines aircraft, vaccines, cyber-warfare, wristwatches and mass media with kings, dukes, lordlings and direct vassals.
+
+The **sevaravirus** pandemic demonstrates the political consequences of uneven access to modern medicine: vaccine distribution becomes a weapon. Around fifteen years before the encyclopaedia's present, Parvaan secedes from Cevine. Cevine grants the **Port of Ouspré** as a gesture of goodwill. Ouspré is the one port not fortified against sevaravirus, and roughly a third of Parvaan's population dies.
+
+**Queen Renilda** is murdered. She is the great-grandmother of approximately half the monarchs of Lidia and Réselia. Her murder prompts the Great Council to convene and establish the Academy. The encyclopaedia is written in the aftermath of these events, in 1104 AR / 1504 AC.
 
 ---
 
 ## Immediate consequences worth holding on to
 
-- **No House predates 0 AC.** Maximum nobility age ~1,500 years, and most are far younger. Ancient lineage is a *short* ladder here, which is why it is defended so viciously.
+- **No House predates the Cataclysm.** Maximum nobility age ~1,500 years, and most are far younger. Ancient lineage is a *short* ladder here, which is why it is defended so viciously.
 - **The gentry is still forming.** Edward's parents went from knights to dukes of a sovereign state within his lifetime. That is possible because the system is young and molten — and it is exactly why the old-money "Small" despise him. He is proof the hierarchy is arbitrary.
-- **Colonial descent is a live political fact.** If the third continent was carved up by both powers, then many present-day states are ex-colonies, and their relationship to Lidia and Réselia is unresolved. This is free conflict.
+- **Colonial descent is a live political fact.** Avaresse was colonised by Lidian and Réselian powers; Yetria and several Cevinese colonies later fought for independence. The exact present-day map of former colonies and remaining dependencies still needs to be recorded.
 - **Luck is the world's founding principle.** The peoples who conquered the world did so because of where they happened to be standing when the Cataclysm occurred, and for no other reason.
