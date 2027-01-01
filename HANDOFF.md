@@ -105,10 +105,7 @@ I am writing **JR** (working title), the first book of a series, set on Earth ab
 **STOPPED HERE (2026-12-31, "Stop for now cuz i gtg"). Nothing is running.**
 My verdicts, in order: "18 and 25 are pretty good but asia and australia need to be more recognisable. The rest is ok"; "sink a smaller portion of europe maybe that'll help asia"; "no, europe has to be unrecognisable meaning recognisable formations like scandinavia must be gone"; of Australia turned 15 degrees: "no it isnt that recogniseable"; of Europe's underwater place: "leave it for now".
 
-**Resume with, from `maps/sim`:** `python world.py 250` (about 11 minutes, trial n9, stopped at 12 of 25 million years, no result yet). All settings are already in the files. `strength_start.npy` in the data folder is rebuilt; if it is missing, run `python weakness.py`. Then:
-1. Look at `out/australia.png` first. It must read as Australia: Gulf, Cape York, Bight, pointed west, no extra mountain range on the east side. Check that Asia and Africa are still as good as in `out/world_trial_n7.png`.
-2. If good: `python world.py 190` (about 40 minutes), show me the map, log it, commit.
-3. If the range is still there: the drowned shelf around New Zealand (158E-174W, 17S-54S) is still being pushed; change Australia's route in `ROUTES`.
+**Resumed 2027-01-01: trial n9 (250 km) worked** (`out/world_trial_n9.png`, `out/australia_trial_n9.png`): Australia has no false mountain range and shows the Gulf, Cape York and the Bight; Asia and Africa as good as n7. **Running now: `python world.py 190`** (about 40 minutes). When done: show me `out/world.png` and `out/australia.png`, log, commit. If the run was cut off, run it again.
 
 **Changed since the base:**
 - All recognisable Europe drowns. Only the Russian plain east of `EUROPE_EDGE` (Azov to the White Sea) stays with Asia. Drowned Europe goes to 8E 14S, clear of India, which it crushed before.
