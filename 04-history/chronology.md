@@ -14,7 +14,7 @@ In the Arstian reckoning the Cataclysm is **0 AC = 400 BR**, and the Rediscovery
 
 The old world had an estimated population of **7–11 billion people** and approximately **200 nations**. These are estimates rather than precise totals. The Introduction attributes its account of the period to Harington et al., *Who Were We, Once?* (995 AR).
 
-Population was concentrated in south-eastern Avaresse and Aitra, including Aitra's associated lost isles. Much of the world's industrial capacity and economic power was concentrated farther west, in the Sunken Continent, which was then connected to the western coast of Avaresse, and in territory that is now eastern Lidia. This uneven distribution contributed to considerable social dissonance and conflict. The current account records no comparably devastating or global event before the Cataclysm, insofar as the surviving historical record can establish.
+Population was concentrated in south-eastern Avaresse and Aitra, including Aitra's associated lost isles. Much of the world's industrial capacity and economic power was concentrated farther west, in the Sunken Continent, which was then connected to the western coast of Avaresse, and in territory that is now western Lidia. This uneven distribution contributed to considerable social dissonance and conflict. The current account records no comparably devastating or global event before the Cataclysm, insofar as the surviving historical record can establish.
 
 By the final decades before the Cataclysm, industry and technology had reached a level exceeding that of the present world in many respects. The old civilisation was approaching another major technological and social transformation; some Letan scholars argue that this transformation was already underway.
 
