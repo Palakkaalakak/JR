@@ -267,4 +267,4 @@ Shared change log for every AI that works in this repository: Claude sessions, s
 - **Subagents used:** none
 - **Checks run:** checked the wording against the author's recorded answer on taxation and the settlement-government diagram.
 - **Open / unverified:** none for this clarification.
-- **Commit:** pending
+- **Commit:** `be52727` (detailed model); `c4b24c1` (summary); `5b6a941` (log)
