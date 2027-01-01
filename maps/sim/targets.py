@@ -22,10 +22,12 @@ HINGE, OPENING = (24, -64), 5.0                 # lon, lat; degrees
 # Set by hand: Australia stands upright on its rough piece (author). The piece is far smaller than the real
 # outline, so the overlap cannot tell which way round it goes. Europe is not on the rough map; it goes where it
 # is in nobody's way. End centre (lon, lat), degrees clockwise.
-PLACE = {"Asia": (41,44,0), "Australia": (-88, 65, 0), "Europe": (8, -14, -99)}
+PLACE = {"Asia": (41,44,0), "Australia": (180, 52, 0), "Europe": (8, -14, -99)}
 
 # Everything recognisable of Europe drowns, Scandinavia included (author). The author drew the cut: from the
 # eastern Mediterranean to the Caspian, then up the Urals (lon, lat, south to north). West of it sinks.
+# The sea eats about one node past the break, so the break is set this far west of the drawn line.
+MARGIN = 3.0
 EUROPE_EDGE = [(36, 36), (39, 38), (44, 41.5), (48.5, 43), (50, 47), (55, 52), (59, 61), (60, 70), (62, 78)]
 
 
@@ -79,10 +81,10 @@ def owner(lon, lat):
     out[name == "South America"] = 5
     europe = (name == "Europe") & (out < 0) | (name == "Asia") & (lon < 58) & (lon > -30) & (out < 0)
     q = np.array(EUROPE_EDGE, float)
-    out[europe] = np.where(lon[europe] < np.interp(lat[europe], q[:, 1], q[:, 0]), 6, 2)
+    out[europe] = np.where(lon[europe] < np.interp(lat[europe], q[:, 1], q[:, 0]) - MARGIN, 6, 2)
     # The author's line: everything west of it drowns, Turkey and the Caucasus included.
     west = ((asia | (name == "Europe")) & (lat > 36) & (lon > -30)
-            & (lon < np.interp(lat, q[:, 1], q[:, 0])))
+            & (lon < np.interp(lat, q[:, 1], q[:, 0]) - MARGIN))
     out[west] = 6
     return out
 

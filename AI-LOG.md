@@ -350,3 +350,12 @@ Shared change log for every AI that works in this repository: Claude sessions, s
 - **Decision confirmed by author:** much of the old world's industrial capacity and economic power was concentrated in the Sunken Continent and in territory that is now western Lidia, not eastern Lidia. Population remained concentrated in south-eastern Avaresse and Aitra.
 - **Checks run:** fetched the affected files from `master`, checked the exact erroneous references, and verified the corrected wording after commit.
 - **Commit:** recorded by the individual file updates in this batch.
+
+### 2027-01-02: Asia's break line and Australia's place (Claude)
+
+- **Files:** `maps/sim/` (`targets.py`, `targets.json`, `world.py`, `weakness.py`, `hand_changes.json`, trial pictures), `HANDOFF.md`.
+- **Decisions logged (author's):** Asia breaks along the author's drawn line and does not drown beyond it; Australia is tried on the map's side edge.
+- **Subagents used:** none.
+- **Checks run:** whole-world trials n9 to n14 at 250 km; share of land sunk east of the line in n14: 11% / 8% / 2% (0-3, 3-10, 10-40 degrees).
+- **Open / unverified:** false mountain range on Australia's west coast; `check_india.py` and `check_basics.py` not rerun; 190 km map not run with these settings.
+- **Commit:** the commit that adds this entry.
