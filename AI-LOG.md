@@ -326,3 +326,15 @@ Shared change log for every AI that works in this repository: Claude sessions, s
 - **Checks run:** verified the updated era headings and BR/AR boundaries in the chronology.
 - **Open / unverified:** the Elsring campaign dating issue recorded above remains unresolved.
 - **Commit:** this entry's commit.
+
+### 2027-01-01 — ChatGPT (GPT-6) — Align summary dates with BR/AR convention
+
+- **Requested by:** author
+- **Files changed:**
+  - `SUMMARY.md` — converted the Lonely Years chronology from AC-only dates to the corresponding BR dates.
+  - `AI-LOG.md` — recorded this correction.
+- **Decisions logged (author's):** none; this applies the existing Arstian date conversion.
+- **Subagents used:** none.
+- **Checks run:** checked the chronology table and era headings against the summary's revised dates.
+- **Open / unverified:** none specific to this date-formatting correction; the Elsring campaign dating conflict remains open in the chronology.
+- **Commit:** this entry's commit.
