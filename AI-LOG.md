@@ -300,3 +300,17 @@ Shared change log for every AI that works in this repository: Claude sessions, s
 - **Checks run:** fetched the updated chronology, summary, handoff, Itria entry and AI log from the repository; confirmed the 1050 AR boundary, population estimates, Aitra discovery and Yetria independence are present.
 - **Open / unverified:** the dating conflict between colonisation beginning around 300 AR and the century-long destruction of the Elsring; exact world population at 0 AR and 200 AR; the details of Itria and Yetria; detailed dates and outcomes of the wars and independence movements.
 - **Commit:** this entry's commit.
+
+### 2027-01-01 — ChatGPT (GPT-6) — Finalise historical entries and handoff dates
+
+- **Requested by:** author
+- **Files changed:**
+  - `04-history/chronology.md` — integrated the first verified Avaresse ship and the Elsring demographic figures into the Rediscovery section; removed the temporary duplicate additions block; corrected the era table and replaced outdated Colonial Age, Long Acceleration and Present descriptions.
+  - `05-states/itria.md` — clarified that Ytteran was a colony of Itria under House Yttáry.
+  - `HANDOFF.md` — converted the Lonely Years milestones to BR dating and retained the new post-Rediscovery chronology.
+  - `AI-LOG.md` — recorded this final pass.
+- **Decisions logged (author's):** none beyond those recorded in the preceding entries.
+- **Subagents used:** none.
+- **Checks run:** fetched all updated canon files from `master`; confirmed the 1050 AR Long Acceleration boundary, 500 million and 4.5 billion population estimates, 120 million Elsring deaths, Aitra's discovery, Yetria's independence and the Itria entry.
+- **Open / unverified:** colonisation beginning around 300 AR remains in tension with the century-long Elsring destruction being placed in the closing century of the Rediscovery; the exact dates need author confirmation. The present-day status of former colonies and the detailed histories of Itria, Yetria, Avwandi and Coxenú remain to be developed.
+- **Commit:** this entry's commit.
