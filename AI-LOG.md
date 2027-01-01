@@ -338,3 +338,15 @@ Shared change log for every AI that works in this repository: Claude sessions, s
 - **Checks run:** checked the chronology table and era headings against the summary's revised dates.
 - **Open / unverified:** none specific to this date-formatting correction; the Elsring campaign dating conflict remains open in the chronology.
 - **Commit:** this entry's commit.
+
+
+### 2027-01-01 — ChatGPT (GPT-6) — Correct pre-Cataclysm industrial geography
+
+- **Requested by:** author
+- **Files changed:**
+  - `04-history/chronology.md` — corrected the location of the old world's western industrial and economic concentration from what is now eastern Lidia to what is now **western Lidia**.
+  - `SUMMARY.md` — made the same correction in the pre-Cataclysm overview.
+  - `AI-LOG.md` — recorded this correction.
+- **Decision confirmed by author:** much of the old world's industrial capacity and economic power was concentrated in the Sunken Continent and in territory that is now western Lidia, not eastern Lidia. Population remained concentrated in south-eastern Avaresse and Aitra.
+- **Checks run:** fetched the affected files from `master`, checked the exact erroneous references, and verified the corrected wording after commit.
+- **Commit:** recorded by the individual file updates in this batch.
