@@ -253,4 +253,4 @@ Shared change log for every AI that works in this repository: Claude sessions, s
 - **Subagents used:** none
 - **Checks run:** verified the updated passages against the author's latest clarification and the current Canva government diagram.
 - **Open / unverified:** detailed procedural thresholds and other unresolved matters remain as identified in `05-states/settlement-government.md`.
-- **Commit:** pending
+- **Commit:** `47a8ca2` (detailed model); `94d8c6e` (summary); `142545c` (log)
