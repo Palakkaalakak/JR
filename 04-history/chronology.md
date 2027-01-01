@@ -41,18 +41,6 @@ Artificial intelligence became widely adopted during this period. Its early depl
 ---
 
 
-### Additions from the current encyclopaedia draft
-
-The Rediscovery had two broad phases: approximately 0–200 AR was chiefly exploratory, with Lidia and Réselia re-establishing contact and mapping the world; approximately 200–300 AR was increasingly exploitative. The first verified ship to reach Avaresse was *the Avaresse*, commanded by Nessey Laurgh and Ava Nestrini. The continent's external name derives from the ship; its native Elsring name remains unknown. Colonisation began around 300 AR.
-
-Aitra was discovered around **320 AR** and was not colonised. Its peoples were considered more advanced than those of Avaresse, and their language was similar to that of western Lidia, creating a sense of kinship.
-
-The encyclopaedia estimates **120 million Elsring deaths**, approximately **80%** of the population. The remaining approximately 20% were absorbed into Lidian and Réselian families and bloodlines, losing their separate cultures and languages. These figures imply a pre-extermination population of about **150 million**. The exact dates of the century-long destruction still need reconciliation with colonisation beginning around 300 AR.
-
-By around **700 AR**, world population is estimated at **500 million**. During the Long Acceleration (700–1050 AR), it grew to approximately **4.5 billion**, chiefly through growth in Lidia and Réselia. The first Lidian–Réselian war was fought between the southern states of **Avwandi and Coxenú**, principally over Avaressian possessions; neither invaded the other's home territory. **Ytteran**, now **Yetria**, gained independence after a war against **House Yttáry**, the ruling house of the **Kingdom of Itria**. Several Cevinese colonies also attempted to secede, but their revolts were suppressed by expeditions sent by different Cevinese royals. Parvaan was a distinct case: it was a Réselian province, not a colony, and did gain independence.
-
-The period after 1050 AR is provisionally called the **Modern Age**. The extraordinary population growth associated with the Long Acceleration is considered to have ended around that date.
-
 ## The causal spine
 
 Four decisions now drive everything:
@@ -160,14 +148,14 @@ Knowledge recovery continued beyond the Lonely Years. Surviving books provided g
 
 **First contact runs on a mix, split by class.** Given how hard everyday speech has fragmented, ordinary traders and sailors meeting across the language gap build rough pidgin trade-tongues on the docks — slow, ad hoc, good enough for commerce. Captains, scholars and nobles, meanwhile, lean on the shared scholarly English preserved in books, which makes literacy itself a form of power at first contact: the educated can talk to each other directly while everyone else is still gesturing over crates.
 
-Ships good enough to cross open ocean. Expeditions go out to find what the world now looks like.
+Ships good enough to cross open ocean. Expeditions go out to find what the world now looks like. The first verified ship to reach the third continent was *the Avaresse*, commanded by **Nessey Laurgh and Ava Nestrini**; the continent's external name derives from the ship. Its native Elsring name remains unknown.
 
 **Two phases.** The first ~200 years (0–200 AR; 400–600 AC) are spent establishing communication and discovering most of the world — first contact between Lidia and Réselia, mapping, and early expeditions. The last ~100 years (200–300 AR; 600–700 AC) see the arrival in Avaresse, the beginning of colonisation and the destruction of the Elsring.
 
 - Lidia and Réselia make contact with each other first, and only later with the **third continent** and the **Elsring** — not a planned joint venture, simply two separate continents each reaching the Elsring independently once they were capable of it. The order isn't chosen either: the open-ocean crossing between Lidia and Réselia happens to be shorter and calmer than the crossings toward the third continent, so ship technology that was already good enough for the first reunion took longer to be good enough for the second. (Note: this is a *different* stretch of water from the Almani Corridor, which is internal to Réselia alone — see `02-geography/world-structure.md`.)
 - The Elsring's own regions found *each other* late too, and separately from being found by Lidia/Réselia — the waters around and between Elsring territories were frozen or treacherous, so the third continent was internally fragmented for longer than either Lidia or Réselia was.
 - **Who started the fighting on landing is genuinely unknown** — the record is murky rather than one-sided. This is part of why history does not treat the Lidian/Réselian response as wholly condemnable, unlike a clean-cut unprovoked conquest would be; the ambiguity over who struck first leaves room for the "retaliation" framing alongside the conquest framing.
-- The Elsring are exterminated over roughly a century — disease, dispossession and firearms, in that order of lethality.
+- The destruction of the Elsring extends over roughly a century. The current encyclopaedia estimates **120 million deaths**, approximately **80% of the population**; the remaining approximately 20% are absorbed into Lidian and Réselian families and bloodlines, losing their distinct cultures and languages. These figures imply a pre-extermination population of about **150 million**. The precise dates of the century-long process remain to be reconciled with the draft's statement that colonisation began around 300 AR.
 - Colonies are planted. The wealth extracted funds the next four centuries.
 
 **By the later Rediscovery, radio already exists.** Technology moved fast enough within this single era that near its end, long-distance wireless communication is available. This is why Lidia and Réselia are in full contact with each other and fully aware of one another's presence and actions on the Elsring's continent by the time the extermination happens — it isn't two isolated conquests that later turn out to overlap, both sides know exactly what the other is doing as it happens.
